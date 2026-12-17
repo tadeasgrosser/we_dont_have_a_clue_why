@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night Shift Lighthouse</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- The night sea, rendered by js/render.js -->
+  <canvas id="scene"></canvas>
+
+  <!-- Top status bar -->
+  <header id="hud">
+    <div class="hud-left">
+      <span id="hudNight" class="hud-strong">Night 1</span>
+      <span id="hudClock">22:00</span>
+      <span id="hudWeather">Clear</span>
+    </div>
+    <div class="hud-bars">
+      <div class="bar"><label>Fuel</label><div class="track"><i id="barFuel"></i></div><span class="val" id="valFuel"></span></div>
+      <div class="bar"><label>Heat</label><div class="track"><i id="barHeat"></i></div><span class="val" id="valHeat"></span></div>
+      <div class="bar"><label>Lens</label><div class="track"><i id="barLens"></i></div><span class="val" id="valLens"></span></div>
+    </div>
+    <div class="hud-right">
+      <span id="hudCredits">14 cr</span>
+      <span id="hudRep">repute 0</span>
+      <button id="btnAnswer" class="ghost hidden" title="Flash the lamp three times">Answer &middot; 3 flashes</button>
+      <button id="btnMute" title="Toggle sound (M)">Sound: on</button>
+      <button id="btnReset" title="Wipe progress and start over">New shift</button>
+    </div>
+  </header>
+
+  <!-- Bottom tabbed panel -->
+  <section id="panel">
+    <nav id="tabs">
+      <button data-tab="lamp" class="active"><span class="tabkey">1</span>Lamp</button>
+      <button data-tab="logbook"><span class="tabkey">2</span>Ship Logbook<span class="badge hidden" id="badgeLog"></span></button>
+      <button data-tab="trade"><span class="tabkey">3</span>Trade<span class="badge hidden" id="badgeTrade"></span></button>
+      <button data-tab="radio"><span class="tabkey">4</span>Radio<span class="badge hidden" id="badgeRadio"></span></button>
+      <button data-tab="journal"><span class="tabkey">5</span>Journal</button>
+    </nav>
+    <div id="panelBody"></div>
+  </section>
+
+  <div id="toasts"></div>
+  <div id="modalLayer" class="hidden"><div class="modal" id="modalBox"></div></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/sim.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>
