@@ -1,0 +1,312 @@
+[
+  {
+    "km": 0.0,
+    "elevation": 58,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 5.2,
+    "elevation": 89,
+    "gradient": 0.6,
+    "surface": "road"
+  },
+  {
+    "km": 10.41,
+    "elevation": 119,
+    "gradient": 0.6,
+    "surface": "road"
+  },
+  {
+    "km": 15.61,
+    "elevation": 150,
+    "gradient": 0.6,
+    "surface": "road"
+  },
+  {
+    "km": 20.82,
+    "elevation": 180,
+    "gradient": 0.6,
+    "surface": "road"
+  },
+  {
+    "km": 26.02,
+    "elevation": 207,
+    "gradient": 0.5,
+    "surface": "road"
+  },
+  {
+    "km": 31.22,
+    "elevation": 192,
+    "gradient": -0.3,
+    "surface": "road"
+  },
+  {
+    "km": 36.43,
+    "elevation": 178,
+    "gradient": -0.3,
+    "surface": "road"
+  },
+  {
+    "km": 41.63,
+    "elevation": 164,
+    "gradient": -0.3,
+    "surface": "road"
+  },
+  {
+    "km": 46.84,
+    "elevation": 149,
+    "gradient": -0.3,
+    "surface": "road"
+  },
+  {
+    "km": 52.04,
+    "elevation": 135,
+    "gradient": -0.3,
+    "surface": "cobbles",
+    "sector": "Kwaremont",
+    "stars": 3
+  },
+  {
+    "km": 57.24,
+    "elevation": 121,
+    "gradient": -0.3,
+    "surface": "road"
+  },
+  {
+    "km": 62.45,
+    "elevation": 107,
+    "gradient": -0.3,
+    "surface": "road"
+  },
+  {
+    "km": 67.65,
+    "elevation": 111,
+    "gradient": 0.1,
+    "surface": "road"
+  },
+  {
+    "km": 72.86,
+    "elevation": 121,
+    "gradient": 0.2,
+    "surface": "road"
+  },
+  {
+    "km": 78.06,
+    "elevation": 131,
+    "gradient": 0.2,
+    "surface": "road"
+  },
+  {
+    "km": 83.27,
+    "elevation": 141,
+    "gradient": 0.2,
+    "surface": "road"
+  },
+  {
+    "km": 88.47,
+    "elevation": 151,
+    "gradient": 0.2,
+    "surface": "road"
+  },
+  {
+    "km": 93.67,
+    "elevation": 162,
+    "gradient": 0.2,
+    "surface": "road"
+  },
+  {
+    "km": 98.88,
+    "elevation": 172,
+    "gradient": 0.2,
+    "surface": "road"
+  },
+  {
+    "km": 104.08,
+    "elevation": 174,
+    "gradient": 0.0,
+    "surface": "cobbles",
+    "sector": "Koppenberg",
+    "stars": 5
+  },
+  {
+    "km": 109.29,
+    "elevation": 162,
+    "gradient": -0.2,
+    "surface": "road"
+  },
+  {
+    "km": 114.49,
+    "elevation": 151,
+    "gradient": -0.2,
+    "surface": "road"
+  },
+  {
+    "km": 119.69,
+    "elevation": 140,
+    "gradient": -0.2,
+    "surface": "road"
+  },
+  {
+    "km": 124.9,
+    "elevation": 129,
+    "gradient": -0.2,
+    "surface": "road"
+  },
+  {
+    "km": 130.1,
+    "elevation": 117,
+    "gradient": -0.2,
+    "surface": "road"
+  },
+  {
+    "km": 135.31,
+    "elevation": 106,
+    "gradient": -0.2,
+    "surface": "road"
+  },
+  {
+    "km": 140.51,
+    "elevation": 96,
+    "gradient": -0.2,
+    "surface": "road"
+  },
+  {
+    "km": 145.71,
+    "elevation": 103,
+    "gradient": 0.1,
+    "surface": "road"
+  },
+  {
+    "km": 150.92,
+    "elevation": 110,
+    "gradient": 0.1,
+    "surface": "cobbles",
+    "sector": "Paterberg",
+    "stars": 4
+  },
+  {
+    "km": 156.12,
+    "elevation": 117,
+    "gradient": 0.1,
+    "surface": "road"
+  },
+  {
+    "km": 161.33,
+    "elevation": 124,
+    "gradient": 0.1,
+    "surface": "road"
+  },
+  {
+    "km": 166.53,
+    "elevation": 132,
+    "gradient": 0.2,
+    "surface": "road"
+  },
+  {
+    "km": 171.73,
+    "elevation": 139,
+    "gradient": 0.1,
+    "surface": "road"
+  },
+  {
+    "km": 176.94,
+    "elevation": 146,
+    "gradient": 0.1,
+    "surface": "road"
+  },
+  {
+    "km": 182.14,
+    "elevation": 142,
+    "gradient": -0.1,
+    "surface": "road"
+  },
+  {
+    "km": 187.35,
+    "elevation": 134,
+    "gradient": -0.2,
+    "surface": "road"
+  },
+  {
+    "km": 192.55,
+    "elevation": 126,
+    "gradient": -0.2,
+    "surface": "road"
+  },
+  {
+    "km": 197.76,
+    "elevation": 118,
+    "gradient": -0.2,
+    "surface": "road"
+  },
+  {
+    "km": 202.96,
+    "elevation": 110,
+    "gradient": -0.2,
+    "surface": "cobbles",
+    "sector": "Oude Kwaremont",
+    "stars": 4
+  },
+  {
+    "km": 208.16,
+    "elevation": 101,
+    "gradient": -0.2,
+    "surface": "road"
+  },
+  {
+    "km": 213.37,
+    "elevation": 93,
+    "gradient": -0.2,
+    "surface": "road"
+  },
+  {
+    "km": 218.57,
+    "elevation": 87,
+    "gradient": -0.1,
+    "surface": "road"
+  },
+  {
+    "km": 223.78,
+    "elevation": 82,
+    "gradient": -0.1,
+    "surface": "road"
+  },
+  {
+    "km": 228.98,
+    "elevation": 78,
+    "gradient": -0.1,
+    "surface": "cobbles",
+    "sector": "Taaienberg",
+    "stars": 3
+  },
+  {
+    "km": 234.18,
+    "elevation": 74,
+    "gradient": -0.1,
+    "surface": "road"
+  },
+  {
+    "km": 239.39,
+    "elevation": 70,
+    "gradient": -0.1,
+    "surface": "road"
+  },
+  {
+    "km": 244.59,
+    "elevation": 66,
+    "gradient": -0.1,
+    "surface": "road"
+  },
+  {
+    "km": 249.8,
+    "elevation": 62,
+    "gradient": -0.1,
+    "surface": "road"
+  },
+  {
+    "km": 255.0,
+    "elevation": 58,
+    "gradient": -0.1,
+    "surface": "road"
+  }
+]
