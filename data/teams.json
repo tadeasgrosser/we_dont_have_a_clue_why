@@ -1,0 +1,146 @@
+[
+  {
+    "id": "uae_team_emirates_xrg",
+    "name": "UAE Team Emirates-XRG",
+    "code": "UEX",
+    "country": "UAE",
+    "tier": "WorldTour",
+    "reputation": 98
+  },
+  {
+    "id": "team_visma_lease_a_bike",
+    "name": "Team Visma | Lease a Bike",
+    "code": "TVL",
+    "country": "NED",
+    "tier": "WorldTour",
+    "reputation": 97
+  },
+  {
+    "id": "red_bull_bora_hansgrohe",
+    "name": "Red Bull–BORA–hansgrohe",
+    "code": "RBH",
+    "country": "GER",
+    "tier": "WorldTour",
+    "reputation": 96
+  },
+  {
+    "id": "lidl_trek",
+    "name": "Lidl–Trek",
+    "code": "LTK",
+    "country": "GER",
+    "tier": "WorldTour",
+    "reputation": 94
+  },
+  {
+    "id": "ineos_grenadiers",
+    "name": "Ineos Grenadiers",
+    "code": "NCI",
+    "country": "GBR",
+    "tier": "WorldTour",
+    "reputation": 95
+  },
+  {
+    "id": "soudal_quick_step",
+    "name": "Soudal Quick-Step",
+    "code": "SOQ",
+    "country": "BEL",
+    "tier": "WorldTour",
+    "reputation": 93
+  },
+  {
+    "id": "ef_education_easypost",
+    "name": "EF Education–EasyPost",
+    "code": "EFE",
+    "country": "USA",
+    "tier": "WorldTour",
+    "reputation": 90
+  },
+  {
+    "id": "decathlon_cma_cgm",
+    "name": "Decathlon CMA CGM",
+    "code": "DCT",
+    "country": "FRA",
+    "tier": "WorldTour",
+    "reputation": 89
+  },
+  {
+    "id": "groupama_fdj_united",
+    "name": "Groupama–FDJ United",
+    "code": "GFC",
+    "country": "FRA",
+    "tier": "WorldTour",
+    "reputation": 88
+  },
+  {
+    "id": "movistar_team",
+    "name": "Movistar Team",
+    "code": "MOV",
+    "country": "ESP",
+    "tier": "WorldTour",
+    "reputation": 90
+  },
+  {
+    "id": "bahrain_victorious",
+    "name": "Bahrain Victorious",
+    "code": "TBV",
+    "country": "BRN",
+    "tier": "WorldTour",
+    "reputation": 91
+  },
+  {
+    "id": "team_jayco_alula",
+    "name": "Team Jayco AlUla",
+    "code": "JAY",
+    "country": "AUS",
+    "tier": "WorldTour",
+    "reputation": 87
+  },
+  {
+    "id": "team_picnic_postnl",
+    "name": "Team Picnic PostNL",
+    "code": "TPP",
+    "country": "NED",
+    "tier": "WorldTour",
+    "reputation": 86
+  },
+  {
+    "id": "lotto_intermarche",
+    "name": "Lotto–Intermarché",
+    "code": "LOI",
+    "country": "BEL",
+    "tier": "WorldTour",
+    "reputation": 84
+  },
+  {
+    "id": "uno_x_mobility",
+    "name": "Uno-X Mobility",
+    "code": "UXM",
+    "country": "NOR",
+    "tier": "WorldTour",
+    "reputation": 85
+  },
+  {
+    "id": "xds_astana_team",
+    "name": "XDS Astana Team",
+    "code": "XAT",
+    "country": "KAZ",
+    "tier": "WorldTour",
+    "reputation": 82
+  },
+  {
+    "id": "nsn_cycling_team",
+    "name": "NSN Cycling Team",
+    "code": "NSN",
+    "country": "SUI",
+    "tier": "WorldTour",
+    "reputation": 83
+  },
+  {
+    "id": "alpecin_premier_tech",
+    "name": "Alpecin–Premier Tech",
+    "code": "APT",
+    "country": "BEL",
+    "tier": "WorldTour",
+    "reputation": 92
+  }
+]
