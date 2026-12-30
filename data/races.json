@@ -6930,5 +6930,35 @@
     "prize": 475,
     "points": 16,
     "profileFile": "race_amateur_chrono_classic.json"
+  },
+  {
+    "id": "world_championship_road_race_2016_doha",
+    "name": "UCI Road World Championships – Men’s Road Race 2016 (Doha)",
+    "tier": "WorldTour",
+    "level": "WorldTour",
+    "week": 41,
+    "date": "2016-10-16",
+    "type": "OneDay",
+    "terrain": "Flat",
+    "distance": 257.3,
+    "difficulty": 82,
+    "prize": 16000,
+    "points": 98,
+    "profileFile": "world_championship_road_race_2016_doha.json"
+  },
+  {
+    "id": "world_championship_road_race_2024_zurich",
+    "name": "UCI Road World Championships – Men’s Road Race 2024 (Zurich)",
+    "tier": "WorldTour",
+    "level": "WorldTour",
+    "week": 39,
+    "date": "2024-09-29",
+    "type": "OneDay",
+    "terrain": "Mountains",
+    "distance": 273.9,
+    "difficulty": 82,
+    "prize": 16000,
+    "points": 98,
+    "profileFile": "world_championship_road_race_2024_zurich.json"
   }
 ]
