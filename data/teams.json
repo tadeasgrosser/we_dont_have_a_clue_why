@@ -142,5 +142,133 @@
     "country": "BEL",
     "tier": "WorldTour",
     "reputation": 92
+  },
+  {
+    "id": "bardiani_csf_7_saber",
+    "name": "Bardiani–CSF 7 Saber",
+    "code": "BCS",
+    "country": "ITA",
+    "tier": "ProTeam",
+    "reputation": 60
+  },
+  {
+    "id": "burgos_burpellet_bh",
+    "name": "Burgos Burpellet BH",
+    "code": "BBH",
+    "country": "ESP",
+    "tier": "ProTeam",
+    "reputation": 70
+  },
+  {
+    "id": "caja_rural_seguros_rga",
+    "name": "Caja Rural–Seguros RGA",
+    "code": "CJR",
+    "country": "ESP",
+    "tier": "ProTeam",
+    "reputation": 76
+  },
+  {
+    "id": "cofidis",
+    "name": "Cofidis",
+    "code": "COF",
+    "country": "FRA",
+    "tier": "ProTeam",
+    "reputation": 84
+  },
+  {
+    "id": "equipo_kern_pharma",
+    "name": "Equipo Kern Pharma",
+    "code": "EKP",
+    "country": "ESP",
+    "tier": "ProTeam",
+    "reputation": 66
+  },
+  {
+    "id": "euskaltel_euskadi",
+    "name": "Euskaltel–Euskadi",
+    "code": "EUS",
+    "country": "ESP",
+    "tier": "ProTeam",
+    "reputation": 62
+  },
+  {
+    "id": "mbh_bank_csb_telecom_fort",
+    "name": "MBH Bank CSB Telecom Fort",
+    "code": "MBH",
+    "country": "HUN",
+    "tier": "ProTeam",
+    "reputation": 64
+  },
+  {
+    "id": "modern_adventure_pro_cycling",
+    "name": "Modern Adventure Pro Cycling",
+    "code": "MAP",
+    "country": "USA",
+    "tier": "ProTeam",
+    "reputation": 56
+  },
+  {
+    "id": "pinarello_q36_5_pro_cycling_team",
+    "name": "Pinarello–Q36.5 Pro Cycling Team",
+    "code": "PQT",
+    "country": "SUI",
+    "tier": "ProTeam",
+    "reputation": 88
+  },
+  {
+    "id": "solution_tech_nippo_rali",
+    "name": "Solution Tech NIPPO Rali",
+    "code": "TFT",
+    "country": "ITA",
+    "tier": "ProTeam",
+    "reputation": 68
+  },
+  {
+    "id": "team_flanders_baloise",
+    "name": "Team Flanders–Baloise",
+    "code": "TFB",
+    "country": "BEL",
+    "tier": "ProTeam",
+    "reputation": 54
+  },
+  {
+    "id": "team_novo_nordisk",
+    "name": "Team Novo Nordisk",
+    "code": "TNN",
+    "country": "USA",
+    "tier": "ProTeam",
+    "reputation": 50
+  },
+  {
+    "id": "team_polti_visitmalta",
+    "name": "Team Polti VisitMalta",
+    "code": "PTV",
+    "country": "ITA",
+    "tier": "ProTeam",
+    "reputation": 70
+  },
+  {
+    "id": "team_totalenergies",
+    "name": "Team TotalEnergies",
+    "code": "TEN",
+    "country": "FRA",
+    "tier": "ProTeam",
+    "reputation": 80
+  },
+  {
+    "id": "tudor_pro_cycling_team",
+    "name": "Tudor Pro Cycling Team",
+    "code": "TUD",
+    "country": "SUI",
+    "tier": "ProTeam",
+    "reputation": 86
+  },
+  {
+    "id": "unibet_rose_rockets",
+    "name": "Unibet Rose Rockets",
+    "code": "URR",
+    "country": "FRA",
+    "tier": "ProTeam",
+    "reputation": 78
   }
 ]
