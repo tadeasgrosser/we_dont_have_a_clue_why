@@ -1,0 +1,2750 @@
+{
+  "races": [
+    {
+      "name": "Giro d'Italia 2026 Stage 01 - Nessebar to Burgas",
+      "terrain": "Flat",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 0,
+          "gradient": 0.0
+        },
+        {
+          "km": 10.19,
+          "elevation": 0,
+          "gradient": 0.0
+        },
+        {
+          "km": 20.38,
+          "elevation": 0,
+          "gradient": 0.0
+        },
+        {
+          "km": 30.56,
+          "elevation": 0,
+          "gradient": 0.0
+        },
+        {
+          "km": 34.65,
+          "elevation": 163,
+          "gradient": 4.0
+        },
+        {
+          "km": 38.73,
+          "elevation": 0,
+          "gradient": -4.0
+        },
+        {
+          "km": 48.92,
+          "elevation": 0,
+          "gradient": 0.0
+        },
+        {
+          "km": 59.1,
+          "elevation": 0,
+          "gradient": 0.0
+        },
+        {
+          "km": 69.29,
+          "elevation": 0,
+          "gradient": 0.0
+        },
+        {
+          "km": 73.38,
+          "elevation": 163,
+          "gradient": 4.0
+        },
+        {
+          "km": 77.46,
+          "elevation": 0,
+          "gradient": -4.0
+        },
+        {
+          "km": 87.65,
+          "elevation": 0,
+          "gradient": 0.0
+        },
+        {
+          "km": 97.83,
+          "elevation": 0,
+          "gradient": 0.0
+        },
+        {
+          "km": 108.02,
+          "elevation": 0,
+          "gradient": 0.0
+        },
+        {
+          "km": 112.1,
+          "elevation": 163,
+          "gradient": 4.0
+        },
+        {
+          "km": 116.19,
+          "elevation": 0,
+          "gradient": -4.0
+        },
+        {
+          "km": 126.37,
+          "elevation": 0,
+          "gradient": 0.0
+        },
+        {
+          "km": 136.56,
+          "elevation": 0,
+          "gradient": 0.0
+        },
+        {
+          "km": 146.75,
+          "elevation": 0,
+          "gradient": 0.0
+        },
+        {
+          "km": 147.0,
+          "elevation": 10,
+          "gradient": 4.0
+        }
+      ]
+    },
+    {
+      "name": "Giro d'Italia 2026 Stage 02 - Burgas to Veliko Tarnovo",
+      "terrain": "Hills",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 9.84,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 19.68,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 29.43,
+          "elevation": 492,
+          "gradient": 5.0
+        },
+        {
+          "km": 39.18,
+          "elevation": 5,
+          "gradient": -5.0
+        },
+        {
+          "km": 49.03,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 58.87,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 70.77,
+          "elevation": 600,
+          "gradient": 5.0
+        },
+        {
+          "km": 82.67,
+          "elevation": 5,
+          "gradient": -5.0
+        },
+        {
+          "km": 92.51,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 102.35,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 112.1,
+          "elevation": 492,
+          "gradient": 5.0
+        },
+        {
+          "km": 121.85,
+          "elevation": 5,
+          "gradient": -5.0
+        },
+        {
+          "km": 131.69,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 141.53,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 151.28,
+          "elevation": 492,
+          "gradient": 5.0
+        },
+        {
+          "km": 161.03,
+          "elevation": 5,
+          "gradient": -5.0
+        },
+        {
+          "km": 170.88,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 180.72,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 190.47,
+          "elevation": 492,
+          "gradient": 5.0
+        },
+        {
+          "km": 200.22,
+          "elevation": 5,
+          "gradient": -5.0
+        },
+        {
+          "km": 210.06,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 219.9,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 221.0,
+          "elevation": 60,
+          "gradient": 5.0
+        }
+      ]
+    },
+    {
+      "name": "Giro d'Italia 2026 Stage 03 - Plovdiv to Sofia",
+      "terrain": "Flat",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 150,
+          "gradient": 0.0
+        },
+        {
+          "km": 11.67,
+          "elevation": 150,
+          "gradient": 0.0
+        },
+        {
+          "km": 23.33,
+          "elevation": 150,
+          "gradient": 0.0
+        },
+        {
+          "km": 35.0,
+          "elevation": 150,
+          "gradient": 0.0
+        },
+        {
+          "km": 42.5,
+          "elevation": 450,
+          "gradient": 4.0
+        },
+        {
+          "km": 50.0,
+          "elevation": 750,
+          "gradient": 4.0
+        },
+        {
+          "km": 57.5,
+          "elevation": 450,
+          "gradient": -4.0
+        },
+        {
+          "km": 65.0,
+          "elevation": 150,
+          "gradient": -4.0
+        },
+        {
+          "km": 76.67,
+          "elevation": 150,
+          "gradient": 0.0
+        },
+        {
+          "km": 88.33,
+          "elevation": 150,
+          "gradient": 0.0
+        },
+        {
+          "km": 100.0,
+          "elevation": 150,
+          "gradient": 0.0
+        },
+        {
+          "km": 107.5,
+          "elevation": 450,
+          "gradient": 4.0
+        },
+        {
+          "km": 115.0,
+          "elevation": 750,
+          "gradient": 4.0
+        },
+        {
+          "km": 122.5,
+          "elevation": 450,
+          "gradient": -4.0
+        },
+        {
+          "km": 130.0,
+          "elevation": 150,
+          "gradient": -4.0
+        },
+        {
+          "km": 141.67,
+          "elevation": 150,
+          "gradient": 0.0
+        },
+        {
+          "km": 153.33,
+          "elevation": 150,
+          "gradient": 0.0
+        },
+        {
+          "km": 165.0,
+          "elevation": 150,
+          "gradient": 0.0
+        },
+        {
+          "km": 170.0,
+          "elevation": 350,
+          "gradient": 4.0
+        },
+        {
+          "km": 175.0,
+          "elevation": 550,
+          "gradient": 4.0
+        }
+      ]
+    },
+    {
+      "name": "Giro d'Italia 2026 Stage 04 - Catanzaro to Cosenza",
+      "terrain": "Hills",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 6.15,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 12.3,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 18.45,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 22.65,
+          "elevation": 220,
+          "gradient": 5.0
+        },
+        {
+          "km": 26.85,
+          "elevation": 10,
+          "gradient": -5.0
+        },
+        {
+          "km": 33.0,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 39.15,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 45.3,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 51.9,
+          "elevation": 340,
+          "gradient": 5.0
+        },
+        {
+          "km": 58.5,
+          "elevation": 670,
+          "gradient": 5.0
+        },
+        {
+          "km": 65.1,
+          "elevation": 1000,
+          "gradient": 5.0
+        },
+        {
+          "km": 71.7,
+          "elevation": 670,
+          "gradient": -5.0
+        },
+        {
+          "km": 78.3,
+          "elevation": 340,
+          "gradient": -5.0
+        },
+        {
+          "km": 84.9,
+          "elevation": 10,
+          "gradient": -5.0
+        },
+        {
+          "km": 91.05,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 97.2,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 103.35,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 107.55,
+          "elevation": 220,
+          "gradient": 5.0
+        },
+        {
+          "km": 111.75,
+          "elevation": 10,
+          "gradient": -5.0
+        },
+        {
+          "km": 120.97,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 130.2,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 134.1,
+          "elevation": 205,
+          "gradient": 5.0
+        },
+        {
+          "km": 138.0,
+          "elevation": 400,
+          "gradient": 5.0
+        }
+      ]
+    },
+    {
+      "name": "Giro d'Italia 2026 Stage 05 - Praia a Mare to Potenza",
+      "terrain": "Hills",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 6.85,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 13.7,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 24.3,
+          "elevation": 540,
+          "gradient": 5.0
+        },
+        {
+          "km": 34.9,
+          "elevation": 1070,
+          "gradient": 5.0
+        },
+        {
+          "km": 45.5,
+          "elevation": 540,
+          "gradient": -5.0
+        },
+        {
+          "km": 56.1,
+          "elevation": 10,
+          "gradient": -5.0
+        },
+        {
+          "km": 62.95,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 69.8,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 77.73,
+          "elevation": 407,
+          "gradient": 5.0
+        },
+        {
+          "km": 85.67,
+          "elevation": 803,
+          "gradient": 5.0
+        },
+        {
+          "km": 93.6,
+          "elevation": 1200,
+          "gradient": 5.0
+        },
+        {
+          "km": 105.5,
+          "elevation": 605,
+          "gradient": -5.0
+        },
+        {
+          "km": 117.4,
+          "elevation": 10,
+          "gradient": -5.0
+        },
+        {
+          "km": 124.25,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 131.1,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 141.7,
+          "elevation": 540,
+          "gradient": 5.0
+        },
+        {
+          "km": 152.3,
+          "elevation": 1070,
+          "gradient": 5.0
+        },
+        {
+          "km": 162.9,
+          "elevation": 540,
+          "gradient": -5.0
+        },
+        {
+          "km": 173.5,
+          "elevation": 10,
+          "gradient": -5.0
+        },
+        {
+          "km": 180.35,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 187.2,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 195.1,
+          "elevation": 405,
+          "gradient": 5.0
+        },
+        {
+          "km": 203.0,
+          "elevation": 800,
+          "gradient": 5.0
+        }
+      ]
+    },
+    {
+      "name": "Giro d'Italia 2026 Stage 06 - Paestum to Naples",
+      "terrain": "Flat",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 9.83,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 19.67,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 29.5,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 39.33,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 42.21,
+          "elevation": 125,
+          "gradient": 4.0
+        },
+        {
+          "km": 45.08,
+          "elevation": 240,
+          "gradient": 4.0
+        },
+        {
+          "km": 47.96,
+          "elevation": 125,
+          "gradient": -4.0
+        },
+        {
+          "km": 50.83,
+          "elevation": 10,
+          "gradient": -4.0
+        },
+        {
+          "km": 60.67,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 70.5,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 80.33,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 90.17,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 95.92,
+          "elevation": 240,
+          "gradient": 4.0
+        },
+        {
+          "km": 101.67,
+          "elevation": 10,
+          "gradient": -4.0
+        },
+        {
+          "km": 111.5,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 121.33,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 131.17,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 141.0,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 142.0,
+          "elevation": 50,
+          "gradient": 4.0
+        }
+      ]
+    },
+    {
+      "name": "Giro d'Italia 2026 Stage 07 - Formia to Blockhaus",
+      "terrain": "Mountains",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 7.39,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 14.78,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 22.17,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 29.56,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 37.74,
+          "elevation": 501,
+          "gradient": 6.0
+        },
+        {
+          "km": 45.92,
+          "elevation": 992,
+          "gradient": 6.0
+        },
+        {
+          "km": 54.1,
+          "elevation": 501,
+          "gradient": -6.0
+        },
+        {
+          "km": 62.28,
+          "elevation": 10,
+          "gradient": -6.0
+        },
+        {
+          "km": 69.68,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 77.07,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 84.46,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 91.85,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 100.03,
+          "elevation": 501,
+          "gradient": 6.0
+        },
+        {
+          "km": 108.21,
+          "elevation": 992,
+          "gradient": 6.0
+        },
+        {
+          "km": 116.39,
+          "elevation": 501,
+          "gradient": -6.0
+        },
+        {
+          "km": 124.57,
+          "elevation": 10,
+          "gradient": -6.0
+        },
+        {
+          "km": 131.96,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 139.35,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 146.74,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 154.13,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 162.31,
+          "elevation": 501,
+          "gradient": 6.0
+        },
+        {
+          "km": 170.49,
+          "elevation": 992,
+          "gradient": 6.0
+        },
+        {
+          "km": 178.67,
+          "elevation": 501,
+          "gradient": -6.0
+        },
+        {
+          "km": 186.85,
+          "elevation": 10,
+          "gradient": -6.0
+        },
+        {
+          "km": 194.24,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 201.64,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 209.03,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 216.42,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 225.61,
+          "elevation": 562,
+          "gradient": 6.0
+        },
+        {
+          "km": 234.81,
+          "elevation": 1113,
+          "gradient": 6.0
+        },
+        {
+          "km": 244.0,
+          "elevation": 1665,
+          "gradient": 6.0
+        }
+      ]
+    },
+    {
+      "name": "Giro d'Italia 2026 Stage 08 - Chieti to Fermo",
+      "terrain": "Hills",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 300,
+          "gradient": 0.0
+        },
+        {
+          "km": 7.7,
+          "elevation": 300,
+          "gradient": 0.0
+        },
+        {
+          "km": 15.4,
+          "elevation": 300,
+          "gradient": 0.0
+        },
+        {
+          "km": 22.34,
+          "elevation": 647,
+          "gradient": 5.0
+        },
+        {
+          "km": 27.32,
+          "elevation": 399,
+          "gradient": -5.0
+        },
+        {
+          "km": 32.29,
+          "elevation": 150,
+          "gradient": -5.0
+        },
+        {
+          "km": 39.99,
+          "elevation": 150,
+          "gradient": 0.0
+        },
+        {
+          "km": 47.69,
+          "elevation": 150,
+          "gradient": 0.0
+        },
+        {
+          "km": 54.19,
+          "elevation": 475,
+          "gradient": 5.0
+        },
+        {
+          "km": 60.69,
+          "elevation": 800,
+          "gradient": 5.0
+        },
+        {
+          "km": 67.19,
+          "elevation": 475,
+          "gradient": -5.0
+        },
+        {
+          "km": 73.69,
+          "elevation": 150,
+          "gradient": -5.0
+        },
+        {
+          "km": 81.39,
+          "elevation": 150,
+          "gradient": 0.0
+        },
+        {
+          "km": 89.09,
+          "elevation": 150,
+          "gradient": 0.0
+        },
+        {
+          "km": 93.6,
+          "elevation": 376,
+          "gradient": 5.0
+        },
+        {
+          "km": 98.12,
+          "elevation": 601,
+          "gradient": 5.0
+        },
+        {
+          "km": 102.63,
+          "elevation": 376,
+          "gradient": -5.0
+        },
+        {
+          "km": 107.14,
+          "elevation": 150,
+          "gradient": -5.0
+        },
+        {
+          "km": 114.84,
+          "elevation": 150,
+          "gradient": 0.0
+        },
+        {
+          "km": 122.54,
+          "elevation": 150,
+          "gradient": 0.0
+        },
+        {
+          "km": 131.57,
+          "elevation": 601,
+          "gradient": 5.0
+        },
+        {
+          "km": 140.6,
+          "elevation": 150,
+          "gradient": -5.0
+        },
+        {
+          "km": 148.3,
+          "elevation": 150,
+          "gradient": 0.0
+        },
+        {
+          "km": 156.0,
+          "elevation": 150,
+          "gradient": 0.0
+        }
+      ]
+    },
+    {
+      "name": "Giro d'Italia 2026 Stage 09 - Cervia to Corno alle Scale",
+      "terrain": "Mountains",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 8.03,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 16.05,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 24.08,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 32.11,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 34.7,
+          "elevation": 161,
+          "gradient": 6.0
+        },
+        {
+          "km": 37.3,
+          "elevation": 316,
+          "gradient": 6.0
+        },
+        {
+          "km": 39.89,
+          "elevation": 161,
+          "gradient": -6.0
+        },
+        {
+          "km": 42.49,
+          "elevation": 5,
+          "gradient": -6.0
+        },
+        {
+          "km": 50.51,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 58.54,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 66.57,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 74.59,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 77.19,
+          "elevation": 161,
+          "gradient": 6.0
+        },
+        {
+          "km": 79.78,
+          "elevation": 316,
+          "gradient": 6.0
+        },
+        {
+          "km": 82.38,
+          "elevation": 161,
+          "gradient": -6.0
+        },
+        {
+          "km": 84.97,
+          "elevation": 5,
+          "gradient": -6.0
+        },
+        {
+          "km": 93.0,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 101.03,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 109.05,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 117.08,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 119.67,
+          "elevation": 161,
+          "gradient": 6.0
+        },
+        {
+          "km": 122.27,
+          "elevation": 316,
+          "gradient": 6.0
+        },
+        {
+          "km": 127.46,
+          "elevation": 5,
+          "gradient": -6.0
+        },
+        {
+          "km": 135.49,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 143.51,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 151.54,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 159.57,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 165.68,
+          "elevation": 372,
+          "gradient": 6.0
+        },
+        {
+          "km": 171.78,
+          "elevation": 738,
+          "gradient": 6.0
+        },
+        {
+          "km": 177.89,
+          "elevation": 1104,
+          "gradient": 6.0
+        },
+        {
+          "km": 184.0,
+          "elevation": 1471,
+          "gradient": 6.0
+        }
+      ]
+    },
+    {
+      "name": "Giro d'Italia 2026 Stage 10 - Viareggio to Massa ITT",
+      "terrain": "TimeTrial",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 2.54,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 5.08,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 7.62,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 10.16,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 12.7,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 15.23,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 17.77,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 20.31,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 20.44,
+          "elevation": 10,
+          "gradient": 3.8
+        },
+        {
+          "km": 20.56,
+          "elevation": 5,
+          "gradient": -4.2
+        },
+        {
+          "km": 23.1,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 25.64,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 28.18,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 30.72,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 33.26,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 35.8,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 38.34,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 40.88,
+          "elevation": 5,
+          "gradient": 0.0
+        },
+        {
+          "km": 42.0,
+          "elevation": 50,
+          "gradient": 4.0
+        }
+      ]
+    },
+    {
+      "name": "Giro d'Italia 2026 Stage 11 - Porcari to Chiavari",
+      "terrain": "Hills",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 20,
+          "gradient": 0.0
+        },
+        {
+          "km": 10.1,
+          "elevation": 20,
+          "gradient": 0.0
+        },
+        {
+          "km": 20.2,
+          "elevation": 20,
+          "gradient": 0.0
+        },
+        {
+          "km": 29.45,
+          "elevation": 483,
+          "gradient": 5.0
+        },
+        {
+          "km": 38.71,
+          "elevation": 945,
+          "gradient": 5.0
+        },
+        {
+          "km": 48.06,
+          "elevation": 478,
+          "gradient": -5.0
+        },
+        {
+          "km": 57.41,
+          "elevation": 10,
+          "gradient": -5.0
+        },
+        {
+          "km": 64.14,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 70.88,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 77.61,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 87.51,
+          "elevation": 505,
+          "gradient": 5.0
+        },
+        {
+          "km": 97.41,
+          "elevation": 1000,
+          "gradient": 5.0
+        },
+        {
+          "km": 107.31,
+          "elevation": 505,
+          "gradient": -5.0
+        },
+        {
+          "km": 117.21,
+          "elevation": 10,
+          "gradient": -5.0
+        },
+        {
+          "km": 123.94,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 130.68,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 137.41,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 146.76,
+          "elevation": 477,
+          "gradient": 5.0
+        },
+        {
+          "km": 156.11,
+          "elevation": 945,
+          "gradient": 5.0
+        },
+        {
+          "km": 165.45,
+          "elevation": 477,
+          "gradient": -5.0
+        },
+        {
+          "km": 174.8,
+          "elevation": 10,
+          "gradient": -5.0
+        },
+        {
+          "km": 181.53,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 188.27,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 195.0,
+          "elevation": 10,
+          "gradient": 0.0
+        }
+      ]
+    },
+    {
+      "name": "Giro d'Italia 2026 Stage 12 - Imperia to Novi Ligure",
+      "terrain": "Flat",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 6.85,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 13.7,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 26.26,
+          "elevation": 512,
+          "gradient": 4.0
+        },
+        {
+          "km": 38.83,
+          "elevation": 10,
+          "gradient": -4.0
+        },
+        {
+          "km": 45.68,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 52.53,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 65.09,
+          "elevation": 512,
+          "gradient": 4.0
+        },
+        {
+          "km": 77.65,
+          "elevation": 10,
+          "gradient": -4.0
+        },
+        {
+          "km": 84.5,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 91.35,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 103.91,
+          "elevation": 512,
+          "gradient": 4.0
+        },
+        {
+          "km": 116.48,
+          "elevation": 10,
+          "gradient": -4.0
+        },
+        {
+          "km": 123.33,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 130.18,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 142.74,
+          "elevation": 512,
+          "gradient": 4.0
+        },
+        {
+          "km": 155.3,
+          "elevation": 10,
+          "gradient": -4.0
+        },
+        {
+          "km": 162.15,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 169.0,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 175.0,
+          "elevation": 250,
+          "gradient": 4.0
+        }
+      ]
+    },
+    {
+      "name": "Giro d'Italia 2026 Stage 13 - Alessandria to Verbania",
+      "terrain": "Hills",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 11.25,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 22.5,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 33.75,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 36.75,
+          "elevation": 250,
+          "gradient": 5.0
+        },
+        {
+          "km": 39.75,
+          "elevation": 400,
+          "gradient": 5.0
+        },
+        {
+          "km": 42.75,
+          "elevation": 250,
+          "gradient": -5.0
+        },
+        {
+          "km": 45.75,
+          "elevation": 100,
+          "gradient": -5.0
+        },
+        {
+          "km": 57.0,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 68.25,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 79.5,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 86.5,
+          "elevation": 450,
+          "gradient": 5.0
+        },
+        {
+          "km": 93.5,
+          "elevation": 800,
+          "gradient": 5.0
+        },
+        {
+          "km": 100.5,
+          "elevation": 450,
+          "gradient": -5.0
+        },
+        {
+          "km": 107.5,
+          "elevation": 100,
+          "gradient": -5.0
+        },
+        {
+          "km": 118.75,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 130.0,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 141.25,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 147.25,
+          "elevation": 400,
+          "gradient": 5.0
+        },
+        {
+          "km": 153.25,
+          "elevation": 100,
+          "gradient": -5.0
+        },
+        {
+          "km": 164.5,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 175.75,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 187.0,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 189.0,
+          "elevation": 200,
+          "gradient": 5.0
+        }
+      ]
+    },
+    {
+      "name": "Giro d'Italia 2026 Stage 14 - Aosta to Pila",
+      "terrain": "Mountains",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 550,
+          "gradient": 0.0
+        },
+        {
+          "km": 2.82,
+          "elevation": 550,
+          "gradient": 0.0
+        },
+        {
+          "km": 5.63,
+          "elevation": 550,
+          "gradient": 0.0
+        },
+        {
+          "km": 10.23,
+          "elevation": 872,
+          "gradient": 7.0
+        },
+        {
+          "km": 14.84,
+          "elevation": 1194,
+          "gradient": 7.0
+        },
+        {
+          "km": 19.44,
+          "elevation": 1517,
+          "gradient": 7.0
+        },
+        {
+          "km": 23.47,
+          "elevation": 1275,
+          "gradient": -6.0
+        },
+        {
+          "km": 27.5,
+          "elevation": 1033,
+          "gradient": -6.0
+        },
+        {
+          "km": 31.52,
+          "elevation": 792,
+          "gradient": -6.0
+        },
+        {
+          "km": 35.55,
+          "elevation": 550,
+          "gradient": -6.0
+        },
+        {
+          "km": 38.37,
+          "elevation": 550,
+          "gradient": 0.0
+        },
+        {
+          "km": 41.18,
+          "elevation": 550,
+          "gradient": 0.0
+        },
+        {
+          "km": 45.79,
+          "elevation": 872,
+          "gradient": 7.0
+        },
+        {
+          "km": 50.39,
+          "elevation": 1194,
+          "gradient": 7.0
+        },
+        {
+          "km": 54.99,
+          "elevation": 1517,
+          "gradient": 7.0
+        },
+        {
+          "km": 60.36,
+          "elevation": 1194,
+          "gradient": -6.0
+        },
+        {
+          "km": 65.73,
+          "elevation": 872,
+          "gradient": -6.0
+        },
+        {
+          "km": 71.1,
+          "elevation": 550,
+          "gradient": -6.0
+        },
+        {
+          "km": 73.92,
+          "elevation": 550,
+          "gradient": 0.0
+        },
+        {
+          "km": 76.73,
+          "elevation": 550,
+          "gradient": 0.0
+        },
+        {
+          "km": 81.34,
+          "elevation": 872,
+          "gradient": 7.0
+        },
+        {
+          "km": 85.94,
+          "elevation": 1194,
+          "gradient": 7.0
+        },
+        {
+          "km": 90.54,
+          "elevation": 1517,
+          "gradient": 7.0
+        },
+        {
+          "km": 95.91,
+          "elevation": 1194,
+          "gradient": -6.0
+        },
+        {
+          "km": 101.28,
+          "elevation": 872,
+          "gradient": -6.0
+        },
+        {
+          "km": 106.65,
+          "elevation": 550,
+          "gradient": -6.0
+        },
+        {
+          "km": 109.47,
+          "elevation": 550,
+          "gradient": 0.0
+        },
+        {
+          "km": 112.29,
+          "elevation": 550,
+          "gradient": 0.0
+        },
+        {
+          "km": 117.46,
+          "elevation": 912,
+          "gradient": 7.0
+        },
+        {
+          "km": 122.64,
+          "elevation": 1275,
+          "gradient": 7.0
+        },
+        {
+          "km": 127.82,
+          "elevation": 1638,
+          "gradient": 7.0
+        },
+        {
+          "km": 133.0,
+          "elevation": 2000,
+          "gradient": 7.0
+        }
+      ]
+    },
+    {
+      "name": "Giro d'Italia 2026 Stage 15 - Voghera to Milan",
+      "terrain": "Flat",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 9.8,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 19.6,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 29.4,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 39.2,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 49.0,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 51.5,
+          "elevation": 200,
+          "gradient": 4.0
+        },
+        {
+          "km": 54.0,
+          "elevation": 100,
+          "gradient": -4.0
+        },
+        {
+          "km": 63.8,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 73.6,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 83.4,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 93.2,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 103.0,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 105.5,
+          "elevation": 200,
+          "gradient": 4.0
+        },
+        {
+          "km": 108.0,
+          "elevation": 100,
+          "gradient": -4.0
+        },
+        {
+          "km": 117.8,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 127.6,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 137.4,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 147.2,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 157.0,
+          "elevation": 100,
+          "gradient": 0.0
+        }
+      ]
+    },
+    {
+      "name": "Giro d'Italia 2026 Stage 16 - Bellinzona to Carì",
+      "terrain": "Mountains",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 250,
+          "gradient": 0.0
+        },
+        {
+          "km": 2.96,
+          "elevation": 250,
+          "gradient": 0.0
+        },
+        {
+          "km": 5.92,
+          "elevation": 250,
+          "gradient": 0.0
+        },
+        {
+          "km": 8.88,
+          "elevation": 250,
+          "gradient": 0.0
+        },
+        {
+          "km": 9.71,
+          "elevation": 300,
+          "gradient": 6.0
+        },
+        {
+          "km": 10.54,
+          "elevation": 250,
+          "gradient": -6.0
+        },
+        {
+          "km": 13.5,
+          "elevation": 250,
+          "gradient": 0.0
+        },
+        {
+          "km": 16.46,
+          "elevation": 250,
+          "gradient": 0.0
+        },
+        {
+          "km": 19.42,
+          "elevation": 250,
+          "gradient": 0.0
+        },
+        {
+          "km": 23.72,
+          "elevation": 508,
+          "gradient": 6.0
+        },
+        {
+          "km": 28.03,
+          "elevation": 767,
+          "gradient": 6.0
+        },
+        {
+          "km": 32.33,
+          "elevation": 1025,
+          "gradient": 6.0
+        },
+        {
+          "km": 36.64,
+          "elevation": 1283,
+          "gradient": 6.0
+        },
+        {
+          "km": 40.94,
+          "elevation": 1542,
+          "gradient": 6.0
+        },
+        {
+          "km": 45.25,
+          "elevation": 1800,
+          "gradient": 6.0
+        },
+        {
+          "km": 49.56,
+          "elevation": 1542,
+          "gradient": -6.0
+        },
+        {
+          "km": 53.86,
+          "elevation": 1283,
+          "gradient": -6.0
+        },
+        {
+          "km": 58.17,
+          "elevation": 1025,
+          "gradient": -6.0
+        },
+        {
+          "km": 62.47,
+          "elevation": 767,
+          "gradient": -6.0
+        },
+        {
+          "km": 66.78,
+          "elevation": 508,
+          "gradient": -6.0
+        },
+        {
+          "km": 71.08,
+          "elevation": 250,
+          "gradient": -6.0
+        },
+        {
+          "km": 75.52,
+          "elevation": 250,
+          "gradient": 0.0
+        },
+        {
+          "km": 79.96,
+          "elevation": 250,
+          "gradient": 0.0
+        },
+        {
+          "km": 80.79,
+          "elevation": 300,
+          "gradient": 6.0
+        },
+        {
+          "km": 81.62,
+          "elevation": 250,
+          "gradient": -6.0
+        },
+        {
+          "km": 86.06,
+          "elevation": 250,
+          "gradient": 0.0
+        },
+        {
+          "km": 90.5,
+          "elevation": 250,
+          "gradient": 0.0
+        },
+        {
+          "km": 95.0,
+          "elevation": 520,
+          "gradient": 6.0
+        },
+        {
+          "km": 99.5,
+          "elevation": 790,
+          "gradient": 6.0
+        },
+        {
+          "km": 104.0,
+          "elevation": 1060,
+          "gradient": 6.0
+        },
+        {
+          "km": 108.5,
+          "elevation": 1330,
+          "gradient": 6.0
+        },
+        {
+          "km": 113.0,
+          "elevation": 1600,
+          "gradient": 6.0
+        }
+      ]
+    },
+    {
+      "name": "Giro d'Italia 2026 Stage 17 - Cassano d'Adda to Andalo",
+      "terrain": "Hills",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 11.04,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 22.09,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 28.5,
+          "elevation": 420,
+          "gradient": 5.0
+        },
+        {
+          "km": 34.91,
+          "elevation": 741,
+          "gradient": 5.0
+        },
+        {
+          "km": 41.32,
+          "elevation": 420,
+          "gradient": -5.0
+        },
+        {
+          "km": 47.73,
+          "elevation": 100,
+          "gradient": -5.0
+        },
+        {
+          "km": 58.77,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 69.82,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 80.82,
+          "elevation": 650,
+          "gradient": 5.0
+        },
+        {
+          "km": 91.82,
+          "elevation": 1200,
+          "gradient": 5.0
+        },
+        {
+          "km": 102.82,
+          "elevation": 650,
+          "gradient": -5.0
+        },
+        {
+          "km": 113.82,
+          "elevation": 100,
+          "gradient": -5.0
+        },
+        {
+          "km": 121.18,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 128.55,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 135.91,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 142.32,
+          "elevation": 420,
+          "gradient": 5.0
+        },
+        {
+          "km": 148.73,
+          "elevation": 741,
+          "gradient": 5.0
+        },
+        {
+          "km": 155.14,
+          "elevation": 420,
+          "gradient": -5.0
+        },
+        {
+          "km": 161.55,
+          "elevation": 100,
+          "gradient": -5.0
+        },
+        {
+          "km": 172.59,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 183.64,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 192.82,
+          "elevation": 559,
+          "gradient": 5.0
+        },
+        {
+          "km": 202.0,
+          "elevation": 1018,
+          "gradient": 5.0
+        }
+      ]
+    },
+    {
+      "name": "Giro d'Italia 2026 Stage 18 - Fai della Paganella to Pieve di Soligo",
+      "terrain": "Hills",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 1000,
+          "gradient": 0.0
+        },
+        {
+          "km": 8.88,
+          "elevation": 1000,
+          "gradient": 0.0
+        },
+        {
+          "km": 17.75,
+          "elevation": 1000,
+          "gradient": 0.0
+        },
+        {
+          "km": 20.67,
+          "elevation": 1146,
+          "gradient": 5.0
+        },
+        {
+          "km": 27.65,
+          "elevation": 797,
+          "gradient": -5.0
+        },
+        {
+          "km": 34.62,
+          "elevation": 449,
+          "gradient": -5.0
+        },
+        {
+          "km": 41.6,
+          "elevation": 100,
+          "gradient": -5.0
+        },
+        {
+          "km": 50.47,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 59.35,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 66.68,
+          "elevation": 467,
+          "gradient": 5.0
+        },
+        {
+          "km": 74.01,
+          "elevation": 833,
+          "gradient": 5.0
+        },
+        {
+          "km": 81.35,
+          "elevation": 1200,
+          "gradient": 5.0
+        },
+        {
+          "km": 88.68,
+          "elevation": 833,
+          "gradient": -5.0
+        },
+        {
+          "km": 96.01,
+          "elevation": 467,
+          "gradient": -5.0
+        },
+        {
+          "km": 103.35,
+          "elevation": 100,
+          "gradient": -5.0
+        },
+        {
+          "km": 112.22,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 121.1,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 129.13,
+          "elevation": 502,
+          "gradient": 5.0
+        },
+        {
+          "km": 137.17,
+          "elevation": 904,
+          "gradient": 5.0
+        },
+        {
+          "km": 145.21,
+          "elevation": 502,
+          "gradient": -5.0
+        },
+        {
+          "km": 153.25,
+          "elevation": 100,
+          "gradient": -5.0
+        },
+        {
+          "km": 159.17,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 165.08,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 171.0,
+          "elevation": 100,
+          "gradient": 0.0
+        }
+      ]
+    },
+    {
+      "name": "Giro d'Italia 2026 Stage 19 - Feltre to Piani di Pezzè",
+      "terrain": "Mountains",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 300,
+          "gradient": 0.0
+        },
+        {
+          "km": 3.91,
+          "elevation": 300,
+          "gradient": 0.0
+        },
+        {
+          "km": 8.44,
+          "elevation": 617,
+          "gradient": 7.0
+        },
+        {
+          "km": 12.97,
+          "elevation": 934,
+          "gradient": 7.0
+        },
+        {
+          "km": 17.5,
+          "elevation": 1251,
+          "gradient": 7.0
+        },
+        {
+          "km": 22.78,
+          "elevation": 934,
+          "gradient": -6.0
+        },
+        {
+          "km": 28.07,
+          "elevation": 617,
+          "gradient": -6.0
+        },
+        {
+          "km": 33.35,
+          "elevation": 300,
+          "gradient": -6.0
+        },
+        {
+          "km": 37.26,
+          "elevation": 300,
+          "gradient": 0.0
+        },
+        {
+          "km": 42.79,
+          "elevation": 687,
+          "gradient": 7.0
+        },
+        {
+          "km": 48.31,
+          "elevation": 1073,
+          "gradient": 7.0
+        },
+        {
+          "km": 53.83,
+          "elevation": 1460,
+          "gradient": 7.0
+        },
+        {
+          "km": 59.35,
+          "elevation": 1846,
+          "gradient": 7.0
+        },
+        {
+          "km": 64.88,
+          "elevation": 2233,
+          "gradient": 7.0
+        },
+        {
+          "km": 71.32,
+          "elevation": 1846,
+          "gradient": -6.0
+        },
+        {
+          "km": 77.76,
+          "elevation": 1460,
+          "gradient": -6.0
+        },
+        {
+          "km": 84.21,
+          "elevation": 1073,
+          "gradient": -6.0
+        },
+        {
+          "km": 90.65,
+          "elevation": 687,
+          "gradient": -6.0
+        },
+        {
+          "km": 97.09,
+          "elevation": 300,
+          "gradient": -6.0
+        },
+        {
+          "km": 99.05,
+          "elevation": 300,
+          "gradient": 0.0
+        },
+        {
+          "km": 101.01,
+          "elevation": 300,
+          "gradient": 0.0
+        },
+        {
+          "km": 105.54,
+          "elevation": 617,
+          "gradient": 7.0
+        },
+        {
+          "km": 110.06,
+          "elevation": 934,
+          "gradient": 7.0
+        },
+        {
+          "km": 114.59,
+          "elevation": 1251,
+          "gradient": 7.0
+        },
+        {
+          "km": 119.88,
+          "elevation": 934,
+          "gradient": -6.0
+        },
+        {
+          "km": 125.16,
+          "elevation": 617,
+          "gradient": -6.0
+        },
+        {
+          "km": 130.44,
+          "elevation": 300,
+          "gradient": -6.0
+        },
+        {
+          "km": 132.4,
+          "elevation": 300,
+          "gradient": 0.0
+        },
+        {
+          "km": 134.36,
+          "elevation": 300,
+          "gradient": 0.0
+        },
+        {
+          "km": 139.9,
+          "elevation": 688,
+          "gradient": 7.0
+        },
+        {
+          "km": 145.45,
+          "elevation": 1077,
+          "gradient": 7.0
+        },
+        {
+          "km": 151.0,
+          "elevation": 1465,
+          "gradient": 7.0
+        }
+      ]
+    },
+    {
+      "name": "Giro d'Italia 2026 Stage 20 - Gemona del Friuli to Piancavallo",
+      "terrain": "Mountains",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 6.39,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 12.78,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 19.17,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 25.57,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 31.88,
+          "elevation": 542,
+          "gradient": 7.0
+        },
+        {
+          "km": 38.18,
+          "elevation": 983,
+          "gradient": 7.0
+        },
+        {
+          "km": 45.55,
+          "elevation": 542,
+          "gradient": -6.0
+        },
+        {
+          "km": 52.91,
+          "elevation": 100,
+          "gradient": -6.0
+        },
+        {
+          "km": 59.3,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 65.69,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 72.08,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 78.47,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 84.78,
+          "elevation": 542,
+          "gradient": 7.0
+        },
+        {
+          "km": 91.09,
+          "elevation": 983,
+          "gradient": 7.0
+        },
+        {
+          "km": 98.45,
+          "elevation": 542,
+          "gradient": -6.0
+        },
+        {
+          "km": 105.81,
+          "elevation": 100,
+          "gradient": -6.0
+        },
+        {
+          "km": 112.2,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 118.6,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 124.99,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 131.38,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 137.69,
+          "elevation": 542,
+          "gradient": 7.0
+        },
+        {
+          "km": 144.0,
+          "elevation": 983,
+          "gradient": 7.0
+        },
+        {
+          "km": 151.36,
+          "elevation": 542,
+          "gradient": -6.0
+        },
+        {
+          "km": 158.72,
+          "elevation": 100,
+          "gradient": -6.0
+        },
+        {
+          "km": 165.11,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 171.5,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 177.89,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 184.29,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 189.52,
+          "elevation": 467,
+          "gradient": 7.0
+        },
+        {
+          "km": 194.76,
+          "elevation": 833,
+          "gradient": 7.0
+        },
+        {
+          "km": 200.0,
+          "elevation": 1200,
+          "gradient": 7.0
+        }
+      ]
+    },
+    {
+      "name": "Giro d'Italia 2026 Stage 21 - Rome to Rome",
+      "terrain": "Flat",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 50,
+          "gradient": 0.0
+        },
+        {
+          "km": 8.83,
+          "elevation": 50,
+          "gradient": 0.0
+        },
+        {
+          "km": 17.67,
+          "elevation": 50,
+          "gradient": 0.0
+        },
+        {
+          "km": 20.17,
+          "elevation": 150,
+          "gradient": 4.0
+        },
+        {
+          "km": 22.67,
+          "elevation": 50,
+          "gradient": -4.0
+        },
+        {
+          "km": 40.33,
+          "elevation": 50,
+          "gradient": 0.0
+        },
+        {
+          "km": 42.83,
+          "elevation": 150,
+          "gradient": 4.0
+        },
+        {
+          "km": 45.33,
+          "elevation": 50,
+          "gradient": -4.0
+        },
+        {
+          "km": 63.0,
+          "elevation": 50,
+          "gradient": 0.0
+        },
+        {
+          "km": 65.5,
+          "elevation": 150,
+          "gradient": 4.0
+        },
+        {
+          "km": 68.0,
+          "elevation": 50,
+          "gradient": -4.0
+        },
+        {
+          "km": 76.83,
+          "elevation": 50,
+          "gradient": 0.0
+        },
+        {
+          "km": 85.67,
+          "elevation": 50,
+          "gradient": 0.0
+        },
+        {
+          "km": 88.17,
+          "elevation": 150,
+          "gradient": 4.0
+        },
+        {
+          "km": 90.67,
+          "elevation": 50,
+          "gradient": -4.0
+        },
+        {
+          "km": 99.5,
+          "elevation": 50,
+          "gradient": 0.0
+        },
+        {
+          "km": 108.33,
+          "elevation": 50,
+          "gradient": 0.0
+        },
+        {
+          "km": 110.83,
+          "elevation": 150,
+          "gradient": 4.0
+        },
+        {
+          "km": 113.33,
+          "elevation": 50,
+          "gradient": -4.0
+        },
+        {
+          "km": 131.0,
+          "elevation": 50,
+          "gradient": 0.0
+        }
+      ]
+    }
+  ]
+}
