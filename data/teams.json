@@ -270,5 +270,165 @@
     "country": "FRA",
     "tier": "ProTeam",
     "reputation": 78
+  },
+  {
+    "id": "lidl_trek_future_racing",
+    "name": "Lidl–Trek Future Racing",
+    "code": "LTF",
+    "country": "USA",
+    "tier": "Continental",
+    "reputation": 62
+  },
+  {
+    "id": "red_bull_bora_hansgrohe_rookies",
+    "name": "Red Bull–Bora–Hansgrohe Rookies",
+    "code": "RBC",
+    "country": "GER",
+    "tier": "Continental",
+    "reputation": 60
+  },
+  {
+    "id": "soudal_quick_step_devo_team",
+    "name": "Soudal–Quick-Step Devo Team",
+    "code": "SQD",
+    "country": "BEL",
+    "tier": "Continental",
+    "reputation": 58
+  },
+  {
+    "id": "alpecin_premier_tech_development_team",
+    "name": "Alpecin–Premier Tech Development Team",
+    "code": "APD",
+    "country": "BEL",
+    "tier": "Continental",
+    "reputation": 56
+  },
+  {
+    "id": "decathlon_cma_cgm_development_team",
+    "name": "Decathlon–CMA CGM Development Team",
+    "code": "DAD",
+    "country": "FRA",
+    "tier": "Continental",
+    "reputation": 57
+  },
+  {
+    "id": "groupama_fdj_united_continental_team",
+    "name": "Groupama–FDJ United Continental Team",
+    "code": "CGF",
+    "country": "FRA",
+    "tier": "Continental",
+    "reputation": 54
+  },
+  {
+    "id": "bahrain_victorious_development_team",
+    "name": "Bahrain Victorious Development Team",
+    "code": "BVD",
+    "country": "BRN",
+    "tier": "Continental",
+    "reputation": 55
+  },
+  {
+    "id": "hagens_berman_jayco",
+    "name": "Hagens Berman Jayco",
+    "code": "HBG",
+    "country": "AUS",
+    "tier": "Continental",
+    "reputation": 52
+  },
+  {
+    "id": "ineos_grenadiers_racing_academy",
+    "name": "INEOS Grenadiers Racing Academy",
+    "code": "IGA",
+    "country": "GBR",
+    "tier": "Continental",
+    "reputation": 53
+  },
+  {
+    "id": "tirol_ktm_cycling_team",
+    "name": "Tirol KTM Cycling Team",
+    "code": "TIR",
+    "country": "AUT",
+    "tier": "Continental",
+    "reputation": 48
+  },
+  {
+    "id": "team_vorarlberg",
+    "name": "Team Vorarlberg",
+    "code": "VBG",
+    "country": "AUT",
+    "tier": "Continental",
+    "reputation": 46
+  },
+  {
+    "id": "van_rysel_roubaix",
+    "name": "Van Rysel–Roubaix",
+    "code": "VRR",
+    "country": "FRA",
+    "tier": "Continental",
+    "reputation": 45
+  },
+  {
+    "id": "st_michel_preference_home_auber93",
+    "name": "St. Michel–Preference Home–Auber93",
+    "code": "AUB",
+    "country": "FRA",
+    "tier": "Continental",
+    "reputation": 50
+  },
+  {
+    "id": "tarteletto_isorex",
+    "name": "Tarteletto–Isorex",
+    "code": "TIS",
+    "country": "BEL",
+    "tier": "Continental",
+    "reputation": 44
+  },
+  {
+    "id": "team_coloquick",
+    "name": "Team ColoQuick",
+    "code": "TCQ",
+    "country": "DEN",
+    "tier": "Continental",
+    "reputation": 42
+  },
+  {
+    "id": "att_investments",
+    "name": "ATT Investments",
+    "code": "ATT",
+    "country": "CZE",
+    "tier": "Continental",
+    "reputation": 43
+  },
+  {
+    "id": "fany_gastro_integray_l27",
+    "name": "Fany Gastro_Integray_L27",
+    "code": "FGI",
+    "country": "CZE",
+    "tier": "Continental",
+    "reputation": 40
+  },
+  {
+    "id": "kasper_crypto4me",
+    "name": "Kasper Crypto4me",
+    "code": "KCR",
+    "country": "CZE",
+    "tier": "Continental",
+    "reputation": 41
+  },
+  {
+    "id": "tufo_pardus_prostejov",
+    "name": "TUFO–Pardus Prostějov",
+    "code": "SKC",
+    "country": "CZE",
+    "tier": "Continental",
+    "reputation": 38
+  },
+  {
+    "id": "team_medellin_epm",
+    "name": "Team Medellín–EPM",
+    "code": "MED",
+    "country": "COL",
+    "tier": "Continental",
+    "reputation": 47
   }
 ]
