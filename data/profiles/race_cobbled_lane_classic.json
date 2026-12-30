@@ -1,0 +1,314 @@
+[
+  {
+    "km": 0.0,
+    "elevation": 26,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 4.49,
+    "elevation": 25,
+    "gradient": -0.0,
+    "surface": "road"
+  },
+  {
+    "km": 8.98,
+    "elevation": 25,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 13.46,
+    "elevation": 24,
+    "gradient": -0.0,
+    "surface": "road"
+  },
+  {
+    "km": 17.95,
+    "elevation": 22,
+    "gradient": -0.0,
+    "surface": "road"
+  },
+  {
+    "km": 22.44,
+    "elevation": 21,
+    "gradient": -0.0,
+    "surface": "road"
+  },
+  {
+    "km": 26.93,
+    "elevation": 22,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 31.41,
+    "elevation": 22,
+    "gradient": 0.0,
+    "surface": "cobbles",
+    "sector": "Troisvilles",
+    "stars": 3
+  },
+  {
+    "km": 35.9,
+    "elevation": 21,
+    "gradient": -0.0,
+    "surface": "road"
+  },
+  {
+    "km": 40.39,
+    "elevation": 17,
+    "gradient": -0.1,
+    "surface": "road"
+  },
+  {
+    "km": 44.88,
+    "elevation": 17,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 49.37,
+    "elevation": 17,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 53.85,
+    "elevation": 18,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 58.34,
+    "elevation": 16,
+    "gradient": -0.0,
+    "surface": "cobbles",
+    "sector": "Trouée d'Arenberg",
+    "stars": 5
+  },
+  {
+    "km": 62.83,
+    "elevation": 17,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 67.32,
+    "elevation": 18,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 71.8,
+    "elevation": 18,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 76.29,
+    "elevation": 19,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 80.78,
+    "elevation": 21,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 85.27,
+    "elevation": 20,
+    "gradient": -0.0,
+    "surface": "road"
+  },
+  {
+    "km": 89.76,
+    "elevation": 22,
+    "gradient": 0.0,
+    "surface": "cobbles",
+    "sector": "Mons-en-Pévèle",
+    "stars": 5
+  },
+  {
+    "km": 94.24,
+    "elevation": 24,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 98.73,
+    "elevation": 22,
+    "gradient": -0.0,
+    "surface": "road"
+  },
+  {
+    "km": 103.22,
+    "elevation": 25,
+    "gradient": 0.1,
+    "surface": "road"
+  },
+  {
+    "km": 107.71,
+    "elevation": 25,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 112.19,
+    "elevation": 25,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 116.68,
+    "elevation": 25,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 121.17,
+    "elevation": 23,
+    "gradient": -0.0,
+    "surface": "road"
+  },
+  {
+    "km": 125.66,
+    "elevation": 23,
+    "gradient": 0.0,
+    "surface": "cobbles",
+    "sector": "Carrefour de l'Arbre",
+    "stars": 5
+  },
+  {
+    "km": 130.14,
+    "elevation": 23,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 134.63,
+    "elevation": 22,
+    "gradient": -0.0,
+    "surface": "road"
+  },
+  {
+    "km": 139.12,
+    "elevation": 20,
+    "gradient": -0.0,
+    "surface": "road"
+  },
+  {
+    "km": 143.61,
+    "elevation": 20,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 148.1,
+    "elevation": 18,
+    "gradient": -0.0,
+    "surface": "road"
+  },
+  {
+    "km": 152.58,
+    "elevation": 18,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 157.07,
+    "elevation": 18,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 161.56,
+    "elevation": 17,
+    "gradient": -0.0,
+    "surface": "cobbles",
+    "sector": "Grand Palis",
+    "stars": 4
+  },
+  {
+    "km": 166.05,
+    "elevation": 18,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 170.53,
+    "elevation": 16,
+    "gradient": -0.0,
+    "surface": "road"
+  },
+  {
+    "km": 175.02,
+    "elevation": 16,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 179.51,
+    "elevation": 17,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 184.0,
+    "elevation": 17,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 188.49,
+    "elevation": 20,
+    "gradient": 0.1,
+    "surface": "road"
+  },
+  {
+    "km": 192.97,
+    "elevation": 20,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 197.46,
+    "elevation": 20,
+    "gradient": 0.0,
+    "surface": "cobbles",
+    "sector": "Wattsign",
+    "stars": 3
+  },
+  {
+    "km": 201.95,
+    "elevation": 24,
+    "gradient": 0.1,
+    "surface": "road"
+  },
+  {
+    "km": 206.44,
+    "elevation": 22,
+    "gradient": -0.0,
+    "surface": "road"
+  },
+  {
+    "km": 210.92,
+    "elevation": 24,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 215.41,
+    "elevation": 25,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 219.9,
+    "elevation": 24,
+    "gradient": -0.0,
+    "surface": "road"
+  }
+]
