@@ -1,0 +1,202 @@
+[
+  {
+    "name": "Milan–San Remo",
+    "terrain": "Flat"
+  },
+  {
+    "name": "Tour of Flanders",
+    "terrain": "Cobbles"
+  },
+  {
+    "name": "Paris–Roubaix",
+    "terrain": "Cobbles"
+  },
+  {
+    "name": "Liège–Bastogne–Liège",
+    "terrain": "Hills"
+  },
+  {
+    "name": "Giro di Lombardia",
+    "terrain": "Hills"
+  },
+  {
+    "name": "Gent–Wevelgem",
+    "terrain": "Cobbles"
+  },
+  {
+    "name": "E3 Saxo Classic",
+    "terrain": "Cobbles"
+  },
+  {
+    "name": "Dwars door Vlaanderen",
+    "terrain": "Cobbles"
+  },
+  {
+    "name": "Scheldeprijs",
+    "terrain": "Cobbles"
+  },
+  {
+    "name": "Omloop Het Nieuwsblad",
+    "terrain": "Cobbles"
+  },
+  {
+    "name": "Kuurne–Brussels–Kuurne",
+    "terrain": "Hills"
+  },
+  {
+    "name": "Amstel Gold Race",
+    "terrain": "Hills"
+  },
+  {
+    "name": "Flèche Wallonne",
+    "terrain": "Hills"
+  },
+  {
+    "name": "Brabantse Pijl",
+    "terrain": "Hills"
+  },
+  {
+    "name": "Clásica San Sebastián",
+    "terrain": "Hills"
+  },
+  {
+    "name": "Giro dell'Emilia",
+    "terrain": "Hills"
+  },
+  {
+    "name": "Tre Valli Varesine",
+    "terrain": "Hills"
+  },
+  {
+    "name": "Gran Piemonte",
+    "terrain": "Hills"
+  },
+  {
+    "name": "Paris–Tours",
+    "terrain": "Flat"
+  },
+  {
+    "name": "Classic Brugge–De Panne",
+    "terrain": "Flat"
+  },
+  {
+    "name": "Nokere Koerse",
+    "terrain": "Flat"
+  },
+  {
+    "name": "Druivenkoers Overijse",
+    "terrain": "Flat"
+  },
+  {
+    "name": "Le Samyn",
+    "terrain": "Cobbles"
+  },
+  {
+    "name": "Tro-Bro Léon",
+    "terrain": "Cobbles"
+  },
+  {
+    "name": "Grand Prix de Denain",
+    "terrain": "Flat"
+  },
+  {
+    "name": "Grand Prix de Fourmies",
+    "terrain": "Flat"
+  },
+  {
+    "name": "Grand Prix de Plumelec",
+    "terrain": "Hills"
+  },
+  {
+    "name": "Grand Prix de la Somme",
+    "terrain": "Flat"
+  },
+  {
+    "name": "Polynormande",
+    "terrain": "Hills"
+  },
+  {
+    "name": "Tour du Finistère",
+    "terrain": "Hills"
+  },
+  {
+    "name": "Classic de l'Indre",
+    "terrain": "Hills"
+  },
+  {
+    "name": "Cholet-Pays de la Loire",
+    "terrain": "Hills"
+  },
+  {
+    "name": "Route Adélie de Vitré",
+    "terrain": "Hills"
+  },
+  {
+    "name": "Classic Loire Atlantique",
+    "terrain": "Hills"
+  },
+  {
+    "name": "Grand Prix de la Ville de Lillers",
+    "terrain": "Flat"
+  },
+  {
+    "name": "Grand Prix de la Ville de Pérenchies",
+    "terrain": "Flat"
+  },
+  {
+    "name": "Cadel Evans Great Ocean Road Race",
+    "terrain": "Hills"
+  },
+  {
+    "name": "RideLondon–Surrey Classic",
+    "terrain": "Flat"
+  },
+  {
+    "name": "Grand Prix de Montréal",
+    "terrain": "Hills"
+  },
+  {
+    "name": "Grand Prix de Québec",
+    "terrain": "Hills"
+  },
+  {
+    "name": "Clásica de Almería",
+    "terrain": "Flat"
+  },
+  {
+    "name": "Vuelta a Murcia",
+    "terrain": "Flat"
+  },
+  {
+    "name": "Trofeo Serra de Tramuntana",
+    "terrain": "Mountains"
+  },
+  {
+    "name": "Trofeo Palma",
+    "terrain": "Hills"
+  },
+  {
+    "name": "Trofeo Porreres-Felanitx-Ses Salines-Campos",
+    "terrain": "Hills"
+  },
+  {
+    "name": "Giro di Toscana",
+    "terrain": "Hills"
+  },
+  {
+    "name": "Giro del Veneto",
+    "terrain": "Hills"
+  },
+  {
+    "name": "Milano–Torino",
+    "terrain": "Hills"
+  },
+  {
+    "name": "Bordeaux–Paris",
+    "terrain": "Flat"
+  },
+  {
+    "name": "Paris–Bruxelles",
+    "terrain": "Flat"
+  }
+]
