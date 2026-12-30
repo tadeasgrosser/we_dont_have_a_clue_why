@@ -1,0 +1,2610 @@
+{
+  "races": [
+    {
+      "name": "TdF 2026 Stage 01 - Barcelona TTT",
+      "terrain": "TimeTrial",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 10,
+          "gradient": 0.0
+        },
+        {
+          "km": 1.0,
+          "elevation": 17,
+          "gradient": 0.7
+        },
+        {
+          "km": 2.1,
+          "elevation": 23,
+          "gradient": 0.5
+        },
+        {
+          "km": 3.1,
+          "elevation": 24,
+          "gradient": 0.1
+        },
+        {
+          "km": 4.1,
+          "elevation": 23,
+          "gradient": -0.1
+        },
+        {
+          "km": 5.2,
+          "elevation": 26,
+          "gradient": 0.3
+        },
+        {
+          "km": 6.2,
+          "elevation": 34,
+          "gradient": 0.8
+        },
+        {
+          "km": 7.2,
+          "elevation": 49,
+          "gradient": 1.5
+        },
+        {
+          "km": 8.3,
+          "elevation": 69,
+          "gradient": 1.8
+        },
+        {
+          "km": 9.3,
+          "elevation": 90,
+          "gradient": 2.1
+        },
+        {
+          "km": 10.3,
+          "elevation": 109,
+          "gradient": 1.9
+        },
+        {
+          "km": 11.3,
+          "elevation": 120,
+          "gradient": 1.1
+        },
+        {
+          "km": 12.4,
+          "elevation": 122,
+          "gradient": 0.2
+        },
+        {
+          "km": 13.4,
+          "elevation": 132,
+          "gradient": 1.0
+        },
+        {
+          "km": 14.4,
+          "elevation": 171,
+          "gradient": 3.9
+        },
+        {
+          "km": 15.5,
+          "elevation": 210,
+          "gradient": 3.5
+        },
+        {
+          "km": 16.5,
+          "elevation": 191,
+          "gradient": -1.9
+        },
+        {
+          "km": 17.5,
+          "elevation": 139,
+          "gradient": -5.2
+        },
+        {
+          "km": 18.6,
+          "elevation": 110,
+          "gradient": -2.6
+        },
+        {
+          "km": 19.6,
+          "elevation": 107,
+          "gradient": -0.3
+        }
+      ]
+    },
+    {
+      "name": "TdF 2026 Stage 02 - Tarragona to Barcelona",
+      "terrain": "Hills",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 18,
+          "gradient": 0.0
+        },
+        {
+          "km": 8.9,
+          "elevation": 47,
+          "gradient": 0.3
+        },
+        {
+          "km": 17.7,
+          "elevation": 103,
+          "gradient": 0.6
+        },
+        {
+          "km": 26.6,
+          "elevation": 360,
+          "gradient": 2.9
+        },
+        {
+          "km": 35.5,
+          "elevation": 764,
+          "gradient": 4.5
+        },
+        {
+          "km": 44.3,
+          "elevation": 968,
+          "gradient": 2.3
+        },
+        {
+          "km": 53.2,
+          "elevation": 1115,
+          "gradient": 1.7
+        },
+        {
+          "km": 62.1,
+          "elevation": 1582,
+          "gradient": 5.2
+        },
+        {
+          "km": 70.9,
+          "elevation": 1985,
+          "gradient": 4.6
+        },
+        {
+          "km": 79.8,
+          "elevation": 1758,
+          "gradient": -2.6
+        },
+        {
+          "km": 88.7,
+          "elevation": 1304,
+          "gradient": -5.1
+        },
+        {
+          "km": 97.6,
+          "elevation": 1367,
+          "gradient": 0.7
+        },
+        {
+          "km": 106.4,
+          "elevation": 1609,
+          "gradient": 2.7
+        },
+        {
+          "km": 115.3,
+          "elevation": 1381,
+          "gradient": -2.6
+        },
+        {
+          "km": 124.2,
+          "elevation": 1225,
+          "gradient": -1.8
+        },
+        {
+          "km": 133.0,
+          "elevation": 1452,
+          "gradient": 2.6
+        },
+        {
+          "km": 141.9,
+          "elevation": 1276,
+          "gradient": -2.0
+        },
+        {
+          "km": 150.8,
+          "elevation": 808,
+          "gradient": -5.3
+        },
+        {
+          "km": 159.6,
+          "elevation": 349,
+          "gradient": -5.2
+        },
+        {
+          "km": 168.5,
+          "elevation": 107,
+          "gradient": -2.7
+        }
+      ]
+    },
+    {
+      "name": "TdF 2026 Stage 03 - Granollers to Les Angles",
+      "terrain": "Mountains",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 120,
+          "gradient": 0.0
+        },
+        {
+          "km": 7.3,
+          "elevation": 170,
+          "gradient": 0.7
+        },
+        {
+          "km": 14.5,
+          "elevation": 276,
+          "gradient": 1.5
+        },
+        {
+          "km": 21.8,
+          "elevation": 517,
+          "gradient": 3.3
+        },
+        {
+          "km": 29.0,
+          "elevation": 904,
+          "gradient": 5.4
+        },
+        {
+          "km": 36.3,
+          "elevation": 1334,
+          "gradient": 5.9
+        },
+        {
+          "km": 43.5,
+          "elevation": 1717,
+          "gradient": 5.3
+        },
+        {
+          "km": 50.8,
+          "elevation": 2090,
+          "gradient": 5.1
+        },
+        {
+          "km": 58.0,
+          "elevation": 2502,
+          "gradient": 5.7
+        },
+        {
+          "km": 65.3,
+          "elevation": 2855,
+          "gradient": 4.8
+        },
+        {
+          "km": 72.6,
+          "elevation": 3043,
+          "gradient": 2.6
+        },
+        {
+          "km": 79.8,
+          "elevation": 3160,
+          "gradient": 1.6
+        },
+        {
+          "km": 87.1,
+          "elevation": 3367,
+          "gradient": 2.8
+        },
+        {
+          "km": 94.3,
+          "elevation": 3596,
+          "gradient": 3.2
+        },
+        {
+          "km": 101.6,
+          "elevation": 3637,
+          "gradient": 0.6
+        },
+        {
+          "km": 108.8,
+          "elevation": 3516,
+          "gradient": -1.7
+        },
+        {
+          "km": 116.1,
+          "elevation": 3484,
+          "gradient": -0.4
+        },
+        {
+          "km": 123.3,
+          "elevation": 3622,
+          "gradient": 1.9
+        },
+        {
+          "km": 130.6,
+          "elevation": 3769,
+          "gradient": 2.0
+        },
+        {
+          "km": 137.9,
+          "elevation": 3818,
+          "gradient": 0.7
+        },
+        {
+          "km": 145.1,
+          "elevation": 3766,
+          "gradient": -0.7
+        },
+        {
+          "km": 152.4,
+          "elevation": 3558,
+          "gradient": -2.8
+        },
+        {
+          "km": 159.6,
+          "elevation": 3149,
+          "gradient": -5.7
+        },
+        {
+          "km": 166.9,
+          "elevation": 2660,
+          "gradient": -6.7
+        },
+        {
+          "km": 174.1,
+          "elevation": 2196,
+          "gradient": -6.4
+        },
+        {
+          "km": 181.4,
+          "elevation": 1739,
+          "gradient": -6.3
+        },
+        {
+          "km": 188.6,
+          "elevation": 1363,
+          "gradient": -5.2
+        },
+        {
+          "km": 195.9,
+          "elevation": 1200,
+          "gradient": -2.2
+        }
+      ]
+    },
+    {
+      "name": "TdF 2026 Stage 04 - Carcassonne to Foix",
+      "terrain": "Hills",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 100,
+          "gradient": 0.0
+        },
+        {
+          "km": 9.6,
+          "elevation": 150,
+          "gradient": 0.5
+        },
+        {
+          "km": 19.1,
+          "elevation": 427,
+          "gradient": 2.9
+        },
+        {
+          "km": 28.7,
+          "elevation": 937,
+          "gradient": 5.3
+        },
+        {
+          "km": 38.3,
+          "elevation": 1394,
+          "gradient": 4.8
+        },
+        {
+          "km": 47.9,
+          "elevation": 1694,
+          "gradient": 3.1
+        },
+        {
+          "km": 57.4,
+          "elevation": 1985,
+          "gradient": 3.1
+        },
+        {
+          "km": 67.0,
+          "elevation": 2105,
+          "gradient": 1.2
+        },
+        {
+          "km": 76.6,
+          "elevation": 1964,
+          "gradient": -1.5
+        },
+        {
+          "km": 86.2,
+          "elevation": 2042,
+          "gradient": 0.8
+        },
+        {
+          "km": 95.7,
+          "elevation": 2450,
+          "gradient": 4.3
+        },
+        {
+          "km": 105.3,
+          "elevation": 2656,
+          "gradient": 2.1
+        },
+        {
+          "km": 114.9,
+          "elevation": 2621,
+          "gradient": -0.4
+        },
+        {
+          "km": 124.5,
+          "elevation": 2624,
+          "gradient": 0.0
+        },
+        {
+          "km": 134.0,
+          "elevation": 2461,
+          "gradient": -1.7
+        },
+        {
+          "km": 143.6,
+          "elevation": 2089,
+          "gradient": -3.9
+        },
+        {
+          "km": 153.2,
+          "elevation": 1720,
+          "gradient": -3.8
+        },
+        {
+          "km": 162.8,
+          "elevation": 1282,
+          "gradient": -4.6
+        },
+        {
+          "km": 172.3,
+          "elevation": 823,
+          "gradient": -4.8
+        },
+        {
+          "km": 181.9,
+          "elevation": 400,
+          "gradient": -4.4
+        }
+      ]
+    },
+    {
+      "name": "TdF 2026 Stage 05 - Lannemezan to Pau",
+      "terrain": "Flat",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 400,
+          "gradient": 0.0
+        },
+        {
+          "km": 8.3,
+          "elevation": 446,
+          "gradient": 0.6
+        },
+        {
+          "km": 16.7,
+          "elevation": 662,
+          "gradient": 2.6
+        },
+        {
+          "km": 25.0,
+          "elevation": 1000,
+          "gradient": 4.1
+        },
+        {
+          "km": 33.3,
+          "elevation": 1270,
+          "gradient": 3.3
+        },
+        {
+          "km": 41.7,
+          "elevation": 1352,
+          "gradient": 1.0
+        },
+        {
+          "km": 50.0,
+          "elevation": 1355,
+          "gradient": 0.0
+        },
+        {
+          "km": 58.3,
+          "elevation": 1457,
+          "gradient": 1.2
+        },
+        {
+          "km": 66.7,
+          "elevation": 1637,
+          "gradient": 2.1
+        },
+        {
+          "km": 75.0,
+          "elevation": 1773,
+          "gradient": 1.6
+        },
+        {
+          "km": 83.3,
+          "elevation": 1873,
+          "gradient": 1.2
+        },
+        {
+          "km": 91.6,
+          "elevation": 1991,
+          "gradient": 1.4
+        },
+        {
+          "km": 100.0,
+          "elevation": 2000,
+          "gradient": 0.1
+        },
+        {
+          "km": 108.3,
+          "elevation": 1761,
+          "gradient": -2.9
+        },
+        {
+          "km": 116.6,
+          "elevation": 1394,
+          "gradient": -4.4
+        },
+        {
+          "km": 125.0,
+          "elevation": 1079,
+          "gradient": -3.7
+        },
+        {
+          "km": 133.3,
+          "elevation": 780,
+          "gradient": -3.6
+        },
+        {
+          "km": 141.6,
+          "elevation": 469,
+          "gradient": -3.7
+        },
+        {
+          "km": 150.0,
+          "elevation": 253,
+          "gradient": -2.6
+        },
+        {
+          "km": 158.3,
+          "elevation": 150,
+          "gradient": -1.2
+        }
+      ]
+    },
+    {
+      "name": "TdF 2026 Stage 06 - Pau to Gavarnie-Gèdre",
+      "terrain": "Mountains",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 150,
+          "gradient": 0.0
+        },
+        {
+          "km": 6.9,
+          "elevation": 245,
+          "gradient": 1.4
+        },
+        {
+          "km": 13.8,
+          "elevation": 435,
+          "gradient": 2.8
+        },
+        {
+          "km": 20.7,
+          "elevation": 744,
+          "gradient": 4.5
+        },
+        {
+          "km": 27.6,
+          "elevation": 1120,
+          "gradient": 5.4
+        },
+        {
+          "km": 34.5,
+          "elevation": 1465,
+          "gradient": 5.0
+        },
+        {
+          "km": 41.4,
+          "elevation": 1752,
+          "gradient": 4.2
+        },
+        {
+          "km": 48.3,
+          "elevation": 2041,
+          "gradient": 4.2
+        },
+        {
+          "km": 55.2,
+          "elevation": 2369,
+          "gradient": 4.8
+        },
+        {
+          "km": 62.1,
+          "elevation": 2719,
+          "gradient": 5.1
+        },
+        {
+          "km": 69.0,
+          "elevation": 3084,
+          "gradient": 5.3
+        },
+        {
+          "km": 75.9,
+          "elevation": 3453,
+          "gradient": 5.3
+        },
+        {
+          "km": 82.8,
+          "elevation": 3776,
+          "gradient": 4.7
+        },
+        {
+          "km": 89.7,
+          "elevation": 4012,
+          "gradient": 3.4
+        },
+        {
+          "km": 96.5,
+          "elevation": 4170,
+          "gradient": 2.3
+        },
+        {
+          "km": 103.4,
+          "elevation": 4250,
+          "gradient": 1.2
+        },
+        {
+          "km": 110.3,
+          "elevation": 4222,
+          "gradient": -0.4
+        },
+        {
+          "km": 117.2,
+          "elevation": 4098,
+          "gradient": -1.8
+        },
+        {
+          "km": 124.1,
+          "elevation": 3936,
+          "gradient": -2.3
+        },
+        {
+          "km": 131.0,
+          "elevation": 3768,
+          "gradient": -2.4
+        },
+        {
+          "km": 137.9,
+          "elevation": 3593,
+          "gradient": -2.5
+        },
+        {
+          "km": 144.8,
+          "elevation": 3385,
+          "gradient": -3.0
+        },
+        {
+          "km": 151.7,
+          "elevation": 3095,
+          "gradient": -4.2
+        },
+        {
+          "km": 158.6,
+          "elevation": 2731,
+          "gradient": -5.3
+        },
+        {
+          "km": 165.5,
+          "elevation": 2376,
+          "gradient": -5.1
+        },
+        {
+          "km": 172.4,
+          "elevation": 2026,
+          "gradient": -5.1
+        },
+        {
+          "km": 179.3,
+          "elevation": 1683,
+          "gradient": -5.0
+        },
+        {
+          "km": 186.2,
+          "elevation": 1500,
+          "gradient": -2.7
+        }
+      ]
+    },
+    {
+      "name": "TdF 2026 Stage 07 - Hagetmau to Bordeaux",
+      "terrain": "Flat",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 80,
+          "gradient": 0.0
+        },
+        {
+          "km": 9.2,
+          "elevation": 120,
+          "gradient": 0.4
+        },
+        {
+          "km": 18.4,
+          "elevation": 186,
+          "gradient": 0.7
+        },
+        {
+          "km": 27.6,
+          "elevation": 279,
+          "gradient": 1.0
+        },
+        {
+          "km": 36.9,
+          "elevation": 388,
+          "gradient": 1.2
+        },
+        {
+          "km": 46.1,
+          "elevation": 498,
+          "gradient": 1.2
+        },
+        {
+          "km": 55.3,
+          "elevation": 606,
+          "gradient": 1.2
+        },
+        {
+          "km": 64.5,
+          "elevation": 726,
+          "gradient": 1.3
+        },
+        {
+          "km": 73.7,
+          "elevation": 853,
+          "gradient": 1.4
+        },
+        {
+          "km": 82.9,
+          "elevation": 930,
+          "gradient": 0.8
+        },
+        {
+          "km": 92.2,
+          "elevation": 885,
+          "gradient": -0.5
+        },
+        {
+          "km": 101.4,
+          "elevation": 727,
+          "gradient": -1.7
+        },
+        {
+          "km": 110.6,
+          "elevation": 556,
+          "gradient": -1.9
+        },
+        {
+          "km": 119.8,
+          "elevation": 467,
+          "gradient": -1.0
+        },
+        {
+          "km": 129.0,
+          "elevation": 445,
+          "gradient": -0.2
+        },
+        {
+          "km": 138.2,
+          "elevation": 397,
+          "gradient": -0.5
+        },
+        {
+          "km": 147.5,
+          "elevation": 285,
+          "gradient": -1.2
+        },
+        {
+          "km": 156.7,
+          "elevation": 153,
+          "gradient": -1.4
+        },
+        {
+          "km": 165.9,
+          "elevation": 58,
+          "gradient": -1.0
+        },
+        {
+          "km": 175.1,
+          "elevation": 20,
+          "gradient": -0.4
+        }
+      ]
+    },
+    {
+      "name": "TdF 2026 Stage 08 - Périgueux to Bergerac",
+      "terrain": "Flat",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 60,
+          "gradient": 0.0
+        },
+        {
+          "km": 9.5,
+          "elevation": 97,
+          "gradient": 0.4
+        },
+        {
+          "km": 19.0,
+          "elevation": 175,
+          "gradient": 0.8
+        },
+        {
+          "km": 28.5,
+          "elevation": 330,
+          "gradient": 1.6
+        },
+        {
+          "km": 38.0,
+          "elevation": 525,
+          "gradient": 2.1
+        },
+        {
+          "km": 47.5,
+          "elevation": 676,
+          "gradient": 1.6
+        },
+        {
+          "km": 57.0,
+          "elevation": 780,
+          "gradient": 1.1
+        },
+        {
+          "km": 66.5,
+          "elevation": 914,
+          "gradient": 1.4
+        },
+        {
+          "km": 76.0,
+          "elevation": 1076,
+          "gradient": 1.7
+        },
+        {
+          "km": 85.5,
+          "elevation": 1132,
+          "gradient": 0.6
+        },
+        {
+          "km": 94.9,
+          "elevation": 1014,
+          "gradient": -1.3
+        },
+        {
+          "km": 104.4,
+          "elevation": 866,
+          "gradient": -1.6
+        },
+        {
+          "km": 113.9,
+          "elevation": 857,
+          "gradient": -0.1
+        },
+        {
+          "km": 123.4,
+          "elevation": 935,
+          "gradient": 0.8
+        },
+        {
+          "km": 132.9,
+          "elevation": 932,
+          "gradient": -0.0
+        },
+        {
+          "km": 142.4,
+          "elevation": 814,
+          "gradient": -1.2
+        },
+        {
+          "km": 151.9,
+          "elevation": 622,
+          "gradient": -2.0
+        },
+        {
+          "km": 161.4,
+          "elevation": 352,
+          "gradient": -2.8
+        },
+        {
+          "km": 170.9,
+          "elevation": 118,
+          "gradient": -2.5
+        },
+        {
+          "km": 180.4,
+          "elevation": 40,
+          "gradient": -0.8
+        }
+      ]
+    },
+    {
+      "name": "TdF 2026 Stage 09 - Malemort to Ussel",
+      "terrain": "Hills",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 200,
+          "gradient": 0.0
+        },
+        {
+          "km": 6.7,
+          "elevation": 243,
+          "gradient": 0.6
+        },
+        {
+          "km": 13.4,
+          "elevation": 396,
+          "gradient": 2.3
+        },
+        {
+          "km": 20.2,
+          "elevation": 712,
+          "gradient": 4.6
+        },
+        {
+          "km": 26.9,
+          "elevation": 1076,
+          "gradient": 5.4
+        },
+        {
+          "km": 33.6,
+          "elevation": 1385,
+          "gradient": 4.6
+        },
+        {
+          "km": 40.3,
+          "elevation": 1714,
+          "gradient": 4.9
+        },
+        {
+          "km": 47.1,
+          "elevation": 2081,
+          "gradient": 5.4
+        },
+        {
+          "km": 53.8,
+          "elevation": 2342,
+          "gradient": 3.9
+        },
+        {
+          "km": 60.5,
+          "elevation": 2472,
+          "gradient": 1.9
+        },
+        {
+          "km": 67.2,
+          "elevation": 2577,
+          "gradient": 1.6
+        },
+        {
+          "km": 73.9,
+          "elevation": 2648,
+          "gradient": 1.1
+        },
+        {
+          "km": 80.7,
+          "elevation": 2663,
+          "gradient": 0.2
+        },
+        {
+          "km": 87.4,
+          "elevation": 2756,
+          "gradient": 1.4
+        },
+        {
+          "km": 94.1,
+          "elevation": 2986,
+          "gradient": 3.4
+        },
+        {
+          "km": 100.8,
+          "elevation": 3184,
+          "gradient": 3.0
+        },
+        {
+          "km": 107.5,
+          "elevation": 3200,
+          "gradient": 0.2
+        },
+        {
+          "km": 114.3,
+          "elevation": 3010,
+          "gradient": -2.8
+        },
+        {
+          "km": 121.0,
+          "elevation": 2639,
+          "gradient": -5.5
+        },
+        {
+          "km": 127.7,
+          "elevation": 2197,
+          "gradient": -6.6
+        },
+        {
+          "km": 134.4,
+          "elevation": 1735,
+          "gradient": -6.9
+        },
+        {
+          "km": 141.2,
+          "elevation": 1192,
+          "gradient": -8.0
+        },
+        {
+          "km": 147.9,
+          "elevation": 749,
+          "gradient": -6.6
+        },
+        {
+          "km": 154.6,
+          "elevation": 600,
+          "gradient": -2.2
+        }
+      ]
+    },
+    {
+      "name": "TdF 2026 Stage 10 - Aurillac to Le Lioran",
+      "terrain": "Mountains",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 600,
+          "gradient": 0.0
+        },
+        {
+          "km": 6.2,
+          "elevation": 643,
+          "gradient": 0.7
+        },
+        {
+          "km": 12.3,
+          "elevation": 828,
+          "gradient": 3.0
+        },
+        {
+          "km": 18.5,
+          "elevation": 1202,
+          "gradient": 6.0
+        },
+        {
+          "km": 24.7,
+          "elevation": 1632,
+          "gradient": 6.9
+        },
+        {
+          "km": 30.9,
+          "elevation": 1978,
+          "gradient": 5.6
+        },
+        {
+          "km": 37.0,
+          "elevation": 2317,
+          "gradient": 5.6
+        },
+        {
+          "km": 43.2,
+          "elevation": 2717,
+          "gradient": 6.5
+        },
+        {
+          "km": 49.4,
+          "elevation": 3047,
+          "gradient": 5.3
+        },
+        {
+          "km": 55.5,
+          "elevation": 3240,
+          "gradient": 3.2
+        },
+        {
+          "km": 61.7,
+          "elevation": 3414,
+          "gradient": 2.8
+        },
+        {
+          "km": 67.9,
+          "elevation": 3598,
+          "gradient": 3.0
+        },
+        {
+          "km": 74.0,
+          "elevation": 3703,
+          "gradient": 1.7
+        },
+        {
+          "km": 80.2,
+          "elevation": 3796,
+          "gradient": 1.5
+        },
+        {
+          "km": 86.4,
+          "elevation": 4004,
+          "gradient": 3.4
+        },
+        {
+          "km": 92.6,
+          "elevation": 4222,
+          "gradient": 3.5
+        },
+        {
+          "km": 98.7,
+          "elevation": 4301,
+          "gradient": 1.3
+        },
+        {
+          "km": 104.9,
+          "elevation": 4328,
+          "gradient": 0.4
+        },
+        {
+          "km": 111.1,
+          "elevation": 4400,
+          "gradient": 1.2
+        },
+        {
+          "km": 117.2,
+          "elevation": 4396,
+          "gradient": -0.1
+        },
+        {
+          "km": 123.4,
+          "elevation": 4189,
+          "gradient": -3.3
+        },
+        {
+          "km": 129.6,
+          "elevation": 3802,
+          "gradient": -6.2
+        },
+        {
+          "km": 135.7,
+          "elevation": 3304,
+          "gradient": -8.2
+        },
+        {
+          "km": 141.9,
+          "elevation": 2809,
+          "gradient": -8.0
+        },
+        {
+          "km": 148.1,
+          "elevation": 2359,
+          "gradient": -7.3
+        },
+        {
+          "km": 154.3,
+          "elevation": 1843,
+          "gradient": -8.3
+        },
+        {
+          "km": 160.4,
+          "elevation": 1385,
+          "gradient": -7.5
+        },
+        {
+          "km": 166.6,
+          "elevation": 1200,
+          "gradient": -3.0
+        }
+      ]
+    },
+    {
+      "name": "TdF 2026 Stage 11 - Vichy to Nevers",
+      "terrain": "Flat",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 300,
+          "gradient": 0.0
+        },
+        {
+          "km": 8.5,
+          "elevation": 328,
+          "gradient": 0.3
+        },
+        {
+          "km": 17.0,
+          "elevation": 474,
+          "gradient": 1.7
+        },
+        {
+          "km": 25.5,
+          "elevation": 731,
+          "gradient": 3.0
+        },
+        {
+          "km": 34.0,
+          "elevation": 1001,
+          "gradient": 3.2
+        },
+        {
+          "km": 42.4,
+          "elevation": 1155,
+          "gradient": 1.8
+        },
+        {
+          "km": 50.9,
+          "elevation": 1174,
+          "gradient": 0.2
+        },
+        {
+          "km": 59.4,
+          "elevation": 1199,
+          "gradient": 0.3
+        },
+        {
+          "km": 67.9,
+          "elevation": 1357,
+          "gradient": 1.9
+        },
+        {
+          "km": 76.4,
+          "elevation": 1585,
+          "gradient": 2.7
+        },
+        {
+          "km": 84.9,
+          "elevation": 1700,
+          "gradient": 1.4
+        },
+        {
+          "km": 93.4,
+          "elevation": 1634,
+          "gradient": -0.8
+        },
+        {
+          "km": 101.9,
+          "elevation": 1485,
+          "gradient": -1.8
+        },
+        {
+          "km": 110.4,
+          "elevation": 1327,
+          "gradient": -1.9
+        },
+        {
+          "km": 118.9,
+          "elevation": 1106,
+          "gradient": -2.6
+        },
+        {
+          "km": 127.3,
+          "elevation": 796,
+          "gradient": -3.7
+        },
+        {
+          "km": 135.8,
+          "elevation": 496,
+          "gradient": -3.5
+        },
+        {
+          "km": 144.3,
+          "elevation": 316,
+          "gradient": -2.1
+        },
+        {
+          "km": 152.8,
+          "elevation": 242,
+          "gradient": -0.9
+        },
+        {
+          "km": 161.3,
+          "elevation": 200,
+          "gradient": -0.5
+        }
+      ]
+    },
+    {
+      "name": "TdF 2026 Stage 12 - Magny-Cours to Chalon-sur-Saône",
+      "terrain": "Flat",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 220,
+          "gradient": 0.0
+        },
+        {
+          "km": 9.4,
+          "elevation": 300,
+          "gradient": 0.9
+        },
+        {
+          "km": 18.9,
+          "elevation": 502,
+          "gradient": 2.1
+        },
+        {
+          "km": 28.3,
+          "elevation": 786,
+          "gradient": 3.0
+        },
+        {
+          "km": 37.7,
+          "elevation": 1022,
+          "gradient": 2.5
+        },
+        {
+          "km": 47.1,
+          "elevation": 1110,
+          "gradient": 0.9
+        },
+        {
+          "km": 56.6,
+          "elevation": 1158,
+          "gradient": 0.5
+        },
+        {
+          "km": 66.0,
+          "elevation": 1383,
+          "gradient": 2.4
+        },
+        {
+          "km": 75.4,
+          "elevation": 1766,
+          "gradient": 4.1
+        },
+        {
+          "km": 84.8,
+          "elevation": 2020,
+          "gradient": 2.7
+        },
+        {
+          "km": 94.3,
+          "elevation": 1986,
+          "gradient": -0.4
+        },
+        {
+          "km": 103.7,
+          "elevation": 1824,
+          "gradient": -1.7
+        },
+        {
+          "km": 113.1,
+          "elevation": 1707,
+          "gradient": -1.2
+        },
+        {
+          "km": 122.5,
+          "elevation": 1592,
+          "gradient": -1.2
+        },
+        {
+          "km": 132.0,
+          "elevation": 1409,
+          "gradient": -1.9
+        },
+        {
+          "km": 141.4,
+          "elevation": 1201,
+          "gradient": -2.2
+        },
+        {
+          "km": 150.8,
+          "elevation": 951,
+          "gradient": -2.7
+        },
+        {
+          "km": 160.2,
+          "elevation": 621,
+          "gradient": -3.5
+        },
+        {
+          "km": 169.7,
+          "elevation": 327,
+          "gradient": -3.1
+        },
+        {
+          "km": 179.1,
+          "elevation": 180,
+          "gradient": -1.6
+        }
+      ]
+    },
+    {
+      "name": "TdF 2026 Stage 13 - Dole to Belfort",
+      "terrain": "Hills",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 250,
+          "gradient": 0.0
+        },
+        {
+          "km": 8.9,
+          "elevation": 339,
+          "gradient": 1.0
+        },
+        {
+          "km": 17.9,
+          "elevation": 511,
+          "gradient": 1.9
+        },
+        {
+          "km": 26.8,
+          "elevation": 745,
+          "gradient": 2.6
+        },
+        {
+          "km": 35.8,
+          "elevation": 962,
+          "gradient": 2.4
+        },
+        {
+          "km": 44.7,
+          "elevation": 1143,
+          "gradient": 2.0
+        },
+        {
+          "km": 53.7,
+          "elevation": 1372,
+          "gradient": 2.5
+        },
+        {
+          "km": 62.6,
+          "elevation": 1675,
+          "gradient": 3.4
+        },
+        {
+          "km": 71.6,
+          "elevation": 1971,
+          "gradient": 3.3
+        },
+        {
+          "km": 80.5,
+          "elevation": 2238,
+          "gradient": 3.0
+        },
+        {
+          "km": 89.5,
+          "elevation": 2498,
+          "gradient": 2.9
+        },
+        {
+          "km": 98.4,
+          "elevation": 2650,
+          "gradient": 1.7
+        },
+        {
+          "km": 107.4,
+          "elevation": 2619,
+          "gradient": -0.3
+        },
+        {
+          "km": 116.3,
+          "elevation": 2538,
+          "gradient": -0.9
+        },
+        {
+          "km": 125.3,
+          "elevation": 2529,
+          "gradient": -0.1
+        },
+        {
+          "km": 134.2,
+          "elevation": 2529,
+          "gradient": 0.0
+        },
+        {
+          "km": 143.2,
+          "elevation": 2470,
+          "gradient": -0.7
+        },
+        {
+          "km": 152.1,
+          "elevation": 2343,
+          "gradient": -1.4
+        },
+        {
+          "km": 161.1,
+          "elevation": 2125,
+          "gradient": -2.4
+        },
+        {
+          "km": 170.0,
+          "elevation": 1846,
+          "gradient": -3.1
+        },
+        {
+          "km": 179.0,
+          "elevation": 1493,
+          "gradient": -3.9
+        },
+        {
+          "km": 187.9,
+          "elevation": 992,
+          "gradient": -5.6
+        },
+        {
+          "km": 196.9,
+          "elevation": 536,
+          "gradient": -5.1
+        },
+        {
+          "km": 205.8,
+          "elevation": 350,
+          "gradient": -2.1
+        }
+      ]
+    },
+    {
+      "name": "TdF 2026 Stage 14 - Mulhouse to Le Markstein",
+      "terrain": "Mountains",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 250,
+          "gradient": 0.0
+        },
+        {
+          "km": 5.8,
+          "elevation": 338,
+          "gradient": 1.5
+        },
+        {
+          "km": 11.5,
+          "elevation": 557,
+          "gradient": 3.8
+        },
+        {
+          "km": 17.3,
+          "elevation": 897,
+          "gradient": 5.9
+        },
+        {
+          "km": 23.0,
+          "elevation": 1148,
+          "gradient": 4.4
+        },
+        {
+          "km": 28.8,
+          "elevation": 1366,
+          "gradient": 3.8
+        },
+        {
+          "km": 34.5,
+          "elevation": 1802,
+          "gradient": 7.6
+        },
+        {
+          "km": 40.3,
+          "elevation": 2289,
+          "gradient": 8.4
+        },
+        {
+          "km": 46.0,
+          "elevation": 2633,
+          "gradient": 6.0
+        },
+        {
+          "km": 51.8,
+          "elevation": 3023,
+          "gradient": 6.7
+        },
+        {
+          "km": 57.5,
+          "elevation": 3441,
+          "gradient": 7.3
+        },
+        {
+          "km": 63.3,
+          "elevation": 3600,
+          "gradient": 2.7
+        },
+        {
+          "km": 69.0,
+          "elevation": 3637,
+          "gradient": 0.6
+        },
+        {
+          "km": 74.8,
+          "elevation": 3813,
+          "gradient": 3.0
+        },
+        {
+          "km": 80.5,
+          "elevation": 3876,
+          "gradient": 1.1
+        },
+        {
+          "km": 86.3,
+          "elevation": 3725,
+          "gradient": -2.6
+        },
+        {
+          "km": 92.0,
+          "elevation": 3741,
+          "gradient": 0.3
+        },
+        {
+          "km": 97.8,
+          "elevation": 3899,
+          "gradient": 2.7
+        },
+        {
+          "km": 103.5,
+          "elevation": 3836,
+          "gradient": -1.1
+        },
+        {
+          "km": 109.3,
+          "elevation": 3704,
+          "gradient": -2.3
+        },
+        {
+          "km": 115.0,
+          "elevation": 3701,
+          "gradient": -0.1
+        },
+        {
+          "km": 120.8,
+          "elevation": 3549,
+          "gradient": -2.6
+        },
+        {
+          "km": 126.5,
+          "elevation": 3209,
+          "gradient": -6.0
+        },
+        {
+          "km": 132.3,
+          "elevation": 2852,
+          "gradient": -6.2
+        },
+        {
+          "km": 138.0,
+          "elevation": 2309,
+          "gradient": -9.5
+        },
+        {
+          "km": 143.8,
+          "elevation": 1785,
+          "gradient": -9.0
+        },
+        {
+          "km": 149.5,
+          "elevation": 1412,
+          "gradient": -6.5
+        },
+        {
+          "km": 155.3,
+          "elevation": 1183,
+          "gradient": -3.9
+        }
+      ]
+    },
+    {
+      "name": "TdF 2026 Stage 15 - Champagnole to Plateau de Solaison",
+      "terrain": "Mountains",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 400,
+          "gradient": 0.0
+        },
+        {
+          "km": 6.8,
+          "elevation": 490,
+          "gradient": 1.3
+        },
+        {
+          "km": 13.6,
+          "elevation": 693,
+          "gradient": 3.0
+        },
+        {
+          "km": 20.4,
+          "elevation": 1032,
+          "gradient": 5.0
+        },
+        {
+          "km": 27.2,
+          "elevation": 1435,
+          "gradient": 5.9
+        },
+        {
+          "km": 34.1,
+          "elevation": 1842,
+          "gradient": 5.9
+        },
+        {
+          "km": 40.9,
+          "elevation": 2291,
+          "gradient": 6.6
+        },
+        {
+          "km": 47.7,
+          "elevation": 2771,
+          "gradient": 7.1
+        },
+        {
+          "km": 54.5,
+          "elevation": 3155,
+          "gradient": 5.6
+        },
+        {
+          "km": 61.3,
+          "elevation": 3405,
+          "gradient": 3.7
+        },
+        {
+          "km": 68.1,
+          "elevation": 3629,
+          "gradient": 3.3
+        },
+        {
+          "km": 74.9,
+          "elevation": 3825,
+          "gradient": 2.9
+        },
+        {
+          "km": 81.7,
+          "elevation": 3890,
+          "gradient": 1.0
+        },
+        {
+          "km": 88.5,
+          "elevation": 3906,
+          "gradient": 0.2
+        },
+        {
+          "km": 95.4,
+          "elevation": 4031,
+          "gradient": 1.8
+        },
+        {
+          "km": 102.2,
+          "elevation": 4190,
+          "gradient": 2.3
+        },
+        {
+          "km": 109.0,
+          "elevation": 4248,
+          "gradient": 0.9
+        },
+        {
+          "km": 115.8,
+          "elevation": 4279,
+          "gradient": 0.5
+        },
+        {
+          "km": 122.6,
+          "elevation": 4350,
+          "gradient": 1.0
+        },
+        {
+          "km": 129.4,
+          "elevation": 4345,
+          "gradient": -0.1
+        },
+        {
+          "km": 136.2,
+          "elevation": 4230,
+          "gradient": -1.7
+        },
+        {
+          "km": 143.0,
+          "elevation": 4045,
+          "gradient": -2.7
+        },
+        {
+          "km": 149.8,
+          "elevation": 3689,
+          "gradient": -5.2
+        },
+        {
+          "km": 156.7,
+          "elevation": 3184,
+          "gradient": -7.3
+        },
+        {
+          "km": 163.5,
+          "elevation": 2693,
+          "gradient": -7.2
+        },
+        {
+          "km": 170.3,
+          "elevation": 2156,
+          "gradient": -7.9
+        },
+        {
+          "km": 177.1,
+          "elevation": 1680,
+          "gradient": -7.0
+        },
+        {
+          "km": 183.9,
+          "elevation": 1508,
+          "gradient": -2.5
+        }
+      ]
+    },
+    {
+      "name": "TdF 2026 Stage 16 - Évian-les-Bains to Thonon-les-Bains ITT",
+      "terrain": "TimeTrial",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 370,
+          "gradient": 0.0
+        },
+        {
+          "km": 1.4,
+          "elevation": 373,
+          "gradient": 0.2
+        },
+        {
+          "km": 2.7,
+          "elevation": 408,
+          "gradient": 2.7
+        },
+        {
+          "km": 4.1,
+          "elevation": 491,
+          "gradient": 5.9
+        },
+        {
+          "km": 5.5,
+          "elevation": 599,
+          "gradient": 7.7
+        },
+        {
+          "km": 6.9,
+          "elevation": 672,
+          "gradient": 5.2
+        },
+        {
+          "km": 8.2,
+          "elevation": 683,
+          "gradient": 0.8
+        },
+        {
+          "km": 9.6,
+          "elevation": 679,
+          "gradient": -0.3
+        },
+        {
+          "km": 11.0,
+          "elevation": 719,
+          "gradient": 2.9
+        },
+        {
+          "km": 12.4,
+          "elevation": 784,
+          "gradient": 4.6
+        },
+        {
+          "km": 13.7,
+          "elevation": 804,
+          "gradient": 1.5
+        },
+        {
+          "km": 15.1,
+          "elevation": 774,
+          "gradient": -2.1
+        },
+        {
+          "km": 16.5,
+          "elevation": 774,
+          "gradient": 0.0
+        },
+        {
+          "km": 17.9,
+          "elevation": 833,
+          "gradient": 4.2
+        },
+        {
+          "km": 19.2,
+          "elevation": 836,
+          "gradient": 0.2
+        },
+        {
+          "km": 20.6,
+          "elevation": 717,
+          "gradient": -8.5
+        },
+        {
+          "km": 22.0,
+          "elevation": 614,
+          "gradient": -7.4
+        },
+        {
+          "km": 23.4,
+          "elevation": 553,
+          "gradient": -4.4
+        },
+        {
+          "km": 24.7,
+          "elevation": 456,
+          "gradient": -7.5
+        },
+        {
+          "km": 26.1,
+          "elevation": 420,
+          "gradient": -2.6
+        }
+      ]
+    },
+    {
+      "name": "TdF 2026 Stage 17 - Chambéry to Voiron",
+      "terrain": "Flat",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 250,
+          "gradient": 0.0
+        },
+        {
+          "km": 9.2,
+          "elevation": 306,
+          "gradient": 0.6
+        },
+        {
+          "km": 18.4,
+          "elevation": 561,
+          "gradient": 2.8
+        },
+        {
+          "km": 27.6,
+          "elevation": 949,
+          "gradient": 4.2
+        },
+        {
+          "km": 36.8,
+          "elevation": 1216,
+          "gradient": 2.9
+        },
+        {
+          "km": 46.0,
+          "elevation": 1328,
+          "gradient": 1.2
+        },
+        {
+          "km": 55.2,
+          "elevation": 1502,
+          "gradient": 1.9
+        },
+        {
+          "km": 64.4,
+          "elevation": 1679,
+          "gradient": 1.9
+        },
+        {
+          "km": 73.6,
+          "elevation": 1782,
+          "gradient": 1.1
+        },
+        {
+          "km": 82.8,
+          "elevation": 2061,
+          "gradient": 3.0
+        },
+        {
+          "km": 91.9,
+          "elevation": 2421,
+          "gradient": 4.0
+        },
+        {
+          "km": 101.1,
+          "elevation": 2450,
+          "gradient": 0.3
+        },
+        {
+          "km": 110.3,
+          "elevation": 2289,
+          "gradient": -1.7
+        },
+        {
+          "km": 119.5,
+          "elevation": 2176,
+          "gradient": -1.2
+        },
+        {
+          "km": 128.7,
+          "elevation": 1895,
+          "gradient": -3.1
+        },
+        {
+          "km": 137.9,
+          "elevation": 1487,
+          "gradient": -4.4
+        },
+        {
+          "km": 147.1,
+          "elevation": 1139,
+          "gradient": -3.8
+        },
+        {
+          "km": 156.3,
+          "elevation": 720,
+          "gradient": -4.6
+        },
+        {
+          "km": 165.5,
+          "elevation": 328,
+          "gradient": -4.3
+        },
+        {
+          "km": 174.7,
+          "elevation": 150,
+          "gradient": -1.9
+        }
+      ]
+    },
+    {
+      "name": "TdF 2026 Stage 18 - Voiron to Orcières-Merlette",
+      "terrain": "Mountains",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 150,
+          "gradient": 0.0
+        },
+        {
+          "km": 6.9,
+          "elevation": 277,
+          "gradient": 1.8
+        },
+        {
+          "km": 13.7,
+          "elevation": 506,
+          "gradient": 3.4
+        },
+        {
+          "km": 20.6,
+          "elevation": 831,
+          "gradient": 4.7
+        },
+        {
+          "km": 27.4,
+          "elevation": 1172,
+          "gradient": 5.0
+        },
+        {
+          "km": 34.3,
+          "elevation": 1456,
+          "gradient": 4.1
+        },
+        {
+          "km": 41.2,
+          "elevation": 1702,
+          "gradient": 3.6
+        },
+        {
+          "km": 48.0,
+          "elevation": 1972,
+          "gradient": 4.0
+        },
+        {
+          "km": 54.9,
+          "elevation": 2279,
+          "gradient": 4.4
+        },
+        {
+          "km": 61.7,
+          "elevation": 2614,
+          "gradient": 4.9
+        },
+        {
+          "km": 68.6,
+          "elevation": 2972,
+          "gradient": 5.2
+        },
+        {
+          "km": 75.5,
+          "elevation": 3322,
+          "gradient": 5.1
+        },
+        {
+          "km": 82.3,
+          "elevation": 3613,
+          "gradient": 4.3
+        },
+        {
+          "km": 89.2,
+          "elevation": 3830,
+          "gradient": 3.1
+        },
+        {
+          "km": 96.0,
+          "elevation": 3983,
+          "gradient": 2.3
+        },
+        {
+          "km": 102.9,
+          "elevation": 4050,
+          "gradient": 1.0
+        },
+        {
+          "km": 109.7,
+          "elevation": 4015,
+          "gradient": -0.5
+        },
+        {
+          "km": 116.6,
+          "elevation": 3920,
+          "gradient": -1.4
+        },
+        {
+          "km": 123.5,
+          "elevation": 3815,
+          "gradient": -1.5
+        },
+        {
+          "km": 130.3,
+          "elevation": 3716,
+          "gradient": -1.5
+        },
+        {
+          "km": 137.2,
+          "elevation": 3611,
+          "gradient": -1.5
+        },
+        {
+          "km": 144.0,
+          "elevation": 3452,
+          "gradient": -2.3
+        },
+        {
+          "km": 150.9,
+          "elevation": 3194,
+          "gradient": -3.7
+        },
+        {
+          "km": 157.8,
+          "elevation": 2899,
+          "gradient": -4.3
+        },
+        {
+          "km": 164.6,
+          "elevation": 2610,
+          "gradient": -4.3
+        },
+        {
+          "km": 171.5,
+          "elevation": 2257,
+          "gradient": -5.1
+        },
+        {
+          "km": 178.3,
+          "elevation": 1937,
+          "gradient": -4.7
+        },
+        {
+          "km": 185.2,
+          "elevation": 1825,
+          "gradient": -1.6
+        }
+      ]
+    },
+    {
+      "name": "TdF 2026 Stage 19 - Gap to Alpe d’Huez",
+      "terrain": "Mountains",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 750,
+          "gradient": 0.0
+        },
+        {
+          "km": 4.7,
+          "elevation": 850,
+          "gradient": 2.1
+        },
+        {
+          "km": 9.5,
+          "elevation": 1029,
+          "gradient": 3.7
+        },
+        {
+          "km": 14.2,
+          "elevation": 1314,
+          "gradient": 6.1
+        },
+        {
+          "km": 18.9,
+          "elevation": 1646,
+          "gradient": 7.1
+        },
+        {
+          "km": 23.7,
+          "elevation": 1923,
+          "gradient": 5.8
+        },
+        {
+          "km": 28.4,
+          "elevation": 2148,
+          "gradient": 4.8
+        },
+        {
+          "km": 33.2,
+          "elevation": 2436,
+          "gradient": 6.0
+        },
+        {
+          "km": 37.9,
+          "elevation": 2829,
+          "gradient": 8.4
+        },
+        {
+          "km": 42.6,
+          "elevation": 3229,
+          "gradient": 8.5
+        },
+        {
+          "km": 47.4,
+          "elevation": 3558,
+          "gradient": 6.9
+        },
+        {
+          "km": 52.1,
+          "elevation": 3848,
+          "gradient": 6.2
+        },
+        {
+          "km": 56.8,
+          "elevation": 4107,
+          "gradient": 5.5
+        },
+        {
+          "km": 61.6,
+          "elevation": 4250,
+          "gradient": 3.0
+        },
+        {
+          "km": 66.3,
+          "elevation": 4233,
+          "gradient": -0.4
+        },
+        {
+          "km": 71.1,
+          "elevation": 4151,
+          "gradient": -1.7
+        },
+        {
+          "km": 75.8,
+          "elevation": 4107,
+          "gradient": -0.9
+        },
+        {
+          "km": 80.5,
+          "elevation": 4081,
+          "gradient": -0.6
+        },
+        {
+          "km": 85.3,
+          "elevation": 4041,
+          "gradient": -0.8
+        },
+        {
+          "km": 90.0,
+          "elevation": 4017,
+          "gradient": -0.5
+        },
+        {
+          "km": 94.7,
+          "elevation": 3967,
+          "gradient": -1.1
+        },
+        {
+          "km": 99.5,
+          "elevation": 3764,
+          "gradient": -4.2
+        },
+        {
+          "km": 104.2,
+          "elevation": 3483,
+          "gradient": -6.0
+        },
+        {
+          "km": 109.0,
+          "elevation": 3306,
+          "gradient": -3.7
+        },
+        {
+          "km": 113.7,
+          "elevation": 3019,
+          "gradient": -6.1
+        },
+        {
+          "km": 118.4,
+          "elevation": 2441,
+          "gradient": -12.3
+        },
+        {
+          "km": 123.2,
+          "elevation": 1965,
+          "gradient": -9.9
+        },
+        {
+          "km": 127.9,
+          "elevation": 1836,
+          "gradient": -2.7
+        }
+      ]
+    },
+    {
+      "name": "TdF 2026 Stage 20 - Le Bourg-d’Oisans to Alpe d’Huez",
+      "terrain": "Mountains",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 718,
+          "gradient": 0.0
+        },
+        {
+          "km": 5.5,
+          "elevation": 775,
+          "gradient": 1.0
+        },
+        {
+          "km": 11.0,
+          "elevation": 884,
+          "gradient": 2.0
+        },
+        {
+          "km": 16.5,
+          "elevation": 1155,
+          "gradient": 4.9
+        },
+        {
+          "km": 22.1,
+          "elevation": 1615,
+          "gradient": 8.2
+        },
+        {
+          "km": 27.6,
+          "elevation": 2075,
+          "gradient": 8.4
+        },
+        {
+          "km": 33.1,
+          "elevation": 2360,
+          "gradient": 5.2
+        },
+        {
+          "km": 38.6,
+          "elevation": 2651,
+          "gradient": 5.3
+        },
+        {
+          "km": 44.1,
+          "elevation": 3217,
+          "gradient": 10.3
+        },
+        {
+          "km": 49.6,
+          "elevation": 3890,
+          "gradient": 12.2
+        },
+        {
+          "km": 55.1,
+          "elevation": 4291,
+          "gradient": 7.3
+        },
+        {
+          "km": 60.6,
+          "elevation": 4478,
+          "gradient": 3.4
+        },
+        {
+          "km": 66.2,
+          "elevation": 4829,
+          "gradient": 6.3
+        },
+        {
+          "km": 71.7,
+          "elevation": 5307,
+          "gradient": 8.7
+        },
+        {
+          "km": 77.2,
+          "elevation": 5450,
+          "gradient": 2.6
+        },
+        {
+          "km": 82.7,
+          "elevation": 5199,
+          "gradient": -4.6
+        },
+        {
+          "km": 88.2,
+          "elevation": 5071,
+          "gradient": -2.3
+        },
+        {
+          "km": 93.7,
+          "elevation": 5295,
+          "gradient": 4.1
+        },
+        {
+          "km": 99.2,
+          "elevation": 5440,
+          "gradient": 2.6
+        },
+        {
+          "km": 104.7,
+          "elevation": 5216,
+          "gradient": -4.1
+        },
+        {
+          "km": 110.3,
+          "elevation": 4998,
+          "gradient": -3.9
+        },
+        {
+          "km": 115.8,
+          "elevation": 5137,
+          "gradient": 2.5
+        },
+        {
+          "km": 121.3,
+          "elevation": 5346,
+          "gradient": 3.8
+        },
+        {
+          "km": 126.8,
+          "elevation": 5254,
+          "gradient": -1.7
+        },
+        {
+          "km": 132.3,
+          "elevation": 4997,
+          "gradient": -4.7
+        },
+        {
+          "km": 137.8,
+          "elevation": 4744,
+          "gradient": -4.6
+        },
+        {
+          "km": 143.3,
+          "elevation": 4269,
+          "gradient": -8.6
+        },
+        {
+          "km": 148.8,
+          "elevation": 3541,
+          "gradient": -13.2
+        },
+        {
+          "km": 154.4,
+          "elevation": 2925,
+          "gradient": -11.0
+        },
+        {
+          "km": 159.9,
+          "elevation": 2441,
+          "gradient": -8.8
+        },
+        {
+          "km": 165.4,
+          "elevation": 2008,
+          "gradient": -7.9
+        },
+        {
+          "km": 170.9,
+          "elevation": 1836,
+          "gradient": -3.1
+        }
+      ]
+    },
+    {
+      "name": "TdF 2026 Stage 21 - Thoiry to Paris",
+      "terrain": "Flat",
+      "profile": [
+        {
+          "km": 0.0,
+          "elevation": 150,
+          "gradient": 0.0
+        },
+        {
+          "km": 4.7,
+          "elevation": 136,
+          "gradient": -0.3
+        },
+        {
+          "km": 9.3,
+          "elevation": 122,
+          "gradient": -0.3
+        },
+        {
+          "km": 14.0,
+          "elevation": 121,
+          "gradient": -0.0
+        },
+        {
+          "km": 18.7,
+          "elevation": 135,
+          "gradient": 0.3
+        },
+        {
+          "km": 23.3,
+          "elevation": 151,
+          "gradient": 0.3
+        },
+        {
+          "km": 28.0,
+          "elevation": 152,
+          "gradient": 0.0
+        },
+        {
+          "km": 32.7,
+          "elevation": 128,
+          "gradient": -0.5
+        },
+        {
+          "km": 37.3,
+          "elevation": 89,
+          "gradient": -0.8
+        },
+        {
+          "km": 42.0,
+          "elevation": 58,
+          "gradient": -0.7
+        },
+        {
+          "km": 46.7,
+          "elevation": 70,
+          "gradient": 0.3
+        },
+        {
+          "km": 51.4,
+          "elevation": 155,
+          "gradient": 1.8
+        },
+        {
+          "km": 56.0,
+          "elevation": 291,
+          "gradient": 3.0
+        },
+        {
+          "km": 60.7,
+          "elevation": 377,
+          "gradient": 1.8
+        },
+        {
+          "km": 65.4,
+          "elevation": 361,
+          "gradient": -0.3
+        },
+        {
+          "km": 70.0,
+          "elevation": 336,
+          "gradient": -0.5
+        },
+        {
+          "km": 74.7,
+          "elevation": 313,
+          "gradient": -0.5
+        },
+        {
+          "km": 79.4,
+          "elevation": 222,
+          "gradient": -1.9
+        },
+        {
+          "km": 84.0,
+          "elevation": 104,
+          "gradient": -2.6
+        },
+        {
+          "km": 88.7,
+          "elevation": 30,
+          "gradient": -1.6
+        }
+      ]
+    }
+  ]
+}
