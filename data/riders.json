@@ -4,6 +4,7 @@
     "name": "Tadej Pogačar",
     "team": "uae_team_emirates_xrg",
     "country": "SLO",
+    "nationality": "Slovenia",
     "role": "GC Rider",
     "stats": {
       "mountains": 99,
@@ -22,6 +23,7 @@
     "name": "Isaac del Toro",
     "team": "uae_team_emirates_xrg",
     "country": "MEX",
+    "nationality": "Mexico",
     "role": "GC Rider",
     "stats": {
       "mountains": 99,
@@ -40,6 +42,7 @@
     "name": "Felix Großschartner",
     "team": "uae_team_emirates_xrg",
     "country": "AUT",
+    "nationality": "Austria",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 74,
@@ -58,6 +61,7 @@
     "name": "Brandon McNulty",
     "team": "uae_team_emirates_xrg",
     "country": "USA",
+    "nationality": "United States",
     "role": "All-rounder",
     "stats": {
       "mountains": 84,
@@ -76,6 +80,7 @@
     "name": "Nils Politt",
     "team": "uae_team_emirates_xrg",
     "country": "GER",
+    "nationality": "Germany",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -94,6 +99,7 @@
     "name": "Florian Vermeersch",
     "team": "uae_team_emirates_xrg",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Classics",
     "stats": {
       "mountains": 72,
@@ -112,6 +118,7 @@
     "name": "Tim Wellens",
     "team": "uae_team_emirates_xrg",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Puncheur",
     "stats": {
       "mountains": 80,
@@ -130,6 +137,7 @@
     "name": "Adam Yates",
     "team": "uae_team_emirates_xrg",
     "country": "GBR",
+    "nationality": "United Kingdom",
     "role": "GC Rider",
     "stats": {
       "mountains": 99,
@@ -148,6 +156,7 @@
     "name": "João Almeida",
     "team": "uae_team_emirates_xrg",
     "country": "POR",
+    "nationality": "Portugal",
     "role": "GC Rider",
     "stats": {
       "mountains": 99,
@@ -166,6 +175,7 @@
     "name": "Pavel Sivakov",
     "team": "uae_team_emirates_xrg",
     "country": "FRA",
+    "nationality": "France",
     "role": "Climber",
     "stats": {
       "mountains": 90,
@@ -184,6 +194,7 @@
     "name": "Jonas Vingegaard",
     "team": "team_visma_lease_a_bike",
     "country": "DEN",
+    "nationality": "Denmark",
     "role": "GC Rider",
     "stats": {
       "mountains": 99,
@@ -202,6 +213,7 @@
     "name": "Edoardo Affini",
     "team": "team_visma_lease_a_bike",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -220,6 +232,7 @@
     "name": "Bruno Armirail",
     "team": "team_visma_lease_a_bike",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -238,6 +251,7 @@
     "name": "Victor Campenaerts",
     "team": "team_visma_lease_a_bike",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 82,
@@ -256,6 +270,7 @@
     "name": "Per Strand Hagenes",
     "team": "team_visma_lease_a_bike",
     "country": "NOR",
+    "nationality": "Norway",
     "role": "Climber",
     "stats": {
       "mountains": 91,
@@ -274,6 +289,7 @@
     "name": "Matteo Jorgenson",
     "team": "team_visma_lease_a_bike",
     "country": "USA",
+    "nationality": "United States",
     "role": "All-rounder",
     "stats": {
       "mountains": 90,
@@ -292,6 +308,7 @@
     "name": "Sepp Kuss",
     "team": "team_visma_lease_a_bike",
     "country": "USA",
+    "nationality": "United States",
     "role": "GC Rider",
     "stats": {
       "mountains": 97,
@@ -310,6 +327,7 @@
     "name": "Davide Piganzoli",
     "team": "team_visma_lease_a_bike",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Climber",
     "stats": {
       "mountains": 92,
@@ -328,6 +346,7 @@
     "name": "Wout van Aert",
     "team": "team_visma_lease_a_bike",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Classics",
     "stats": {
       "mountains": 83,
@@ -346,6 +365,7 @@
     "name": "Simon Yates",
     "team": "team_visma_lease_a_bike",
     "country": "GBR",
+    "nationality": "United Kingdom",
     "role": "GC Rider",
     "stats": {
       "mountains": 99,
@@ -364,6 +384,7 @@
     "name": "Remco Evenepoel",
     "team": "red_bull_bora_hansgrohe",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "All-rounder",
     "stats": {
       "mountains": 94,
@@ -382,6 +403,7 @@
     "name": "Mattia Cattaneo",
     "team": "red_bull_bora_hansgrohe",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 79,
@@ -400,6 +422,7 @@
     "name": "Nico Denz",
     "team": "red_bull_bora_hansgrohe",
     "country": "GER",
+    "nationality": "Germany",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -418,6 +441,7 @@
     "name": "Jai Hindley",
     "team": "red_bull_bora_hansgrohe",
     "country": "AUS",
+    "nationality": "Australia",
     "role": "GC Rider",
     "stats": {
       "mountains": 98,
@@ -436,6 +460,7 @@
     "name": "Florian Lipowitz",
     "team": "red_bull_bora_hansgrohe",
     "country": "GER",
+    "nationality": "Germany",
     "role": "GC Rider",
     "stats": {
       "mountains": 99,
@@ -454,6 +479,7 @@
     "name": "Jan Tratnik",
     "team": "red_bull_bora_hansgrohe",
     "country": "SLO",
+    "nationality": "Slovenia",
     "role": "Puncheur",
     "stats": {
       "mountains": 82,
@@ -472,6 +498,7 @@
     "name": "Tim van Dijke",
     "team": "red_bull_bora_hansgrohe",
     "country": "NED",
+    "nationality": "Netherlands",
     "role": "Climber",
     "stats": {
       "mountains": 92,
@@ -490,6 +517,7 @@
     "name": "Maxim Van Gils",
     "team": "red_bull_bora_hansgrohe",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Puncheur",
     "stats": {
       "mountains": 84,
@@ -508,6 +536,7 @@
     "name": "Primož Roglič",
     "team": "red_bull_bora_hansgrohe",
     "country": "SLO",
+    "nationality": "Slovenia",
     "role": "GC Rider",
     "stats": {
       "mountains": 99,
@@ -526,6 +555,7 @@
     "name": "Daniel Martínez",
     "team": "red_bull_bora_hansgrohe",
     "country": "COL",
+    "nationality": "Colombia",
     "role": "Climber",
     "stats": {
       "mountains": 97,
@@ -544,6 +574,7 @@
     "name": "Juan Ayuso",
     "team": "lidl_trek",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "GC Rider",
     "stats": {
       "mountains": 99,
@@ -562,6 +593,7 @@
     "name": "Derek Gee-West",
     "team": "lidl_trek",
     "country": "CAN",
+    "nationality": "Canada",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 78,
@@ -580,6 +612,7 @@
     "name": "Mads Pedersen",
     "team": "lidl_trek",
     "country": "DEN",
+    "nationality": "Denmark",
     "role": "Classics",
     "stats": {
       "mountains": 79,
@@ -598,6 +631,7 @@
     "name": "Quinn Simmons",
     "team": "lidl_trek",
     "country": "USA",
+    "nationality": "United States",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -616,6 +650,7 @@
     "name": "Mattias Skjelmose",
     "team": "lidl_trek",
     "country": "DEN",
+    "nationality": "Denmark",
     "role": "All-rounder",
     "stats": {
       "mountains": 89,
@@ -634,6 +669,7 @@
     "name": "Toms Skujiņš",
     "team": "lidl_trek",
     "country": "LAT",
+    "nationality": "Latvia",
     "role": "Puncheur",
     "stats": {
       "mountains": 84,
@@ -652,6 +688,7 @@
     "name": "Mathias Vacek",
     "team": "lidl_trek",
     "country": "CZE",
+    "nationality": "Czech Republic",
     "role": "Climber",
     "stats": {
       "mountains": 91,
@@ -670,6 +707,7 @@
     "name": "Carlos Verona",
     "team": "lidl_trek",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Climber",
     "stats": {
       "mountains": 93,
@@ -688,6 +726,7 @@
     "name": "Jonathan Milan",
     "team": "lidl_trek",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Sprinter",
     "stats": {
       "mountains": 79,
@@ -706,6 +745,7 @@
     "name": "Giulio Ciccone",
     "team": "lidl_trek",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Climber",
     "stats": {
       "mountains": 95,
@@ -724,6 +764,7 @@
     "name": "Egan Bernal",
     "team": "ineos_grenadiers",
     "country": "COL",
+    "nationality": "Colombia",
     "role": "GC Rider",
     "stats": {
       "mountains": 99,
@@ -742,6 +783,7 @@
     "name": "Thymen Arensman",
     "team": "ineos_grenadiers",
     "country": "NED",
+    "nationality": "Netherlands",
     "role": "GC Rider",
     "stats": {
       "mountains": 98,
@@ -760,6 +802,7 @@
     "name": "Tobias Foss",
     "team": "ineos_grenadiers",
     "country": "NOR",
+    "nationality": "Norway",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 79,
@@ -778,6 +821,7 @@
     "name": "Filippo Ganna",
     "team": "ineos_grenadiers",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 82,
@@ -796,6 +840,7 @@
     "name": "Dorian Godon",
     "team": "ineos_grenadiers",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -814,6 +859,7 @@
     "name": "Michał Kwiatkowski",
     "team": "ineos_grenadiers",
     "country": "POL",
+    "nationality": "Poland",
     "role": "Classics",
     "stats": {
       "mountains": 79,
@@ -832,6 +878,7 @@
     "name": "Josh Tarling",
     "team": "ineos_grenadiers",
     "country": "GBR",
+    "nationality": "United Kingdom",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 78,
@@ -850,6 +897,7 @@
     "name": "Kévin Vauquelin",
     "team": "ineos_grenadiers",
     "country": "FRA",
+    "nationality": "France",
     "role": "Climber",
     "stats": {
       "mountains": 92,
@@ -868,6 +916,7 @@
     "name": "Magnus Sheffield",
     "team": "ineos_grenadiers",
     "country": "USA",
+    "nationality": "United States",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 80,
@@ -886,6 +935,7 @@
     "name": "Carlos Rodríguez",
     "team": "ineos_grenadiers",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Climber",
     "stats": {
       "mountains": 96,
@@ -904,6 +954,7 @@
     "name": "Tim Merlier",
     "team": "soudal_quick_step",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Sprinter",
     "stats": {
       "mountains": 80,
@@ -922,6 +973,7 @@
     "name": "Pascal Eenkhoorn",
     "team": "soudal_quick_step",
     "country": "NED",
+    "nationality": "Netherlands",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -940,6 +992,7 @@
     "name": "Valentin Paret-Peintre",
     "team": "soudal_quick_step",
     "country": "FRA",
+    "nationality": "France",
     "role": "Climber",
     "stats": {
       "mountains": 95,
@@ -958,6 +1011,7 @@
     "name": "Jasper Stuyven",
     "team": "soudal_quick_step",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Classics",
     "stats": {
       "mountains": 77,
@@ -976,6 +1030,7 @@
     "name": "Dylan van Baarle",
     "team": "soudal_quick_step",
     "country": "NED",
+    "nationality": "Netherlands",
     "role": "Classics",
     "stats": {
       "mountains": 77,
@@ -994,6 +1049,7 @@
     "name": "Bert Van Lerberghe",
     "team": "soudal_quick_step",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Classics",
     "stats": {
       "mountains": 74,
@@ -1012,6 +1068,7 @@
     "name": "Ilan Van Wilder",
     "team": "soudal_quick_step",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Puncheur",
     "stats": {
       "mountains": 82,
@@ -1030,6 +1087,7 @@
     "name": "Louis Vervaeke",
     "team": "soudal_quick_step",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Puncheur",
     "stats": {
       "mountains": 85,
@@ -1048,6 +1106,7 @@
     "name": "Mikel Landa",
     "team": "soudal_quick_step",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "GC Rider",
     "stats": {
       "mountains": 98,
@@ -1066,6 +1125,7 @@
     "name": "Maximilian Schachmann",
     "team": "soudal_quick_step",
     "country": "GER",
+    "nationality": "Germany",
     "role": "All-rounder",
     "stats": {
       "mountains": 83,
@@ -1084,6 +1144,7 @@
     "name": "Richard Carapaz",
     "team": "ef_education_easypost",
     "country": "ECU",
+    "nationality": "Ecuador",
     "role": "GC Rider",
     "stats": {
       "mountains": 99,
@@ -1102,6 +1163,7 @@
     "name": "Kasper Asgreen",
     "team": "ef_education_easypost",
     "country": "DEN",
+    "nationality": "Denmark",
     "role": "Classics",
     "stats": {
       "mountains": 77,
@@ -1120,6 +1182,7 @@
     "name": "Alex Baudin",
     "team": "ef_education_easypost",
     "country": "FRA",
+    "nationality": "France",
     "role": "Puncheur",
     "stats": {
       "mountains": 81,
@@ -1138,6 +1201,7 @@
     "name": "Ben Healy",
     "team": "ef_education_easypost",
     "country": "IRL",
+    "nationality": "Ireland",
     "role": "Climber",
     "stats": {
       "mountains": 96,
@@ -1156,6 +1220,7 @@
     "name": "Sean Quinn",
     "team": "ef_education_easypost",
     "country": "USA",
+    "nationality": "United States",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -1174,6 +1239,7 @@
     "name": "Georg Steinhauser",
     "team": "ef_education_easypost",
     "country": "GER",
+    "nationality": "Germany",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -1192,6 +1258,7 @@
     "name": "Michael Valgren",
     "team": "ef_education_easypost",
     "country": "DEN",
+    "nationality": "Denmark",
     "role": "Classics",
     "stats": {
       "mountains": 75,
@@ -1210,6 +1277,7 @@
     "name": "Max Walker",
     "team": "ef_education_easypost",
     "country": "GBR",
+    "nationality": "United Kingdom",
     "role": "Sprinter",
     "stats": {
       "mountains": 73,
@@ -1228,6 +1296,7 @@
     "name": "Neilson Powless",
     "team": "ef_education_easypost",
     "country": "USA",
+    "nationality": "United States",
     "role": "All-rounder",
     "stats": {
       "mountains": 90,
@@ -1246,6 +1315,7 @@
     "name": "Jefferson Alexander Cepeda",
     "team": "ef_education_easypost",
     "country": "ECU",
+    "nationality": "Ecuador",
     "role": "Climber",
     "stats": {
       "mountains": 96,
@@ -1264,6 +1334,7 @@
     "name": "Paul Seixas",
     "team": "decathlon_cma_cgm",
     "country": "FRA",
+    "nationality": "France",
     "role": "GC Rider",
     "stats": {
       "mountains": 99,
@@ -1282,6 +1353,7 @@
     "name": "Tiesj Benoot",
     "team": "decathlon_cma_cgm",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Puncheur",
     "stats": {
       "mountains": 85,
@@ -1300,6 +1372,7 @@
     "name": "Cees Bol",
     "team": "decathlon_cma_cgm",
     "country": "NED",
+    "nationality": "Netherlands",
     "role": "Sprinter",
     "stats": {
       "mountains": 77,
@@ -1318,6 +1391,7 @@
     "name": "Daan Hoole",
     "team": "decathlon_cma_cgm",
     "country": "NED",
+    "nationality": "Netherlands",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 78,
@@ -1336,6 +1410,7 @@
     "name": "Olav Kooij",
     "team": "decathlon_cma_cgm",
     "country": "NED",
+    "nationality": "Netherlands",
     "role": "Sprinter",
     "stats": {
       "mountains": 78,
@@ -1354,6 +1429,7 @@
     "name": "Aurélien Paret-Peintre",
     "team": "decathlon_cma_cgm",
     "country": "FRA",
+    "nationality": "France",
     "role": "Climber",
     "stats": {
       "mountains": 92,
@@ -1372,6 +1448,7 @@
     "name": "Nicolas Prodhomme",
     "team": "decathlon_cma_cgm",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -1390,6 +1467,7 @@
     "name": "Matthew Riccitello",
     "team": "decathlon_cma_cgm",
     "country": "USA",
+    "nationality": "United States",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -1408,6 +1486,7 @@
     "name": "Felix Gall",
     "team": "decathlon_cma_cgm",
     "country": "AUT",
+    "nationality": "Austria",
     "role": "GC Rider",
     "stats": {
       "mountains": 97,
@@ -1426,6 +1505,7 @@
     "name": "Stefan Bissegger",
     "team": "decathlon_cma_cgm",
     "country": "SUI",
+    "nationality": "Switzerland",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 78,
@@ -1444,6 +1524,7 @@
     "name": "Romain Grégoire",
     "team": "groupama_fdj_united",
     "country": "FRA",
+    "nationality": "France",
     "role": "GC Rider",
     "stats": {
       "mountains": 96,
@@ -1462,6 +1543,7 @@
     "name": "Clément Berthet",
     "team": "groupama_fdj_united",
     "country": "FRA",
+    "nationality": "France",
     "role": "Climber",
     "stats": {
       "mountains": 91,
@@ -1480,6 +1562,7 @@
     "name": "Clément Braz Afonso",
     "team": "groupama_fdj_united",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -1498,6 +1581,7 @@
     "name": "Ewen Costiou",
     "team": "groupama_fdj_united",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -1516,6 +1600,7 @@
     "name": "Lorenzo Germani",
     "team": "groupama_fdj_united",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Sprinter",
     "stats": {
       "mountains": 72,
@@ -1534,6 +1619,7 @@
     "name": "Guillaume Martin",
     "team": "groupama_fdj_united",
     "country": "FRA",
+    "nationality": "France",
     "role": "Climber",
     "stats": {
       "mountains": 97,
@@ -1552,6 +1638,7 @@
     "name": "Quentin Pacher",
     "team": "groupama_fdj_united",
     "country": "FRA",
+    "nationality": "France",
     "role": "Puncheur",
     "stats": {
       "mountains": 80,
@@ -1570,6 +1657,7 @@
     "name": "Clément Russo",
     "team": "groupama_fdj_united",
     "country": "FRA",
+    "nationality": "France",
     "role": "Sprinter",
     "stats": {
       "mountains": 73,
@@ -1588,6 +1676,7 @@
     "name": "David Gaudu",
     "team": "groupama_fdj_united",
     "country": "FRA",
+    "nationality": "France",
     "role": "GC Rider",
     "stats": {
       "mountains": 96,
@@ -1606,6 +1695,7 @@
     "name": "Rémi Cavagna",
     "team": "groupama_fdj_united",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 80,
@@ -1624,6 +1714,7 @@
     "name": "Cian Uijtdebroeks",
     "team": "movistar_team",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Climber",
     "stats": {
       "mountains": 94,
@@ -1642,6 +1733,7 @@
     "name": "Pablo Castrillo",
     "team": "movistar_team",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Climber",
     "stats": {
       "mountains": 90,
@@ -1660,6 +1752,7 @@
     "name": "Jefferson Alveiro Cepeda",
     "team": "movistar_team",
     "country": "ECU",
+    "nationality": "Ecuador",
     "role": "Climber",
     "stats": {
       "mountains": 94,
@@ -1678,6 +1771,7 @@
     "name": "Raúl García Pierna",
     "team": "movistar_team",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -1696,6 +1790,7 @@
     "name": "Michel Hessmann",
     "team": "movistar_team",
     "country": "GER",
+    "nationality": "Germany",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -1714,6 +1809,7 @@
     "name": "Nelson Oliveira",
     "team": "movistar_team",
     "country": "POR",
+    "nationality": "Portugal",
     "role": "Puncheur",
     "stats": {
       "mountains": 85,
@@ -1732,6 +1828,7 @@
     "name": "Javier Romo",
     "team": "movistar_team",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Climber",
     "stats": {
       "mountains": 93,
@@ -1750,6 +1847,7 @@
     "name": "Einer Rubio",
     "team": "movistar_team",
     "country": "COL",
+    "nationality": "Colombia",
     "role": "Climber",
     "stats": {
       "mountains": 93,
@@ -1768,6 +1866,7 @@
     "name": "Enric Mas",
     "team": "movistar_team",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "GC Rider",
     "stats": {
       "mountains": 96,
@@ -1786,6 +1885,7 @@
     "name": "Nairo Quintana",
     "team": "movistar_team",
     "country": "COL",
+    "nationality": "Colombia",
     "role": "GC Rider",
     "stats": {
       "mountains": 95,
@@ -1804,6 +1904,7 @@
     "name": "Lenny Martinez",
     "team": "bahrain_victorious",
     "country": "FRA",
+    "nationality": "France",
     "role": "GC Rider",
     "stats": {
       "mountains": 98,
@@ -1822,6 +1923,7 @@
     "name": "Phil Bauhaus",
     "team": "bahrain_victorious",
     "country": "GER",
+    "nationality": "Germany",
     "role": "Sprinter",
     "stats": {
       "mountains": 75,
@@ -1840,6 +1942,7 @@
     "name": "Damiano Caruso",
     "team": "bahrain_victorious",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "GC Rider",
     "stats": {
       "mountains": 97,
@@ -1858,6 +1961,7 @@
     "name": "Kamil Gradek",
     "team": "bahrain_victorious",
     "country": "POL",
+    "nationality": "Poland",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 78,
@@ -1876,6 +1980,7 @@
     "name": "Matej Mohorič",
     "team": "bahrain_victorious",
     "country": "SLO",
+    "nationality": "Slovenia",
     "role": "Classics",
     "stats": {
       "mountains": 76,
@@ -1894,6 +1999,7 @@
     "name": "Robert Stannard",
     "team": "bahrain_victorious",
     "country": "AUS",
+    "nationality": "Australia",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -1912,6 +2018,7 @@
     "name": "Antonio Tiberi",
     "team": "bahrain_victorious",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Climber",
     "stats": {
       "mountains": 94,
@@ -1930,6 +2037,7 @@
     "name": "Vlad Van Mechelen",
     "team": "bahrain_victorious",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Puncheur",
     "stats": {
       "mountains": 83,
@@ -1948,6 +2056,7 @@
     "name": "Pello Bilbao",
     "team": "bahrain_victorious",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "GC Rider",
     "stats": {
       "mountains": 96,
@@ -1966,6 +2075,7 @@
     "name": "Santiago Buitrago",
     "team": "bahrain_victorious",
     "country": "COL",
+    "nationality": "Colombia",
     "role": "Climber",
     "stats": {
       "mountains": 98,
@@ -1984,6 +2094,7 @@
     "name": "Ben O'Connor",
     "team": "team_jayco_alula",
     "country": "AUS",
+    "nationality": "Australia",
     "role": "GC Rider",
     "stats": {
       "mountains": 96,
@@ -2002,6 +2113,7 @@
     "name": "Pascal Ackermann",
     "team": "team_jayco_alula",
     "country": "GER",
+    "nationality": "Germany",
     "role": "Sprinter",
     "stats": {
       "mountains": 76,
@@ -2020,6 +2132,7 @@
     "name": "Luke Durbridge",
     "team": "team_jayco_alula",
     "country": "AUS",
+    "nationality": "Australia",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -2038,6 +2151,7 @@
     "name": "Felix Engelhardt",
     "team": "team_jayco_alula",
     "country": "GER",
+    "nationality": "Germany",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -2056,6 +2170,7 @@
     "name": "Michael Matthews",
     "team": "team_jayco_alula",
     "country": "AUS",
+    "nationality": "Australia",
     "role": "Classics",
     "stats": {
       "mountains": 80,
@@ -2074,6 +2189,7 @@
     "name": "Kelland O'Brien",
     "team": "team_jayco_alula",
     "country": "AUS",
+    "nationality": "Australia",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -2092,6 +2208,7 @@
     "name": "Luke Plapp",
     "team": "team_jayco_alula",
     "country": "AUS",
+    "nationality": "Australia",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -2110,6 +2227,7 @@
     "name": "Mauro Schmid",
     "team": "team_jayco_alula",
     "country": "SUI",
+    "nationality": "Switzerland",
     "role": "All-rounder",
     "stats": {
       "mountains": 88,
@@ -2128,6 +2246,7 @@
     "name": "Alessandro Covi",
     "team": "team_jayco_alula",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Puncheur",
     "stats": {
       "mountains": 85,
@@ -2146,6 +2265,7 @@
     "name": "Koen Bouwman",
     "team": "team_jayco_alula",
     "country": "NED",
+    "nationality": "Netherlands",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 78,
@@ -2164,6 +2284,7 @@
     "name": "Warren Barguil",
     "team": "team_picnic_postnl",
     "country": "FRA",
+    "nationality": "France",
     "role": "Puncheur",
     "stats": {
       "mountains": 83,
@@ -2182,6 +2303,7 @@
     "name": "Frits Biesterbos",
     "team": "team_picnic_postnl",
     "country": "NED",
+    "nationality": "Netherlands",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -2200,6 +2322,7 @@
     "name": "Pavel Bittner",
     "team": "team_picnic_postnl",
     "country": "CZE",
+    "nationality": "Czech Republic",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 80,
@@ -2218,6 +2341,7 @@
     "name": "John Degenkolb",
     "team": "team_picnic_postnl",
     "country": "GER",
+    "nationality": "Germany",
     "role": "Sprinter",
     "stats": {
       "mountains": 75,
@@ -2236,6 +2360,7 @@
     "name": "Robbe Dhondt",
     "team": "team_picnic_postnl",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -2254,6 +2379,7 @@
     "name": "Niklas Märkl",
     "team": "team_picnic_postnl",
     "country": "GER",
+    "nationality": "Germany",
     "role": "Sprinter",
     "stats": {
       "mountains": 74,
@@ -2272,6 +2398,7 @@
     "name": "Julius van den Berg",
     "team": "team_picnic_postnl",
     "country": "NED",
+    "nationality": "Netherlands",
     "role": "All-rounder",
     "stats": {
       "mountains": 85,
@@ -2290,6 +2417,7 @@
     "name": "Frank van den Broek",
     "team": "team_picnic_postnl",
     "country": "NED",
+    "nationality": "Netherlands",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -2308,6 +2436,7 @@
     "name": "Chris Hamilton",
     "team": "team_picnic_postnl",
     "country": "AUS",
+    "nationality": "Australia",
     "role": "GC Rider",
     "stats": {
       "mountains": 97,
@@ -2326,6 +2455,7 @@
     "name": "Timo Roosen",
     "team": "team_picnic_postnl",
     "country": "NED",
+    "nationality": "Netherlands",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 78,
@@ -2344,6 +2474,7 @@
     "name": "Arnaud De Lie",
     "team": "lotto_intermarche",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Sprinter",
     "stats": {
       "mountains": 78,
@@ -2362,6 +2493,7 @@
     "name": "Huub Artz",
     "team": "lotto_intermarche",
     "country": "NED",
+    "nationality": "Netherlands",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -2380,6 +2512,7 @@
     "name": "Jenno Berckmoes",
     "team": "lotto_intermarche",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Puncheur",
     "stats": {
       "mountains": 81,
@@ -2398,6 +2531,7 @@
     "name": "Lars Craps",
     "team": "lotto_intermarche",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -2416,6 +2550,7 @@
     "name": "Liam Slock",
     "team": "lotto_intermarche",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 78,
@@ -2434,6 +2569,7 @@
     "name": "Lennert Van Eetvelt",
     "team": "lotto_intermarche",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Climber",
     "stats": {
       "mountains": 95,
@@ -2452,6 +2588,7 @@
     "name": "Baptiste Veistroffer",
     "team": "lotto_intermarche",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -2470,6 +2607,7 @@
     "name": "Georg Zimmermann",
     "team": "lotto_intermarche",
     "country": "GER",
+    "nationality": "Germany",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -2488,6 +2626,7 @@
     "name": "Jarno Widar",
     "team": "lotto_intermarche",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Puncheur",
     "stats": {
       "mountains": 86,
@@ -2506,6 +2645,7 @@
     "name": "Jasper De Buyst",
     "team": "lotto_intermarche",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Classics",
     "stats": {
       "mountains": 73,
@@ -2524,6 +2664,7 @@
     "name": "Tobias Halland Johannessen",
     "team": "uno_x_mobility",
     "country": "NOR",
+    "nationality": "Norway",
     "role": "GC Rider",
     "stats": {
       "mountains": 96,
@@ -2542,6 +2683,7 @@
     "name": "Jonas Abrahamsen",
     "team": "uno_x_mobility",
     "country": "NOR",
+    "nationality": "Norway",
     "role": "Puncheur",
     "stats": {
       "mountains": 87,
@@ -2560,6 +2702,7 @@
     "name": "Anthon Charmig",
     "team": "uno_x_mobility",
     "country": "DEN",
+    "nationality": "Denmark",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -2578,6 +2721,7 @@
     "name": "Magnus Cort",
     "team": "uno_x_mobility",
     "country": "DEN",
+    "nationality": "Denmark",
     "role": "Classics",
     "stats": {
       "mountains": 77,
@@ -2596,6 +2740,7 @@
     "name": "Anders Halland Johannessen",
     "team": "uno_x_mobility",
     "country": "NOR",
+    "nationality": "Norway",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -2614,6 +2759,7 @@
     "name": "Anders Skaarseth",
     "team": "uno_x_mobility",
     "country": "NOR",
+    "nationality": "Norway",
     "role": "Climber",
     "stats": {
       "mountains": 91,
@@ -2632,6 +2778,7 @@
     "name": "Torstein Træen",
     "team": "uno_x_mobility",
     "country": "NOR",
+    "nationality": "Norway",
     "role": "Climber",
     "stats": {
       "mountains": 91,
@@ -2650,6 +2797,7 @@
     "name": "Søren Wærenskjold",
     "team": "uno_x_mobility",
     "country": "NOR",
+    "nationality": "Norway",
     "role": "Sprinter",
     "stats": {
       "mountains": 74,
@@ -2668,6 +2816,7 @@
     "name": "Sven Erik Bystrøm",
     "team": "uno_x_mobility",
     "country": "NOR",
+    "nationality": "Norway",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 79,
@@ -2686,6 +2835,7 @@
     "name": "Markus Hoelgaard",
     "team": "uno_x_mobility",
     "country": "NOR",
+    "nationality": "Norway",
     "role": "Climber",
     "stats": {
       "mountains": 93,
@@ -2704,6 +2854,7 @@
     "name": "Sergio Higuita",
     "team": "xds_astana_team",
     "country": "COL",
+    "nationality": "Colombia",
     "role": "GC Rider",
     "stats": {
       "mountains": 98,
@@ -2722,6 +2873,7 @@
     "name": "Davide Ballerini",
     "team": "xds_astana_team",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Classics",
     "stats": {
       "mountains": 78,
@@ -2740,6 +2892,7 @@
     "name": "Aaron Gate",
     "team": "xds_astana_team",
     "country": "NZL",
+    "nationality": "New Zealand",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -2758,6 +2911,7 @@
     "name": "Max Kanter",
     "team": "xds_astana_team",
     "country": "GER",
+    "nationality": "Germany",
     "role": "Sprinter",
     "stats": {
       "mountains": 74,
@@ -2776,6 +2930,7 @@
     "name": "Harold Tejada",
     "team": "xds_astana_team",
     "country": "COL",
+    "nationality": "Colombia",
     "role": "Climber",
     "stats": {
       "mountains": 91,
@@ -2794,6 +2949,7 @@
     "name": "Mike Teunissen",
     "team": "xds_astana_team",
     "country": "NED",
+    "nationality": "Netherlands",
     "role": "Classics",
     "stats": {
       "mountains": 77,
@@ -2812,6 +2968,7 @@
     "name": "Simone Velasco",
     "team": "xds_astana_team",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "All-rounder",
     "stats": {
       "mountains": 86,
@@ -2830,6 +2987,7 @@
     "name": "Nicolas Vinokurov",
     "team": "xds_astana_team",
     "country": "KAZ",
+    "nationality": "Kazakhstan",
     "role": "All-rounder",
     "stats": {
       "mountains": 83,
@@ -2848,6 +3006,7 @@
     "name": "Christian Scaroni",
     "team": "xds_astana_team",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "GC Rider",
     "stats": {
       "mountains": 96,
@@ -2866,6 +3025,7 @@
     "name": "Guillermo Thomas Silva",
     "team": "xds_astana_team",
     "country": "URU",
+    "nationality": "Uruguay",
     "role": "All-rounder",
     "stats": {
       "mountains": 84,
@@ -2884,6 +3044,7 @@
     "name": "Biniam Girmay",
     "team": "nsn_cycling_team",
     "country": "ERI",
+    "nationality": "Eritrea",
     "role": "Sprinter",
     "stats": {
       "mountains": 78,
@@ -2902,6 +3063,7 @@
     "name": "Lewis Askey",
     "team": "nsn_cycling_team",
     "country": "GBR",
+    "nationality": "United Kingdom",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -2920,6 +3082,7 @@
     "name": "George Bennett",
     "team": "nsn_cycling_team",
     "country": "NZL",
+    "nationality": "New Zealand",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 78,
@@ -2938,6 +3101,7 @@
     "name": "Marco Frigo",
     "team": "nsn_cycling_team",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 78,
@@ -2956,6 +3120,7 @@
     "name": "Matis Louvel",
     "team": "nsn_cycling_team",
     "country": "FRA",
+    "nationality": "France",
     "role": "Puncheur",
     "stats": {
       "mountains": 83,
@@ -2974,6 +3139,7 @@
     "name": "Krists Neilands",
     "team": "nsn_cycling_team",
     "country": "LAT",
+    "nationality": "Latvia",
     "role": "Classics",
     "stats": {
       "mountains": 74,
@@ -2992,6 +3158,7 @@
     "name": "Jake Stewart",
     "team": "nsn_cycling_team",
     "country": "GBR",
+    "nationality": "United Kingdom",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -3010,6 +3177,7 @@
     "name": "Tom Van Asbroeck",
     "team": "nsn_cycling_team",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Sprinter",
     "stats": {
       "mountains": 73,
@@ -3028,6 +3196,7 @@
     "name": "Alexey Lutsenko",
     "team": "nsn_cycling_team",
     "country": "KAZ",
+    "nationality": "Kazakhstan",
     "role": "All-rounder",
     "stats": {
       "mountains": 90,
@@ -3046,6 +3215,7 @@
     "name": "Jan Hirt",
     "team": "nsn_cycling_team",
     "country": "CZE",
+    "nationality": "Czech Republic",
     "role": "Climber",
     "stats": {
       "mountains": 96,
@@ -3064,6 +3234,7 @@
     "name": "Mathieu van der Poel",
     "team": "alpecin_premier_tech",
     "country": "NED",
+    "nationality": "Netherlands",
     "role": "Classics",
     "stats": {
       "mountains": 82,
@@ -3082,6 +3253,7 @@
     "name": "Ramses Debruyne",
     "team": "alpecin_premier_tech",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Puncheur",
     "stats": {
       "mountains": 82,
@@ -3100,6 +3272,7 @@
     "name": "Silvan Dillier",
     "team": "alpecin_premier_tech",
     "country": "SUI",
+    "nationality": "Switzerland",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -3118,6 +3291,7 @@
     "name": "Tim Marsman",
     "team": "alpecin_premier_tech",
     "country": "NED",
+    "nationality": "Netherlands",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 78,
@@ -3136,6 +3310,7 @@
     "name": "Jasper Philipsen",
     "team": "alpecin_premier_tech",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Sprinter",
     "stats": {
       "mountains": 78,
@@ -3154,6 +3329,7 @@
     "name": "Edward Planckaert",
     "team": "alpecin_premier_tech",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Classics",
     "stats": {
       "mountains": 72,
@@ -3172,6 +3348,7 @@
     "name": "Jonas Rickaert",
     "team": "alpecin_premier_tech",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Classics",
     "stats": {
       "mountains": 74,
@@ -3190,6 +3367,7 @@
     "name": "Emiel Verstrynge",
     "team": "alpecin_premier_tech",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Puncheur",
     "stats": {
       "mountains": 81,
@@ -3208,6 +3386,7 @@
     "name": "Kaden Groves",
     "team": "alpecin_premier_tech",
     "country": "AUS",
+    "nationality": "Australia",
     "role": "Sprinter",
     "stats": {
       "mountains": 75,
@@ -3226,6 +3405,7 @@
     "name": "Gerben Thijssen",
     "team": "alpecin_premier_tech",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Classics",
     "stats": {
       "mountains": 77,
@@ -3244,6 +3424,7 @@
     "name": "Martin Marcellusi",
     "team": "bardiani_csf_7_saber",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -3262,6 +3443,7 @@
     "name": "Filippo Turconi",
     "team": "bardiani_csf_7_saber",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -3280,6 +3462,7 @@
     "name": "Filippo Magli",
     "team": "bardiani_csf_7_saber",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -3298,6 +3481,7 @@
     "name": "Alex Tolio",
     "team": "bardiani_csf_7_saber",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Puncheur",
     "stats": {
       "mountains": 83,
@@ -3316,6 +3500,7 @@
     "name": "Enrico Zanoncello",
     "team": "bardiani_csf_7_saber",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -3334,6 +3519,7 @@
     "name": "Luca Paletti",
     "team": "bardiani_csf_7_saber",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -3352,6 +3538,7 @@
     "name": "Manuele Tarozzi",
     "team": "bardiani_csf_7_saber",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -3370,6 +3557,7 @@
     "name": "Luca Colnaghi",
     "team": "bardiani_csf_7_saber",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -3388,6 +3576,7 @@
     "name": "José Manuel Díaz Gallego",
     "team": "burgos_burpellet_bh",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -3406,6 +3595,7 @@
     "name": "Mario Aparicio Muñoz",
     "team": "burgos_burpellet_bh",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -3424,6 +3614,7 @@
     "name": "Antonio Eric Fagundez Lima",
     "team": "burgos_burpellet_bh",
     "country": "URU",
+    "nationality": "Uruguay",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -3442,6 +3633,7 @@
     "name": "Jesús Herrada López",
     "team": "burgos_burpellet_bh",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "GC Rider",
     "stats": {
       "mountains": 88,
@@ -3460,6 +3652,7 @@
     "name": "Cesar Macias Estrada",
     "team": "burgos_burpellet_bh",
     "country": "MEX",
+    "nationality": "Mexico",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -3478,6 +3671,7 @@
     "name": "Clement Alleno",
     "team": "burgos_burpellet_bh",
     "country": "FRA",
+    "nationality": "France",
     "role": "Puncheur",
     "stats": {
       "mountains": 82,
@@ -3496,6 +3690,7 @@
     "name": "Daniel Cavia Sanz",
     "team": "burgos_burpellet_bh",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -3514,6 +3709,7 @@
     "name": "Alexandre Mayer",
     "team": "burgos_burpellet_bh",
     "country": "MUS",
+    "nationality": "Mauritius",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -3532,6 +3728,7 @@
     "name": "Fernando Gaviria",
     "team": "caja_rural_seguros_rga",
     "country": "COL",
+    "nationality": "Colombia",
     "role": "Sprinter",
     "stats": {
       "mountains": 78,
@@ -3550,6 +3747,7 @@
     "name": "Abel Balderstone",
     "team": "caja_rural_seguros_rga",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -3568,6 +3766,7 @@
     "name": "Sebastian Berwick",
     "team": "caja_rural_seguros_rga",
     "country": "AUS",
+    "nationality": "Australia",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -3586,6 +3785,7 @@
     "name": "Alex Molenaar",
     "team": "caja_rural_seguros_rga",
     "country": "NED",
+    "nationality": "Netherlands",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -3604,6 +3804,7 @@
     "name": "Joel Nicolau",
     "team": "caja_rural_seguros_rga",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -3622,6 +3823,7 @@
     "name": "Stefano Oldani",
     "team": "caja_rural_seguros_rga",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Sprinter",
     "stats": {
       "mountains": 73,
@@ -3640,6 +3842,7 @@
     "name": "Jakub Otruba",
     "team": "caja_rural_seguros_rga",
     "country": "CZE",
+    "nationality": "Czech Republic",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -3658,6 +3861,7 @@
     "name": "José Félix Parra",
     "team": "caja_rural_seguros_rga",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -3676,6 +3880,7 @@
     "name": "Ion Izagirre",
     "team": "cofidis",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "GC Rider",
     "stats": {
       "mountains": 88,
@@ -3694,6 +3899,7 @@
     "name": "Piet Allegaert",
     "team": "cofidis",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -3712,6 +3918,7 @@
     "name": "Alex Aranburu",
     "team": "cofidis",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Puncheur",
     "stats": {
       "mountains": 85,
@@ -3730,6 +3937,7 @@
     "name": "Jenthe Biermans",
     "team": "cofidis",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Sprinter",
     "stats": {
       "mountains": 71,
@@ -3748,6 +3956,7 @@
     "name": "Milan Fretin",
     "team": "cofidis",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Sprinter",
     "stats": {
       "mountains": 71,
@@ -3766,6 +3975,7 @@
     "name": "Alex Kirsch",
     "team": "cofidis",
     "country": "LUX",
+    "nationality": "Luxembourg",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -3784,6 +3994,7 @@
     "name": "Hugo Page",
     "team": "cofidis",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -3802,6 +4013,7 @@
     "name": "Benjamin Thomas",
     "team": "cofidis",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -3820,6 +4032,7 @@
     "name": "Urko Berrade Fernández",
     "team": "equipo_kern_pharma",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -3838,6 +4051,7 @@
     "name": "Iván Ramiro Sosa Cuervo",
     "team": "equipo_kern_pharma",
     "country": "COL",
+    "nationality": "Colombia",
     "role": "GC Rider",
     "stats": {
       "mountains": 88,
@@ -3856,6 +4070,7 @@
     "name": "Mats Wenzel",
     "team": "equipo_kern_pharma",
     "country": "LUX",
+    "nationality": "Luxembourg",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -3874,6 +4089,7 @@
     "name": "Ibon Ruiz Sedano",
     "team": "equipo_kern_pharma",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -3892,6 +4108,7 @@
     "name": "Iván Cobo Cayón",
     "team": "equipo_kern_pharma",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -3910,6 +4127,7 @@
     "name": "Marc Brustenga Masague",
     "team": "equipo_kern_pharma",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -3928,6 +4146,7 @@
     "name": "Jorge Gutierrez Gonzalez",
     "team": "equipo_kern_pharma",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -3946,6 +4165,7 @@
     "name": "Unai Iribar Jauregui",
     "team": "equipo_kern_pharma",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -3964,6 +4184,7 @@
     "name": "Xabier Berasategi Garmendia",
     "team": "euskaltel_euskadi",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -3982,6 +4203,7 @@
     "name": "Gotzon Martin Sanz",
     "team": "euskaltel_euskadi",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Puncheur",
     "stats": {
       "mountains": 83,
@@ -4000,6 +4222,7 @@
     "name": "Txomin Juaristi Arrieta",
     "team": "euskaltel_euskadi",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -4018,6 +4241,7 @@
     "name": "Jon Agirre Egaña",
     "team": "euskaltel_euskadi",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -4036,6 +4260,7 @@
     "name": "Axel Van Der Tuuk",
     "team": "euskaltel_euskadi",
     "country": "NED",
+    "nationality": "Netherlands",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -4054,6 +4279,7 @@
     "name": "Jonathan Lastra Martínez",
     "team": "euskaltel_euskadi",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -4072,6 +4298,7 @@
     "name": "Iker Mintegi Claver",
     "team": "euskaltel_euskadi",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -4090,6 +4317,7 @@
     "name": "Jokin Murguialday Elorza",
     "team": "euskaltel_euskadi",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -4108,6 +4336,7 @@
     "name": "Alessandro Fancellu",
     "team": "mbh_bank_csb_telecom_fort",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -4126,6 +4355,7 @@
     "name": "Alessandro Verre",
     "team": "mbh_bank_csb_telecom_fort",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -4144,6 +4374,7 @@
     "name": "Marcin Budziński",
     "team": "mbh_bank_csb_telecom_fort",
     "country": "POL",
+    "nationality": "Poland",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -4162,6 +4393,7 @@
     "name": "Florian Samuel Kajamini",
     "team": "mbh_bank_csb_telecom_fort",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "All-rounder",
     "stats": {
       "mountains": 83,
@@ -4180,6 +4412,7 @@
     "name": "Fausto Masnada",
     "team": "mbh_bank_csb_telecom_fort",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -4198,6 +4431,7 @@
     "name": "Márton Dina",
     "team": "mbh_bank_csb_telecom_fort",
     "country": "HUN",
+    "nationality": "Hungary",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -4216,6 +4450,7 @@
     "name": "Samuele Zoccarato",
     "team": "mbh_bank_csb_telecom_fort",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -4234,6 +4469,7 @@
     "name": "Davide Persico",
     "team": "mbh_bank_csb_telecom_fort",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -4252,6 +4488,7 @@
     "name": "Ben Oliver",
     "team": "modern_adventure_pro_cycling",
     "country": "NZL",
+    "nationality": "New Zealand",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -4270,6 +4507,7 @@
     "name": "Byron Munton",
     "team": "modern_adventure_pro_cycling",
     "country": "RSA",
+    "nationality": "South Africa",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -4288,6 +4526,7 @@
     "name": "Riley Pickrell",
     "team": "modern_adventure_pro_cycling",
     "country": "CAN",
+    "nationality": "Canada",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -4306,6 +4545,7 @@
     "name": "Stefan De Bod",
     "team": "modern_adventure_pro_cycling",
     "country": "RSA",
+    "nationality": "South Africa",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -4324,6 +4564,7 @@
     "name": "Kieran Haug",
     "team": "modern_adventure_pro_cycling",
     "country": "USA",
+    "nationality": "United States",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -4342,6 +4583,7 @@
     "name": "Mark Stewart",
     "team": "modern_adventure_pro_cycling",
     "country": "GBR",
+    "nationality": "United Kingdom",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -4360,6 +4602,7 @@
     "name": "Tyler Stites",
     "team": "modern_adventure_pro_cycling",
     "country": "USA",
+    "nationality": "United States",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -4378,6 +4621,7 @@
     "name": "Ezra Caudell",
     "team": "modern_adventure_pro_cycling",
     "country": "USA",
+    "nationality": "United States",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -4396,6 +4640,7 @@
     "name": "Tom Pidcock",
     "team": "pinarello_q36_5_pro_cycling_team",
     "country": "GBR",
+    "nationality": "United Kingdom",
     "role": "Classics",
     "stats": {
       "mountains": 81,
@@ -4414,6 +4659,7 @@
     "name": "Xabier Azparren",
     "team": "pinarello_q36_5_pro_cycling_team",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Puncheur",
     "stats": {
       "mountains": 81,
@@ -4432,6 +4678,7 @@
     "name": "Chris Harper",
     "team": "pinarello_q36_5_pro_cycling_team",
     "country": "AUS",
+    "nationality": "Australia",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -4450,6 +4697,7 @@
     "name": "Quinten Hermans",
     "team": "pinarello_q36_5_pro_cycling_team",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Classics",
     "stats": {
       "mountains": 79,
@@ -4468,6 +4716,7 @@
     "name": "Damien Howson",
     "team": "pinarello_q36_5_pro_cycling_team",
     "country": "AUS",
+    "nationality": "Australia",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -4486,6 +4735,7 @@
     "name": "Xandro Meurisse",
     "team": "pinarello_q36_5_pro_cycling_team",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Puncheur",
     "stats": {
       "mountains": 81,
@@ -4504,6 +4754,7 @@
     "name": "Brent Van Moer",
     "team": "pinarello_q36_5_pro_cycling_team",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -4522,6 +4773,7 @@
     "name": "Fred Wright",
     "team": "pinarello_q36_5_pro_cycling_team",
     "country": "GBR",
+    "nationality": "United Kingdom",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 82,
@@ -4540,6 +4792,7 @@
     "name": "Dušan Rajović",
     "team": "solution_tech_nippo_rali",
     "country": "SRB",
+    "nationality": "Serbia",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -4558,6 +4811,7 @@
     "name": "Domenico Pozzovivo",
     "team": "solution_tech_nippo_rali",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "GC Rider",
     "stats": {
       "mountains": 88,
@@ -4576,6 +4830,7 @@
     "name": "Alexandre Balmer",
     "team": "solution_tech_nippo_rali",
     "country": "SUI",
+    "nationality": "Switzerland",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -4594,6 +4849,7 @@
     "name": "Abner Santiago Umba Lopez",
     "team": "solution_tech_nippo_rali",
     "country": "COL",
+    "nationality": "Colombia",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -4612,6 +4868,7 @@
     "name": "Kamiel Bonneu",
     "team": "solution_tech_nippo_rali",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -4630,6 +4887,7 @@
     "name": "Matteo Fabbro",
     "team": "solution_tech_nippo_rali",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -4648,6 +4906,7 @@
     "name": "Tilen Finkšt",
     "team": "solution_tech_nippo_rali",
     "country": "SLO",
+    "nationality": "Slovenia",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -4666,6 +4925,7 @@
     "name": "Roberto Carlos González Castillero",
     "team": "solution_tech_nippo_rali",
     "country": "PAN",
+    "nationality": "Panama",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -4684,6 +4944,7 @@
     "name": "Michiel Lambrecht",
     "team": "team_flanders_baloise",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Classics",
     "stats": {
       "mountains": 74,
@@ -4702,6 +4963,7 @@
     "name": "Vincent Van Hemelen",
     "team": "team_flanders_baloise",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -4720,6 +4982,7 @@
     "name": "Senne Thonnon",
     "team": "team_flanders_baloise",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -4738,6 +5001,7 @@
     "name": "Milan Lanhove",
     "team": "team_flanders_baloise",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -4756,6 +5020,7 @@
     "name": "Tom Crabbe",
     "team": "team_flanders_baloise",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Classics",
     "stats": {
       "mountains": 73,
@@ -4774,6 +5039,7 @@
     "name": "Siebe Deweirdt",
     "team": "team_flanders_baloise",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -4792,6 +5058,7 @@
     "name": "Victor Vercouillie",
     "team": "team_flanders_baloise",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -4810,6 +5077,7 @@
     "name": "Jules Hesters",
     "team": "team_flanders_baloise",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -4828,6 +5096,7 @@
     "name": "Filippo Ridolfo",
     "team": "team_novo_nordisk",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Sprinter",
     "stats": {
       "mountains": 72,
@@ -4846,6 +5115,7 @@
     "name": "Hamish Armitt",
     "team": "team_novo_nordisk",
     "country": "GBR",
+    "nationality": "United Kingdom",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -4864,6 +5134,7 @@
     "name": "Samuel Brand",
     "team": "team_novo_nordisk",
     "country": "GBR",
+    "nationality": "United Kingdom",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -4882,6 +5153,7 @@
     "name": "Antonio Polga",
     "team": "team_novo_nordisk",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -4900,6 +5172,7 @@
     "name": "Umberto Poli",
     "team": "team_novo_nordisk",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -4918,6 +5191,7 @@
     "name": "David Lozano Riba",
     "team": "team_novo_nordisk",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -4936,6 +5210,7 @@
     "name": "Andrea Peron",
     "team": "team_novo_nordisk",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -4954,6 +5229,7 @@
     "name": "Celestin Wattelle",
     "team": "team_novo_nordisk",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -4972,6 +5248,7 @@
     "name": "Ludovico Crescioli",
     "team": "team_polti_visitmalta",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -4990,6 +5267,7 @@
     "name": "Giovanni Lonardi",
     "team": "team_polti_visitmalta",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Sprinter",
     "stats": {
       "mountains": 73,
@@ -5008,6 +5286,7 @@
     "name": "Mattia Bais",
     "team": "team_polti_visitmalta",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -5026,6 +5305,7 @@
     "name": "Mirco Maestri",
     "team": "team_polti_visitmalta",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Puncheur",
     "stats": {
       "mountains": 82,
@@ -5044,6 +5324,7 @@
     "name": "Andrea Mifsud",
     "team": "team_polti_visitmalta",
     "country": "MLT",
+    "nationality": "Malta",
     "role": "Sprinter",
     "stats": {
       "mountains": 73,
@@ -5062,6 +5343,7 @@
     "name": "Thomas Pesenti",
     "team": "team_polti_visitmalta",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -5080,6 +5362,7 @@
     "name": "Diego Pablo Sevilla López",
     "team": "team_polti_visitmalta",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Climber",
     "stats": {
       "mountains": 88,
@@ -5098,6 +5381,7 @@
     "name": "Francisco Muñoz Llana",
     "team": "team_polti_visitmalta",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -5116,6 +5400,7 @@
     "name": "Jordan Jegat",
     "team": "team_totalenergies",
     "country": "FRA",
+    "nationality": "France",
     "role": "Puncheur",
     "stats": {
       "mountains": 81,
@@ -5134,6 +5419,7 @@
     "name": "Nicolas Breuillard",
     "team": "team_totalenergies",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -5152,6 +5438,7 @@
     "name": "Joris Delbove",
     "team": "team_totalenergies",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -5170,6 +5457,7 @@
     "name": "Alexandre Delettre",
     "team": "team_totalenergies",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -5188,6 +5476,7 @@
     "name": "Thibault Guernalec",
     "team": "team_totalenergies",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -5206,6 +5495,7 @@
     "name": "Mathis Le Berre",
     "team": "team_totalenergies",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -5224,6 +5514,7 @@
     "name": "Anthony Turgis",
     "team": "team_totalenergies",
     "country": "FRA",
+    "nationality": "France",
     "role": "Puncheur",
     "stats": {
       "mountains": 82,
@@ -5242,6 +5533,7 @@
     "name": "Mattéo Vercher",
     "team": "team_totalenergies",
     "country": "FRA",
+    "nationality": "France",
     "role": "Puncheur",
     "stats": {
       "mountains": 83,
@@ -5260,6 +5552,7 @@
     "name": "Julian Alaphilippe",
     "team": "tudor_pro_cycling_team",
     "country": "FRA",
+    "nationality": "France",
     "role": "Puncheur",
     "stats": {
       "mountains": 88,
@@ -5278,6 +5571,7 @@
     "name": "Arvid de Kleijn",
     "team": "tudor_pro_cycling_team",
     "country": "NED",
+    "nationality": "Netherlands",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 76,
@@ -5296,6 +5590,7 @@
     "name": "Marco Haller",
     "team": "tudor_pro_cycling_team",
     "country": "AUT",
+    "nationality": "Austria",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -5314,6 +5609,7 @@
     "name": "Marc Hirschi",
     "team": "tudor_pro_cycling_team",
     "country": "SUI",
+    "nationality": "Switzerland",
     "role": "GC Rider",
     "stats": {
       "mountains": 88,
@@ -5332,6 +5628,7 @@
     "name": "Rick Pluimers",
     "team": "tudor_pro_cycling_team",
     "country": "NED",
+    "nationality": "Netherlands",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -5350,6 +5647,7 @@
     "name": "Michael Storer",
     "team": "tudor_pro_cycling_team",
     "country": "AUS",
+    "nationality": "Australia",
     "role": "GC Rider",
     "stats": {
       "mountains": 88,
@@ -5368,6 +5666,7 @@
     "name": "Matteo Trentin",
     "team": "tudor_pro_cycling_team",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Classics",
     "stats": {
       "mountains": 78,
@@ -5386,6 +5685,7 @@
     "name": "Yannis Voisard",
     "team": "tudor_pro_cycling_team",
     "country": "SUI",
+    "nationality": "Switzerland",
     "role": "GC Rider",
     "stats": {
       "mountains": 88,
@@ -5404,6 +5704,7 @@
     "name": "Dylan Groenewegen",
     "team": "unibet_rose_rockets",
     "country": "NED",
+    "nationality": "Netherlands",
     "role": "Sprinter",
     "stats": {
       "mountains": 78,
@@ -5422,6 +5723,7 @@
     "name": "Lukáš Kubiš",
     "team": "unibet_rose_rockets",
     "country": "SVK",
+    "nationality": "Slovakia",
     "role": "Puncheur",
     "stats": {
       "mountains": 86,
@@ -5440,6 +5742,7 @@
     "name": "Clément Venturini",
     "team": "unibet_rose_rockets",
     "country": "FRA",
+    "nationality": "France",
     "role": "Classics",
     "stats": {
       "mountains": 78,
@@ -5458,6 +5761,7 @@
     "name": "Wout Poels",
     "team": "unibet_rose_rockets",
     "country": "NED",
+    "nationality": "Netherlands",
     "role": "GC Rider",
     "stats": {
       "mountains": 88,
@@ -5476,6 +5780,7 @@
     "name": "Matyas Kopecky",
     "team": "unibet_rose_rockets",
     "country": "CZE",
+    "nationality": "Czech Republic",
     "role": "Puncheur",
     "stats": {
       "mountains": 82,
@@ -5494,6 +5799,7 @@
     "name": "Tomáš Kopecký",
     "team": "unibet_rose_rockets",
     "country": "CZE",
+    "nationality": "Czech Republic",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -5512,6 +5818,7 @@
     "name": "Tobias Müller",
     "team": "unibet_rose_rockets",
     "country": "GER",
+    "nationality": "Germany",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 75,
@@ -5530,6 +5837,7 @@
     "name": "Lander Loockx",
     "team": "unibet_rose_rockets",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 77,
@@ -5548,6 +5856,7 @@
     "name": "Hector Alvarez Martinez",
     "team": "lidl_trek_future_racing",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Climber",
     "stats": {
       "mountains": 74,
@@ -5566,6 +5875,7 @@
     "name": "Eñaut Urkaregi Sanz",
     "team": "lidl_trek_future_racing",
     "country": "ESP",
+    "nationality": "Spain",
     "role": "Climber",
     "stats": {
       "mountains": 74,
@@ -5584,6 +5894,7 @@
     "name": "Jack Ward",
     "team": "lidl_trek_future_racing",
     "country": "AUS",
+    "nationality": "Australia",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -5602,6 +5913,7 @@
     "name": "Kristian Egholm",
     "team": "lidl_trek_future_racing",
     "country": "DEN",
+    "nationality": "Denmark",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -5620,6 +5932,7 @@
     "name": "Lorenzo Finn",
     "team": "red_bull_bora_hansgrohe_rookies",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Climber",
     "stats": {
       "mountains": 74,
@@ -5638,6 +5951,7 @@
     "name": "Romet Pajur",
     "team": "red_bull_bora_hansgrohe_rookies",
     "country": "EST",
+    "nationality": "Estonia",
     "role": "Climber",
     "stats": {
       "mountains": 73,
@@ -5656,6 +5970,7 @@
     "name": "Alessio Magagnotti",
     "team": "red_bull_bora_hansgrohe_rookies",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Climber",
     "stats": {
       "mountains": 74,
@@ -5674,6 +5989,7 @@
     "name": "Davide Donati",
     "team": "red_bull_bora_hansgrohe_rookies",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 58,
@@ -5692,6 +6008,7 @@
     "name": "Henrique Ribeiro Bravo",
     "team": "soudal_quick_step_devo_team",
     "country": "BRA",
+    "nationality": "Brazil",
     "role": "Sprinter",
     "stats": {
       "mountains": 55,
@@ -5710,6 +6027,7 @@
     "name": "Jasper Schoofs",
     "team": "soudal_quick_step_devo_team",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -5728,6 +6046,7 @@
     "name": "Erazem Valjavec",
     "team": "soudal_quick_step_devo_team",
     "country": "SLO",
+    "nationality": "Slovenia",
     "role": "Climber",
     "stats": {
       "mountains": 73,
@@ -5746,6 +6065,7 @@
     "name": "Viktor Soenens",
     "team": "soudal_quick_step_devo_team",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -5764,6 +6084,7 @@
     "name": "David Haverdings",
     "team": "alpecin_premier_tech_development_team",
     "country": "NED",
+    "nationality": "Netherlands",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 58,
@@ -5782,6 +6103,7 @@
     "name": "Guus Van Den Eijnden",
     "team": "alpecin_premier_tech_development_team",
     "country": "NED",
+    "nationality": "Netherlands",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -5800,6 +6122,7 @@
     "name": "Nio Vandevorst",
     "team": "alpecin_premier_tech_development_team",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Classics",
     "stats": {
       "mountains": 55,
@@ -5818,6 +6141,7 @@
     "name": "Aless De Bock",
     "team": "alpecin_premier_tech_development_team",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -5836,6 +6160,7 @@
     "name": "Aubin Sparfel",
     "team": "decathlon_cma_cgm_development_team",
     "country": "FRA",
+    "nationality": "France",
     "role": "Climber",
     "stats": {
       "mountains": 74,
@@ -5854,6 +6179,7 @@
     "name": "Kasper Haugland",
     "team": "decathlon_cma_cgm_development_team",
     "country": "NOR",
+    "nationality": "Norway",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -5872,6 +6198,7 @@
     "name": "Rémi Arsac",
     "team": "decathlon_cma_cgm_development_team",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -5890,6 +6217,7 @@
     "name": "Liam Van Bylen",
     "team": "decathlon_cma_cgm_development_team",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -5908,6 +6236,7 @@
     "name": "Victor Loulergue",
     "team": "groupama_fdj_united_continental_team",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -5926,6 +6255,7 @@
     "name": "Rémi Daumas",
     "team": "groupama_fdj_united_continental_team",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 58,
@@ -5944,6 +6274,7 @@
     "name": "Eliott Boulet",
     "team": "groupama_fdj_united_continental_team",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 58,
@@ -5962,6 +6293,7 @@
     "name": "Reef Roberts",
     "team": "groupama_fdj_united_continental_team",
     "country": "NZL",
+    "nationality": "New Zealand",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 58,
@@ -5980,6 +6312,7 @@
     "name": "Jan Jackowiak",
     "team": "bahrain_victorious_development_team",
     "country": "POL",
+    "nationality": "Poland",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -5998,6 +6331,7 @@
     "name": "Kasper Borremans",
     "team": "bahrain_victorious_development_team",
     "country": "FIN",
+    "nationality": "Finland",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 58,
@@ -6016,6 +6350,7 @@
     "name": "Thomas Capra",
     "team": "bahrain_victorious_development_team",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Climber",
     "stats": {
       "mountains": 73,
@@ -6034,6 +6369,7 @@
     "name": "Seth Dunwoody",
     "team": "bahrain_victorious_development_team",
     "country": "IRL",
+    "nationality": "Ireland",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -6052,6 +6388,7 @@
     "name": "Ben Wiggins",
     "team": "hagens_berman_jayco",
     "country": "GBR",
+    "nationality": "United Kingdom",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 59,
@@ -6070,6 +6407,7 @@
     "name": "Daniel Filipe Vieira Moreira",
     "team": "hagens_berman_jayco",
     "country": "POR",
+    "nationality": "Portugal",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -6088,6 +6426,7 @@
     "name": "William Holmes",
     "team": "hagens_berman_jayco",
     "country": "AUS",
+    "nationality": "Australia",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 58,
@@ -6106,6 +6445,7 @@
     "name": "Adam Rafferty",
     "team": "hagens_berman_jayco",
     "country": "IRL",
+    "nationality": "Ireland",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -6124,6 +6464,7 @@
     "name": "Cameron Rogers",
     "team": "ineos_grenadiers_racing_academy",
     "country": "AUS",
+    "nationality": "Australia",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -6142,6 +6483,7 @@
     "name": "Nicolas Milesi",
     "team": "ineos_grenadiers_racing_academy",
     "country": "ITA",
+    "nationality": "Italy",
     "role": "Climber",
     "stats": {
       "mountains": 74,
@@ -6160,6 +6502,7 @@
     "name": "Matthew Dodd",
     "team": "ineos_grenadiers_racing_academy",
     "country": "GBR",
+    "nationality": "United Kingdom",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -6178,6 +6521,7 @@
     "name": "Milkias Maekele",
     "team": "ineos_grenadiers_racing_academy",
     "country": "ERI",
+    "nationality": "Eritrea",
     "role": "Climber",
     "stats": {
       "mountains": 74,
@@ -6196,6 +6540,7 @@
     "name": "Paul Viehböck",
     "team": "tirol_ktm_cycling_team",
     "country": "AUT",
+    "nationality": "Austria",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 59,
@@ -6214,6 +6559,7 @@
     "name": "Monty Rigby",
     "team": "tirol_ktm_cycling_team",
     "country": "CAN",
+    "nationality": "Canada",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -6232,6 +6578,7 @@
     "name": "Jonas Holzknecht",
     "team": "tirol_ktm_cycling_team",
     "country": "AUT",
+    "nationality": "Austria",
     "role": "Climber",
     "stats": {
       "mountains": 74,
@@ -6250,6 +6597,7 @@
     "name": "Zeno Levi Winter",
     "team": "tirol_ktm_cycling_team",
     "country": "GER",
+    "nationality": "Germany",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -6268,6 +6616,7 @@
     "name": "Colin Stüssi",
     "team": "team_vorarlberg",
     "country": "SUI",
+    "nationality": "Switzerland",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -6286,6 +6635,7 @@
     "name": "Philipp Hofbauer",
     "team": "team_vorarlberg",
     "country": "AUT",
+    "nationality": "Austria",
     "role": "Climber",
     "stats": {
       "mountains": 74,
@@ -6304,6 +6654,7 @@
     "name": "Emanuel Zangerle",
     "team": "team_vorarlberg",
     "country": "AUT",
+    "nationality": "Austria",
     "role": "Climber",
     "stats": {
       "mountains": 74,
@@ -6322,6 +6673,7 @@
     "name": "Kilian Feurstein",
     "team": "team_vorarlberg",
     "country": "AUT",
+    "nationality": "Austria",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 58,
@@ -6340,6 +6692,7 @@
     "name": "Killian Théot",
     "team": "van_rysel_roubaix",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -6358,6 +6711,7 @@
     "name": "Louis Hardouin",
     "team": "van_rysel_roubaix",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -6376,6 +6730,7 @@
     "name": "Maxime Jarnet",
     "team": "van_rysel_roubaix",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -6394,6 +6749,7 @@
     "name": "Joppe Heremans",
     "team": "van_rysel_roubaix",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Classics",
     "stats": {
       "mountains": 56,
@@ -6412,6 +6768,7 @@
     "name": "Antoine Berger",
     "team": "st_michel_preference_home_auber93",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 58,
@@ -6430,6 +6787,7 @@
     "name": "Jérémy Lecroq",
     "team": "st_michel_preference_home_auber93",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -6448,6 +6806,7 @@
     "name": "Simon Guglielmi",
     "team": "st_michel_preference_home_auber93",
     "country": "FRA",
+    "nationality": "France",
     "role": "Puncheur",
     "stats": {
       "mountains": 62,
@@ -6466,6 +6825,7 @@
     "name": "Romain Cardis",
     "team": "st_michel_preference_home_auber93",
     "country": "FRA",
+    "nationality": "France",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 58,
@@ -6484,6 +6844,7 @@
     "name": "Timothy Dupont",
     "team": "tarteletto_isorex",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -6502,6 +6863,7 @@
     "name": "Lennert Teugels",
     "team": "tarteletto_isorex",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -6520,6 +6882,7 @@
     "name": "Yorben Lauryssen",
     "team": "tarteletto_isorex",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 58,
@@ -6538,6 +6901,7 @@
     "name": "Gianni Marchand",
     "team": "tarteletto_isorex",
     "country": "BEL",
+    "nationality": "Belgium",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -6556,6 +6920,7 @@
     "name": "Mads Landbo",
     "team": "team_coloquick",
     "country": "DEN",
+    "nationality": "Denmark",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -6574,6 +6939,7 @@
     "name": "Sebastian Nielsen",
     "team": "team_coloquick",
     "country": "DEN",
+    "nationality": "Denmark",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -6592,6 +6958,7 @@
     "name": "Joshua Amos Gudnitz",
     "team": "team_coloquick",
     "country": "DEN",
+    "nationality": "Denmark",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 58,
@@ -6610,6 +6977,7 @@
     "name": "Otto Schultz Jolving",
     "team": "team_coloquick",
     "country": "DEN",
+    "nationality": "Denmark",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 58,
@@ -6628,6 +6996,7 @@
     "name": "Marceli Bogusławski",
     "team": "att_investments",
     "country": "POL",
+    "nationality": "Poland",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -6646,6 +7015,7 @@
     "name": "Piotr Pękała",
     "team": "att_investments",
     "country": "POL",
+    "nationality": "Poland",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -6664,6 +7034,7 @@
     "name": "Dominik Neuman",
     "team": "att_investments",
     "country": "CZE",
+    "nationality": "Czech Republic",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 58,
@@ -6682,6 +7053,7 @@
     "name": "Michal Pomorski",
     "team": "att_investments",
     "country": "POL",
+    "nationality": "Poland",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -6700,6 +7072,7 @@
     "name": "Daniel Turek",
     "team": "fany_gastro_integray_l27",
     "country": "CZE",
+    "nationality": "Czech Republic",
     "role": "GC Rider",
     "stats": {
       "mountains": 74,
@@ -6718,6 +7091,7 @@
     "name": "Maximilian Kerl",
     "team": "fany_gastro_integray_l27",
     "country": "CZE",
+    "nationality": "Czech Republic",
     "role": "Sprinter",
     "stats": {
       "mountains": 55,
@@ -6736,6 +7110,7 @@
     "name": "Petr Fiala",
     "team": "fany_gastro_integray_l27",
     "country": "CZE",
+    "nationality": "Czech Republic",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 58,
@@ -6754,6 +7129,7 @@
     "name": "Robert Hula",
     "team": "fany_gastro_integray_l27",
     "country": "CZE",
+    "nationality": "Czech Republic",
     "role": "Climber",
     "stats": {
       "mountains": 73,
@@ -6772,6 +7148,7 @@
     "name": "Václav Ježek",
     "team": "kasper_crypto4me",
     "country": "CZE",
+    "nationality": "Czech Republic",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 58,
@@ -6790,6 +7167,7 @@
     "name": "Michael Kukrle",
     "team": "kasper_crypto4me",
     "country": "CZE",
+    "nationality": "Czech Republic",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -6808,6 +7186,7 @@
     "name": "Patrik Toman",
     "team": "kasper_crypto4me",
     "country": "CZE",
+    "nationality": "Czech Republic",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 58,
@@ -6826,6 +7205,7 @@
     "name": "Štěpán Zahálka",
     "team": "kasper_crypto4me",
     "country": "CZE",
+    "nationality": "Czech Republic",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -6844,6 +7224,7 @@
     "name": "Jan Kašpar",
     "team": "tufo_pardus_prostejov",
     "country": "CZE",
+    "nationality": "Czech Republic",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -6862,6 +7243,7 @@
     "name": "Ondřej Pokorný",
     "team": "tufo_pardus_prostejov",
     "country": "CZE",
+    "nationality": "Czech Republic",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 58,
@@ -6880,6 +7262,7 @@
     "name": "Ondřej Michalovič",
     "team": "tufo_pardus_prostejov",
     "country": "CZE",
+    "nationality": "Czech Republic",
     "role": "Climber",
     "stats": {
       "mountains": 74,
@@ -6898,6 +7281,7 @@
     "name": "Lukáš Raška",
     "team": "tufo_pardus_prostejov",
     "country": "CZE",
+    "nationality": "Czech Republic",
     "role": "Rouleur/TT",
     "stats": {
       "mountains": 57,
@@ -6916,6 +7300,7 @@
     "name": "Wilmar Andrés Paredes Zapata",
     "team": "team_medellin_epm",
     "country": "COL",
+    "nationality": "Colombia",
     "role": "Climber",
     "stats": {
       "mountains": 74,
@@ -6934,6 +7319,7 @@
     "name": "Walter Alejandro Vargas Alzate",
     "team": "team_medellin_epm",
     "country": "COL",
+    "nationality": "Colombia",
     "role": "Climber",
     "stats": {
       "mountains": 73,
@@ -6952,6 +7338,7 @@
     "name": "Diego Andrés Camargo Piñeda",
     "team": "team_medellin_epm",
     "country": "COL",
+    "nationality": "Colombia",
     "role": "Climber",
     "stats": {
       "mountains": 74,
@@ -6970,6 +7357,7 @@
     "name": "Álvaro José Hodeg Chagüi",
     "team": "team_medellin_epm",
     "country": "COL",
+    "nationality": "Colombia",
     "role": "Sprinter",
     "stats": {
       "mountains": 56,
