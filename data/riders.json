@@ -2,6 +2,7 @@
   {
     "id": "tadej_pogacar",
     "name": "Tadej Pogačar",
+    "birthYear": 1998,
     "team": "uae_team_emirates_xrg",
     "country": "SLO",
     "nationality": "Slovenia",
@@ -21,6 +22,7 @@
   {
     "id": "isaac_del_toro",
     "name": "Isaac del Toro",
+    "birthYear": 2003,
     "team": "uae_team_emirates_xrg",
     "country": "MEX",
     "nationality": "Mexico",
@@ -40,6 +42,7 @@
   {
     "id": "felix_gro_schartner",
     "name": "Felix Großschartner",
+    "birthYear": 1993,
     "team": "uae_team_emirates_xrg",
     "country": "AUT",
     "nationality": "Austria",
@@ -59,6 +62,7 @@
   {
     "id": "brandon_mcnulty",
     "name": "Brandon McNulty",
+    "birthYear": 1998,
     "team": "uae_team_emirates_xrg",
     "country": "USA",
     "nationality": "United States",
@@ -78,6 +82,7 @@
   {
     "id": "nils_politt",
     "name": "Nils Politt",
+    "birthYear": 1994,
     "team": "uae_team_emirates_xrg",
     "country": "GER",
     "nationality": "Germany",
@@ -97,6 +102,7 @@
   {
     "id": "florian_vermeersch",
     "name": "Florian Vermeersch",
+    "birthYear": 1999,
     "team": "uae_team_emirates_xrg",
     "country": "BEL",
     "nationality": "Belgium",
@@ -116,6 +122,7 @@
   {
     "id": "tim_wellens",
     "name": "Tim Wellens",
+    "birthYear": 1991,
     "team": "uae_team_emirates_xrg",
     "country": "BEL",
     "nationality": "Belgium",
@@ -135,6 +142,7 @@
   {
     "id": "adam_yates",
     "name": "Adam Yates",
+    "birthYear": 1992,
     "team": "uae_team_emirates_xrg",
     "country": "GBR",
     "nationality": "United Kingdom",
@@ -154,6 +162,7 @@
   {
     "id": "joao_almeida",
     "name": "João Almeida",
+    "birthYear": 1998,
     "team": "uae_team_emirates_xrg",
     "country": "POR",
     "nationality": "Portugal",
@@ -173,6 +182,7 @@
   {
     "id": "pavel_sivakov",
     "name": "Pavel Sivakov",
+    "birthYear": 1997,
     "team": "uae_team_emirates_xrg",
     "country": "FRA",
     "nationality": "France",
@@ -192,6 +202,7 @@
   {
     "id": "jonas_vingegaard",
     "name": "Jonas Vingegaard",
+    "birthYear": 1996,
     "team": "team_visma_lease_a_bike",
     "country": "DEN",
     "nationality": "Denmark",
@@ -211,6 +222,7 @@
   {
     "id": "edoardo_affini",
     "name": "Edoardo Affini",
+    "birthYear": 1996,
     "team": "team_visma_lease_a_bike",
     "country": "ITA",
     "nationality": "Italy",
@@ -230,6 +242,7 @@
   {
     "id": "bruno_armirail",
     "name": "Bruno Armirail",
+    "birthYear": 1994,
     "team": "team_visma_lease_a_bike",
     "country": "FRA",
     "nationality": "France",
@@ -249,6 +262,7 @@
   {
     "id": "victor_campenaerts",
     "name": "Victor Campenaerts",
+    "birthYear": 1991,
     "team": "team_visma_lease_a_bike",
     "country": "BEL",
     "nationality": "Belgium",
@@ -268,6 +282,7 @@
   {
     "id": "per_strand_hagenes",
     "name": "Per Strand Hagenes",
+    "birthYear": 2003,
     "team": "team_visma_lease_a_bike",
     "country": "NOR",
     "nationality": "Norway",
@@ -287,6 +302,7 @@
   {
     "id": "matteo_jorgenson",
     "name": "Matteo Jorgenson",
+    "birthYear": 1999,
     "team": "team_visma_lease_a_bike",
     "country": "USA",
     "nationality": "United States",
@@ -306,6 +322,7 @@
   {
     "id": "sepp_kuss",
     "name": "Sepp Kuss",
+    "birthYear": 1994,
     "team": "team_visma_lease_a_bike",
     "country": "USA",
     "nationality": "United States",
@@ -325,6 +342,7 @@
   {
     "id": "davide_piganzoli",
     "name": "Davide Piganzoli",
+    "birthYear": 2002,
     "team": "team_visma_lease_a_bike",
     "country": "ITA",
     "nationality": "Italy",
@@ -344,6 +362,7 @@
   {
     "id": "wout_van_aert",
     "name": "Wout van Aert",
+    "birthYear": 1994,
     "team": "team_visma_lease_a_bike",
     "country": "BEL",
     "nationality": "Belgium",
@@ -363,6 +382,7 @@
   {
     "id": "simon_yates",
     "name": "Simon Yates",
+    "birthYear": 1992,
     "team": "team_visma_lease_a_bike",
     "country": "GBR",
     "nationality": "United Kingdom",
@@ -382,6 +402,7 @@
   {
     "id": "remco_evenepoel",
     "name": "Remco Evenepoel",
+    "birthYear": 2000,
     "team": "red_bull_bora_hansgrohe",
     "country": "BEL",
     "nationality": "Belgium",
@@ -401,6 +422,7 @@
   {
     "id": "mattia_cattaneo",
     "name": "Mattia Cattaneo",
+    "birthYear": 1990,
     "team": "red_bull_bora_hansgrohe",
     "country": "ITA",
     "nationality": "Italy",
@@ -420,6 +442,7 @@
   {
     "id": "nico_denz",
     "name": "Nico Denz",
+    "birthYear": 1994,
     "team": "red_bull_bora_hansgrohe",
     "country": "GER",
     "nationality": "Germany",
@@ -439,6 +462,7 @@
   {
     "id": "jai_hindley",
     "name": "Jai Hindley",
+    "birthYear": 1996,
     "team": "red_bull_bora_hansgrohe",
     "country": "AUS",
     "nationality": "Australia",
@@ -458,6 +482,7 @@
   {
     "id": "florian_lipowitz",
     "name": "Florian Lipowitz",
+    "birthYear": 2000,
     "team": "red_bull_bora_hansgrohe",
     "country": "GER",
     "nationality": "Germany",
@@ -477,6 +502,7 @@
   {
     "id": "jan_tratnik",
     "name": "Jan Tratnik",
+    "birthYear": 1990,
     "team": "red_bull_bora_hansgrohe",
     "country": "SLO",
     "nationality": "Slovenia",
@@ -496,6 +522,7 @@
   {
     "id": "tim_van_dijke",
     "name": "Tim van Dijke",
+    "birthYear": 2000,
     "team": "red_bull_bora_hansgrohe",
     "country": "NED",
     "nationality": "Netherlands",
@@ -515,6 +542,7 @@
   {
     "id": "maxim_van_gils",
     "name": "Maxim Van Gils",
+    "birthYear": 1999,
     "team": "red_bull_bora_hansgrohe",
     "country": "BEL",
     "nationality": "Belgium",
@@ -534,6 +562,7 @@
   {
     "id": "primoz_roglic",
     "name": "Primož Roglič",
+    "birthYear": 1989,
     "team": "red_bull_bora_hansgrohe",
     "country": "SLO",
     "nationality": "Slovenia",
@@ -553,6 +582,7 @@
   {
     "id": "daniel_martinez",
     "name": "Daniel Martínez",
+    "birthYear": 1996,
     "team": "red_bull_bora_hansgrohe",
     "country": "COL",
     "nationality": "Colombia",
@@ -572,6 +602,7 @@
   {
     "id": "juan_ayuso",
     "name": "Juan Ayuso",
+    "birthYear": 2002,
     "team": "lidl_trek",
     "country": "ESP",
     "nationality": "Spain",
@@ -591,6 +622,7 @@
   {
     "id": "derek_gee_west",
     "name": "Derek Gee-West",
+    "birthYear": 1997,
     "team": "lidl_trek",
     "country": "CAN",
     "nationality": "Canada",
@@ -610,6 +642,7 @@
   {
     "id": "mads_pedersen",
     "name": "Mads Pedersen",
+    "birthYear": 1995,
     "team": "lidl_trek",
     "country": "DEN",
     "nationality": "Denmark",
@@ -629,6 +662,7 @@
   {
     "id": "quinn_simmons",
     "name": "Quinn Simmons",
+    "birthYear": 2001,
     "team": "lidl_trek",
     "country": "USA",
     "nationality": "United States",
@@ -648,6 +682,7 @@
   {
     "id": "mattias_skjelmose",
     "name": "Mattias Skjelmose",
+    "birthYear": 2000,
     "team": "lidl_trek",
     "country": "DEN",
     "nationality": "Denmark",
@@ -667,6 +702,7 @@
   {
     "id": "toms_skujins",
     "name": "Toms Skujiņš",
+    "birthYear": 1991,
     "team": "lidl_trek",
     "country": "LAT",
     "nationality": "Latvia",
@@ -686,6 +722,7 @@
   {
     "id": "mathias_vacek",
     "name": "Mathias Vacek",
+    "birthYear": 2002,
     "team": "lidl_trek",
     "country": "CZE",
     "nationality": "Czech Republic",
@@ -705,6 +742,7 @@
   {
     "id": "carlos_verona",
     "name": "Carlos Verona",
+    "birthYear": 1992,
     "team": "lidl_trek",
     "country": "ESP",
     "nationality": "Spain",
@@ -724,6 +762,7 @@
   {
     "id": "jonathan_milan",
     "name": "Jonathan Milan",
+    "birthYear": 2000,
     "team": "lidl_trek",
     "country": "ITA",
     "nationality": "Italy",
@@ -743,6 +782,7 @@
   {
     "id": "giulio_ciccone",
     "name": "Giulio Ciccone",
+    "birthYear": 1994,
     "team": "lidl_trek",
     "country": "ITA",
     "nationality": "Italy",
@@ -762,6 +802,7 @@
   {
     "id": "egan_bernal",
     "name": "Egan Bernal",
+    "birthYear": 1997,
     "team": "ineos_grenadiers",
     "country": "COL",
     "nationality": "Colombia",
@@ -781,6 +822,7 @@
   {
     "id": "thymen_arensman",
     "name": "Thymen Arensman",
+    "birthYear": 1999,
     "team": "ineos_grenadiers",
     "country": "NED",
     "nationality": "Netherlands",
@@ -800,6 +842,7 @@
   {
     "id": "tobias_foss",
     "name": "Tobias Foss",
+    "birthYear": 1997,
     "team": "ineos_grenadiers",
     "country": "NOR",
     "nationality": "Norway",
@@ -819,6 +862,7 @@
   {
     "id": "filippo_ganna",
     "name": "Filippo Ganna",
+    "birthYear": 1996,
     "team": "ineos_grenadiers",
     "country": "ITA",
     "nationality": "Italy",
@@ -838,6 +882,7 @@
   {
     "id": "dorian_godon",
     "name": "Dorian Godon",
+    "birthYear": 1996,
     "team": "ineos_grenadiers",
     "country": "FRA",
     "nationality": "France",
@@ -857,6 +902,7 @@
   {
     "id": "micha_kwiatkowski",
     "name": "Michał Kwiatkowski",
+    "birthYear": 1990,
     "team": "ineos_grenadiers",
     "country": "POL",
     "nationality": "Poland",
@@ -876,6 +922,7 @@
   {
     "id": "josh_tarling",
     "name": "Josh Tarling",
+    "birthYear": 2004,
     "team": "ineos_grenadiers",
     "country": "GBR",
     "nationality": "United Kingdom",
@@ -895,6 +942,7 @@
   {
     "id": "kevin_vauquelin",
     "name": "Kévin Vauquelin",
+    "birthYear": 2001,
     "team": "ineos_grenadiers",
     "country": "FRA",
     "nationality": "France",
@@ -914,6 +962,7 @@
   {
     "id": "magnus_sheffield",
     "name": "Magnus Sheffield",
+    "birthYear": 2002,
     "team": "ineos_grenadiers",
     "country": "USA",
     "nationality": "United States",
@@ -933,6 +982,7 @@
   {
     "id": "carlos_rodriguez",
     "name": "Carlos Rodríguez",
+    "birthYear": 2001,
     "team": "ineos_grenadiers",
     "country": "ESP",
     "nationality": "Spain",
@@ -952,6 +1002,7 @@
   {
     "id": "tim_merlier",
     "name": "Tim Merlier",
+    "birthYear": 1992,
     "team": "soudal_quick_step",
     "country": "BEL",
     "nationality": "Belgium",
@@ -971,6 +1022,7 @@
   {
     "id": "pascal_eenkhoorn",
     "name": "Pascal Eenkhoorn",
+    "birthYear": 1997,
     "team": "soudal_quick_step",
     "country": "NED",
     "nationality": "Netherlands",
@@ -990,6 +1042,7 @@
   {
     "id": "valentin_paret_peintre",
     "name": "Valentin Paret-Peintre",
+    "birthYear": 2001,
     "team": "soudal_quick_step",
     "country": "FRA",
     "nationality": "France",
@@ -1009,6 +1062,7 @@
   {
     "id": "jasper_stuyven",
     "name": "Jasper Stuyven",
+    "birthYear": 1992,
     "team": "soudal_quick_step",
     "country": "BEL",
     "nationality": "Belgium",
@@ -1028,6 +1082,7 @@
   {
     "id": "dylan_van_baarle",
     "name": "Dylan van Baarle",
+    "birthYear": 1992,
     "team": "soudal_quick_step",
     "country": "NED",
     "nationality": "Netherlands",
@@ -1047,6 +1102,7 @@
   {
     "id": "bert_van_lerberghe",
     "name": "Bert Van Lerberghe",
+    "birthYear": 1992,
     "team": "soudal_quick_step",
     "country": "BEL",
     "nationality": "Belgium",
@@ -1066,6 +1122,7 @@
   {
     "id": "ilan_van_wilder",
     "name": "Ilan Van Wilder",
+    "birthYear": 2000,
     "team": "soudal_quick_step",
     "country": "BEL",
     "nationality": "Belgium",
@@ -1085,6 +1142,7 @@
   {
     "id": "louis_vervaeke",
     "name": "Louis Vervaeke",
+    "birthYear": 1993,
     "team": "soudal_quick_step",
     "country": "BEL",
     "nationality": "Belgium",
@@ -1104,6 +1162,7 @@
   {
     "id": "mikel_landa",
     "name": "Mikel Landa",
+    "birthYear": 1989,
     "team": "soudal_quick_step",
     "country": "ESP",
     "nationality": "Spain",
@@ -1123,6 +1182,7 @@
   {
     "id": "maximilian_schachmann",
     "name": "Maximilian Schachmann",
+    "birthYear": 1994,
     "team": "soudal_quick_step",
     "country": "GER",
     "nationality": "Germany",
@@ -1142,6 +1202,7 @@
   {
     "id": "richard_carapaz",
     "name": "Richard Carapaz",
+    "birthYear": 1993,
     "team": "ef_education_easypost",
     "country": "ECU",
     "nationality": "Ecuador",
@@ -1161,6 +1222,7 @@
   {
     "id": "kasper_asgreen",
     "name": "Kasper Asgreen",
+    "birthYear": 1995,
     "team": "ef_education_easypost",
     "country": "DEN",
     "nationality": "Denmark",
@@ -1180,6 +1242,7 @@
   {
     "id": "alex_baudin",
     "name": "Alex Baudin",
+    "birthYear": 2001,
     "team": "ef_education_easypost",
     "country": "FRA",
     "nationality": "France",
@@ -1199,6 +1262,7 @@
   {
     "id": "ben_healy",
     "name": "Ben Healy",
+    "birthYear": 2000,
     "team": "ef_education_easypost",
     "country": "IRL",
     "nationality": "Ireland",
@@ -1218,6 +1282,7 @@
   {
     "id": "sean_quinn",
     "name": "Sean Quinn",
+    "birthYear": 2000,
     "team": "ef_education_easypost",
     "country": "USA",
     "nationality": "United States",
@@ -1237,6 +1302,7 @@
   {
     "id": "georg_steinhauser",
     "name": "Georg Steinhauser",
+    "birthYear": 2001,
     "team": "ef_education_easypost",
     "country": "GER",
     "nationality": "Germany",
@@ -1256,6 +1322,7 @@
   {
     "id": "michael_valgren",
     "name": "Michael Valgren",
+    "birthYear": 1992,
     "team": "ef_education_easypost",
     "country": "DEN",
     "nationality": "Denmark",
@@ -1275,6 +1342,7 @@
   {
     "id": "max_walker",
     "name": "Max Walker",
+    "birthYear": 2001,
     "team": "ef_education_easypost",
     "country": "GBR",
     "nationality": "United Kingdom",
@@ -1294,6 +1362,7 @@
   {
     "id": "neilson_powless",
     "name": "Neilson Powless",
+    "birthYear": 1996,
     "team": "ef_education_easypost",
     "country": "USA",
     "nationality": "United States",
@@ -1313,6 +1382,7 @@
   {
     "id": "jefferson_alexander_cepeda",
     "name": "Jefferson Alexander Cepeda",
+    "birthYear": 1998,
     "team": "ef_education_easypost",
     "country": "ECU",
     "nationality": "Ecuador",
@@ -1332,6 +1402,7 @@
   {
     "id": "paul_seixas",
     "name": "Paul Seixas",
+    "birthYear": 2006,
     "team": "decathlon_cma_cgm",
     "country": "FRA",
     "nationality": "France",
@@ -1351,6 +1422,7 @@
   {
     "id": "tiesj_benoot",
     "name": "Tiesj Benoot",
+    "birthYear": 1994,
     "team": "decathlon_cma_cgm",
     "country": "BEL",
     "nationality": "Belgium",
@@ -1370,6 +1442,7 @@
   {
     "id": "cees_bol",
     "name": "Cees Bol",
+    "birthYear": 1995,
     "team": "decathlon_cma_cgm",
     "country": "NED",
     "nationality": "Netherlands",
@@ -1389,6 +1462,7 @@
   {
     "id": "daan_hoole",
     "name": "Daan Hoole",
+    "birthYear": 1999,
     "team": "decathlon_cma_cgm",
     "country": "NED",
     "nationality": "Netherlands",
@@ -1408,6 +1482,7 @@
   {
     "id": "olav_kooij",
     "name": "Olav Kooij",
+    "birthYear": 2001,
     "team": "decathlon_cma_cgm",
     "country": "NED",
     "nationality": "Netherlands",
@@ -1427,6 +1502,7 @@
   {
     "id": "aurelien_paret_peintre",
     "name": "Aurélien Paret-Peintre",
+    "birthYear": 1996,
     "team": "decathlon_cma_cgm",
     "country": "FRA",
     "nationality": "France",
@@ -1446,6 +1522,7 @@
   {
     "id": "nicolas_prodhomme",
     "name": "Nicolas Prodhomme",
+    "birthYear": 1997,
     "team": "decathlon_cma_cgm",
     "country": "FRA",
     "nationality": "France",
@@ -1465,6 +1542,7 @@
   {
     "id": "matthew_riccitello",
     "name": "Matthew Riccitello",
+    "birthYear": 2002,
     "team": "decathlon_cma_cgm",
     "country": "USA",
     "nationality": "United States",
@@ -1484,6 +1562,7 @@
   {
     "id": "felix_gall",
     "name": "Felix Gall",
+    "birthYear": 1998,
     "team": "decathlon_cma_cgm",
     "country": "AUT",
     "nationality": "Austria",
@@ -1503,6 +1582,7 @@
   {
     "id": "stefan_bissegger",
     "name": "Stefan Bissegger",
+    "birthYear": 1998,
     "team": "decathlon_cma_cgm",
     "country": "SUI",
     "nationality": "Switzerland",
@@ -1522,6 +1602,7 @@
   {
     "id": "romain_gregoire",
     "name": "Romain Grégoire",
+    "birthYear": 2003,
     "team": "groupama_fdj_united",
     "country": "FRA",
     "nationality": "France",
@@ -1541,6 +1622,7 @@
   {
     "id": "clement_berthet",
     "name": "Clément Berthet",
+    "birthYear": 1997,
     "team": "groupama_fdj_united",
     "country": "FRA",
     "nationality": "France",
@@ -1560,6 +1642,7 @@
   {
     "id": "clement_braz_afonso",
     "name": "Clément Braz Afonso",
+    "birthYear": 1999,
     "team": "groupama_fdj_united",
     "country": "FRA",
     "nationality": "France",
@@ -1579,6 +1662,7 @@
   {
     "id": "ewen_costiou",
     "name": "Ewen Costiou",
+    "birthYear": 2002,
     "team": "groupama_fdj_united",
     "country": "FRA",
     "nationality": "France",
@@ -1598,6 +1682,7 @@
   {
     "id": "lorenzo_germani",
     "name": "Lorenzo Germani",
+    "birthYear": 2002,
     "team": "groupama_fdj_united",
     "country": "ITA",
     "nationality": "Italy",
@@ -1617,6 +1702,7 @@
   {
     "id": "guillaume_martin",
     "name": "Guillaume Martin",
+    "birthYear": 1993,
     "team": "groupama_fdj_united",
     "country": "FRA",
     "nationality": "France",
@@ -1636,6 +1722,7 @@
   {
     "id": "quentin_pacher",
     "name": "Quentin Pacher",
+    "birthYear": 1992,
     "team": "groupama_fdj_united",
     "country": "FRA",
     "nationality": "France",
@@ -1655,6 +1742,7 @@
   {
     "id": "clement_russo",
     "name": "Clément Russo",
+    "birthYear": 1995,
     "team": "groupama_fdj_united",
     "country": "FRA",
     "nationality": "France",
@@ -1674,6 +1762,7 @@
   {
     "id": "david_gaudu",
     "name": "David Gaudu",
+    "birthYear": 1996,
     "team": "groupama_fdj_united",
     "country": "FRA",
     "nationality": "France",
@@ -1693,6 +1782,7 @@
   {
     "id": "remi_cavagna",
     "name": "Rémi Cavagna",
+    "birthYear": 1995,
     "team": "groupama_fdj_united",
     "country": "FRA",
     "nationality": "France",
@@ -1712,6 +1802,7 @@
   {
     "id": "cian_uijtdebroeks",
     "name": "Cian Uijtdebroeks",
+    "birthYear": 2003,
     "team": "movistar_team",
     "country": "BEL",
     "nationality": "Belgium",
@@ -1731,6 +1822,7 @@
   {
     "id": "pablo_castrillo",
     "name": "Pablo Castrillo",
+    "birthYear": 2001,
     "team": "movistar_team",
     "country": "ESP",
     "nationality": "Spain",
@@ -1750,6 +1842,7 @@
   {
     "id": "jefferson_alveiro_cepeda",
     "name": "Jefferson Alveiro Cepeda",
+    "birthYear": 1996,
     "team": "movistar_team",
     "country": "ECU",
     "nationality": "Ecuador",
@@ -1769,6 +1862,7 @@
   {
     "id": "raul_garcia_pierna",
     "name": "Raúl García Pierna",
+    "birthYear": 2001,
     "team": "movistar_team",
     "country": "ESP",
     "nationality": "Spain",
@@ -1788,6 +1882,7 @@
   {
     "id": "michel_hessmann",
     "name": "Michel Hessmann",
+    "birthYear": 2001,
     "team": "movistar_team",
     "country": "GER",
     "nationality": "Germany",
@@ -1807,6 +1902,7 @@
   {
     "id": "nelson_oliveira",
     "name": "Nelson Oliveira",
+    "birthYear": 1989,
     "team": "movistar_team",
     "country": "POR",
     "nationality": "Portugal",
@@ -1826,6 +1922,7 @@
   {
     "id": "javier_romo",
     "name": "Javier Romo",
+    "birthYear": 1999,
     "team": "movistar_team",
     "country": "ESP",
     "nationality": "Spain",
@@ -1845,6 +1942,7 @@
   {
     "id": "einer_rubio",
     "name": "Einer Rubio",
+    "birthYear": 1998,
     "team": "movistar_team",
     "country": "COL",
     "nationality": "Colombia",
@@ -1864,6 +1962,7 @@
   {
     "id": "enric_mas",
     "name": "Enric Mas",
+    "birthYear": 1995,
     "team": "movistar_team",
     "country": "ESP",
     "nationality": "Spain",
@@ -1883,6 +1982,7 @@
   {
     "id": "nairo_quintana",
     "name": "Nairo Quintana",
+    "birthYear": 1990,
     "team": "movistar_team",
     "country": "COL",
     "nationality": "Colombia",
@@ -1902,6 +2002,7 @@
   {
     "id": "lenny_martinez",
     "name": "Lenny Martinez",
+    "birthYear": 2003,
     "team": "bahrain_victorious",
     "country": "FRA",
     "nationality": "France",
@@ -1921,6 +2022,7 @@
   {
     "id": "phil_bauhaus",
     "name": "Phil Bauhaus",
+    "birthYear": 1994,
     "team": "bahrain_victorious",
     "country": "GER",
     "nationality": "Germany",
@@ -1940,6 +2042,7 @@
   {
     "id": "damiano_caruso",
     "name": "Damiano Caruso",
+    "birthYear": 1987,
     "team": "bahrain_victorious",
     "country": "ITA",
     "nationality": "Italy",
@@ -1959,6 +2062,7 @@
   {
     "id": "kamil_gradek",
     "name": "Kamil Gradek",
+    "birthYear": 1990,
     "team": "bahrain_victorious",
     "country": "POL",
     "nationality": "Poland",
@@ -1978,6 +2082,7 @@
   {
     "id": "matej_mohoric",
     "name": "Matej Mohorič",
+    "birthYear": 1994,
     "team": "bahrain_victorious",
     "country": "SLO",
     "nationality": "Slovenia",
@@ -1997,6 +2102,7 @@
   {
     "id": "robert_stannard",
     "name": "Robert Stannard",
+    "birthYear": 1998,
     "team": "bahrain_victorious",
     "country": "AUS",
     "nationality": "Australia",
@@ -2016,6 +2122,7 @@
   {
     "id": "antonio_tiberi",
     "name": "Antonio Tiberi",
+    "birthYear": 2001,
     "team": "bahrain_victorious",
     "country": "ITA",
     "nationality": "Italy",
@@ -2035,6 +2142,7 @@
   {
     "id": "vlad_van_mechelen",
     "name": "Vlad Van Mechelen",
+    "birthYear": 2004,
     "team": "bahrain_victorious",
     "country": "BEL",
     "nationality": "Belgium",
@@ -2054,6 +2162,7 @@
   {
     "id": "pello_bilbao",
     "name": "Pello Bilbao",
+    "birthYear": 1990,
     "team": "bahrain_victorious",
     "country": "ESP",
     "nationality": "Spain",
@@ -2073,6 +2182,7 @@
   {
     "id": "santiago_buitrago",
     "name": "Santiago Buitrago",
+    "birthYear": 1999,
     "team": "bahrain_victorious",
     "country": "COL",
     "nationality": "Colombia",
@@ -2092,6 +2202,7 @@
   {
     "id": "ben_o_connor",
     "name": "Ben O'Connor",
+    "birthYear": 1995,
     "team": "team_jayco_alula",
     "country": "AUS",
     "nationality": "Australia",
@@ -2111,6 +2222,7 @@
   {
     "id": "pascal_ackermann",
     "name": "Pascal Ackermann",
+    "birthYear": 1994,
     "team": "team_jayco_alula",
     "country": "GER",
     "nationality": "Germany",
@@ -2130,6 +2242,7 @@
   {
     "id": "luke_durbridge",
     "name": "Luke Durbridge",
+    "birthYear": 1991,
     "team": "team_jayco_alula",
     "country": "AUS",
     "nationality": "Australia",
@@ -2149,6 +2262,7 @@
   {
     "id": "felix_engelhardt",
     "name": "Felix Engelhardt",
+    "birthYear": 2000,
     "team": "team_jayco_alula",
     "country": "GER",
     "nationality": "Germany",
@@ -2168,6 +2282,7 @@
   {
     "id": "michael_matthews",
     "name": "Michael Matthews",
+    "birthYear": 1990,
     "team": "team_jayco_alula",
     "country": "AUS",
     "nationality": "Australia",
@@ -2187,6 +2302,7 @@
   {
     "id": "kelland_o_brien",
     "name": "Kelland O'Brien",
+    "birthYear": 1998,
     "team": "team_jayco_alula",
     "country": "AUS",
     "nationality": "Australia",
@@ -2206,6 +2322,7 @@
   {
     "id": "luke_plapp",
     "name": "Luke Plapp",
+    "birthYear": 2000,
     "team": "team_jayco_alula",
     "country": "AUS",
     "nationality": "Australia",
@@ -2225,6 +2342,7 @@
   {
     "id": "mauro_schmid",
     "name": "Mauro Schmid",
+    "birthYear": 1999,
     "team": "team_jayco_alula",
     "country": "SUI",
     "nationality": "Switzerland",
@@ -2244,6 +2362,7 @@
   {
     "id": "alessandro_covi",
     "name": "Alessandro Covi",
+    "birthYear": 1998,
     "team": "team_jayco_alula",
     "country": "ITA",
     "nationality": "Italy",
@@ -2263,6 +2382,7 @@
   {
     "id": "koen_bouwman",
     "name": "Koen Bouwman",
+    "birthYear": 1993,
     "team": "team_jayco_alula",
     "country": "NED",
     "nationality": "Netherlands",
@@ -2282,6 +2402,7 @@
   {
     "id": "warren_barguil",
     "name": "Warren Barguil",
+    "birthYear": 1991,
     "team": "team_picnic_postnl",
     "country": "FRA",
     "nationality": "France",
@@ -2301,6 +2422,7 @@
   {
     "id": "frits_biesterbos",
     "name": "Frits Biesterbos",
+    "birthYear": 2002,
     "team": "team_picnic_postnl",
     "country": "NED",
     "nationality": "Netherlands",
@@ -2320,6 +2442,7 @@
   {
     "id": "pavel_bittner",
     "name": "Pavel Bittner",
+    "birthYear": 2002,
     "team": "team_picnic_postnl",
     "country": "CZE",
     "nationality": "Czech Republic",
@@ -2339,6 +2462,7 @@
   {
     "id": "john_degenkolb",
     "name": "John Degenkolb",
+    "birthYear": 1989,
     "team": "team_picnic_postnl",
     "country": "GER",
     "nationality": "Germany",
@@ -2358,6 +2482,7 @@
   {
     "id": "robbe_dhondt",
     "name": "Robbe Dhondt",
+    "birthYear": 2004,
     "team": "team_picnic_postnl",
     "country": "BEL",
     "nationality": "Belgium",
@@ -2377,6 +2502,7 @@
   {
     "id": "niklas_markl",
     "name": "Niklas Märkl",
+    "birthYear": 1999,
     "team": "team_picnic_postnl",
     "country": "GER",
     "nationality": "Germany",
@@ -2396,6 +2522,7 @@
   {
     "id": "julius_van_den_berg",
     "name": "Julius van den Berg",
+    "birthYear": 1996,
     "team": "team_picnic_postnl",
     "country": "NED",
     "nationality": "Netherlands",
@@ -2415,6 +2542,7 @@
   {
     "id": "frank_van_den_broek",
     "name": "Frank van den Broek",
+    "birthYear": 2000,
     "team": "team_picnic_postnl",
     "country": "NED",
     "nationality": "Netherlands",
@@ -2434,6 +2562,7 @@
   {
     "id": "chris_hamilton",
     "name": "Chris Hamilton",
+    "birthYear": 1995,
     "team": "team_picnic_postnl",
     "country": "AUS",
     "nationality": "Australia",
@@ -2453,6 +2582,7 @@
   {
     "id": "timo_roosen",
     "name": "Timo Roosen",
+    "birthYear": 1993,
     "team": "team_picnic_postnl",
     "country": "NED",
     "nationality": "Netherlands",
@@ -2472,6 +2602,7 @@
   {
     "id": "arnaud_de_lie",
     "name": "Arnaud De Lie",
+    "birthYear": 2002,
     "team": "lotto_intermarche",
     "country": "BEL",
     "nationality": "Belgium",
@@ -2491,6 +2622,7 @@
   {
     "id": "huub_artz",
     "name": "Huub Artz",
+    "birthYear": 2002,
     "team": "lotto_intermarche",
     "country": "NED",
     "nationality": "Netherlands",
@@ -2510,6 +2642,7 @@
   {
     "id": "jenno_berckmoes",
     "name": "Jenno Berckmoes",
+    "birthYear": 2001,
     "team": "lotto_intermarche",
     "country": "BEL",
     "nationality": "Belgium",
@@ -2529,6 +2662,7 @@
   {
     "id": "lars_craps",
     "name": "Lars Craps",
+    "birthYear": 2001,
     "team": "lotto_intermarche",
     "country": "BEL",
     "nationality": "Belgium",
@@ -2548,6 +2682,7 @@
   {
     "id": "liam_slock",
     "name": "Liam Slock",
+    "birthYear": 2000,
     "team": "lotto_intermarche",
     "country": "BEL",
     "nationality": "Belgium",
@@ -2567,6 +2702,7 @@
   {
     "id": "lennert_van_eetvelt",
     "name": "Lennert Van Eetvelt",
+    "birthYear": 2001,
     "team": "lotto_intermarche",
     "country": "BEL",
     "nationality": "Belgium",
@@ -2586,6 +2722,7 @@
   {
     "id": "baptiste_veistroffer",
     "name": "Baptiste Veistroffer",
+    "birthYear": 2000,
     "team": "lotto_intermarche",
     "country": "FRA",
     "nationality": "France",
@@ -2605,6 +2742,7 @@
   {
     "id": "georg_zimmermann",
     "name": "Georg Zimmermann",
+    "birthYear": 1997,
     "team": "lotto_intermarche",
     "country": "GER",
     "nationality": "Germany",
@@ -2624,6 +2762,7 @@
   {
     "id": "jarno_widar",
     "name": "Jarno Widar",
+    "birthYear": 2005,
     "team": "lotto_intermarche",
     "country": "BEL",
     "nationality": "Belgium",
@@ -2643,6 +2782,7 @@
   {
     "id": "jasper_de_buyst",
     "name": "Jasper De Buyst",
+    "birthYear": 1993,
     "team": "lotto_intermarche",
     "country": "BEL",
     "nationality": "Belgium",
@@ -2662,6 +2802,7 @@
   {
     "id": "tobias_halland_johannessen",
     "name": "Tobias Halland Johannessen",
+    "birthYear": 1999,
     "team": "uno_x_mobility",
     "country": "NOR",
     "nationality": "Norway",
@@ -2681,6 +2822,7 @@
   {
     "id": "jonas_abrahamsen",
     "name": "Jonas Abrahamsen",
+    "birthYear": 1995,
     "team": "uno_x_mobility",
     "country": "NOR",
     "nationality": "Norway",
@@ -2700,6 +2842,7 @@
   {
     "id": "anthon_charmig",
     "name": "Anthon Charmig",
+    "birthYear": 1998,
     "team": "uno_x_mobility",
     "country": "DEN",
     "nationality": "Denmark",
@@ -2719,6 +2862,7 @@
   {
     "id": "magnus_cort",
     "name": "Magnus Cort",
+    "birthYear": 1993,
     "team": "uno_x_mobility",
     "country": "DEN",
     "nationality": "Denmark",
@@ -2738,6 +2882,7 @@
   {
     "id": "anders_halland_johannessen",
     "name": "Anders Halland Johannessen",
+    "birthYear": 1999,
     "team": "uno_x_mobility",
     "country": "NOR",
     "nationality": "Norway",
@@ -2757,6 +2902,7 @@
   {
     "id": "anders_skaarseth",
     "name": "Anders Skaarseth",
+    "birthYear": 1995,
     "team": "uno_x_mobility",
     "country": "NOR",
     "nationality": "Norway",
@@ -2776,6 +2922,7 @@
   {
     "id": "torstein_tr_en",
     "name": "Torstein Træen",
+    "birthYear": 1995,
     "team": "uno_x_mobility",
     "country": "NOR",
     "nationality": "Norway",
@@ -2795,6 +2942,7 @@
   {
     "id": "s_ren_w_renskjold",
     "name": "Søren Wærenskjold",
+    "birthYear": 2000,
     "team": "uno_x_mobility",
     "country": "NOR",
     "nationality": "Norway",
@@ -2814,6 +2962,7 @@
   {
     "id": "sven_erik_bystr_m",
     "name": "Sven Erik Bystrøm",
+    "birthYear": 1992,
     "team": "uno_x_mobility",
     "country": "NOR",
     "nationality": "Norway",
@@ -2833,6 +2982,7 @@
   {
     "id": "markus_hoelgaard",
     "name": "Markus Hoelgaard",
+    "birthYear": 1994,
     "team": "uno_x_mobility",
     "country": "NOR",
     "nationality": "Norway",
@@ -2852,6 +3002,7 @@
   {
     "id": "sergio_higuita",
     "name": "Sergio Higuita",
+    "birthYear": 1997,
     "team": "xds_astana_team",
     "country": "COL",
     "nationality": "Colombia",
@@ -2871,6 +3022,7 @@
   {
     "id": "davide_ballerini",
     "name": "Davide Ballerini",
+    "birthYear": 1994,
     "team": "xds_astana_team",
     "country": "ITA",
     "nationality": "Italy",
@@ -2890,6 +3042,7 @@
   {
     "id": "aaron_gate",
     "name": "Aaron Gate",
+    "birthYear": 1990,
     "team": "xds_astana_team",
     "country": "NZL",
     "nationality": "New Zealand",
@@ -2909,6 +3062,7 @@
   {
     "id": "max_kanter",
     "name": "Max Kanter",
+    "birthYear": 1997,
     "team": "xds_astana_team",
     "country": "GER",
     "nationality": "Germany",
@@ -2928,6 +3082,7 @@
   {
     "id": "harold_tejada",
     "name": "Harold Tejada",
+    "birthYear": 1997,
     "team": "xds_astana_team",
     "country": "COL",
     "nationality": "Colombia",
@@ -2947,6 +3102,7 @@
   {
     "id": "mike_teunissen",
     "name": "Mike Teunissen",
+    "birthYear": 1992,
     "team": "xds_astana_team",
     "country": "NED",
     "nationality": "Netherlands",
@@ -2966,6 +3122,7 @@
   {
     "id": "simone_velasco",
     "name": "Simone Velasco",
+    "birthYear": 1995,
     "team": "xds_astana_team",
     "country": "ITA",
     "nationality": "Italy",
@@ -2985,6 +3142,7 @@
   {
     "id": "nicolas_vinokurov",
     "name": "Nicolas Vinokurov",
+    "birthYear": 2002,
     "team": "xds_astana_team",
     "country": "KAZ",
     "nationality": "Kazakhstan",
@@ -3004,6 +3162,7 @@
   {
     "id": "christian_scaroni",
     "name": "Christian Scaroni",
+    "birthYear": 1997,
     "team": "xds_astana_team",
     "country": "ITA",
     "nationality": "Italy",
@@ -3023,6 +3182,7 @@
   {
     "id": "guillermo_thomas_silva",
     "name": "Guillermo Thomas Silva",
+    "birthYear": 2001,
     "team": "xds_astana_team",
     "country": "URU",
     "nationality": "Uruguay",
@@ -3042,6 +3202,7 @@
   {
     "id": "biniam_girmay",
     "name": "Biniam Girmay",
+    "birthYear": 2000,
     "team": "nsn_cycling_team",
     "country": "ERI",
     "nationality": "Eritrea",
@@ -3061,6 +3222,7 @@
   {
     "id": "lewis_askey",
     "name": "Lewis Askey",
+    "birthYear": 2001,
     "team": "nsn_cycling_team",
     "country": "GBR",
     "nationality": "United Kingdom",
@@ -3080,6 +3242,7 @@
   {
     "id": "george_bennett",
     "name": "George Bennett",
+    "birthYear": 1990,
     "team": "nsn_cycling_team",
     "country": "NZL",
     "nationality": "New Zealand",
@@ -3099,6 +3262,7 @@
   {
     "id": "marco_frigo",
     "name": "Marco Frigo",
+    "birthYear": 2000,
     "team": "nsn_cycling_team",
     "country": "ITA",
     "nationality": "Italy",
@@ -3118,6 +3282,7 @@
   {
     "id": "matis_louvel",
     "name": "Matis Louvel",
+    "birthYear": 1999,
     "team": "nsn_cycling_team",
     "country": "FRA",
     "nationality": "France",
@@ -3137,6 +3302,7 @@
   {
     "id": "krists_neilands",
     "name": "Krists Neilands",
+    "birthYear": 1994,
     "team": "nsn_cycling_team",
     "country": "LAT",
     "nationality": "Latvia",
@@ -3156,6 +3322,7 @@
   {
     "id": "jake_stewart",
     "name": "Jake Stewart",
+    "birthYear": 1999,
     "team": "nsn_cycling_team",
     "country": "GBR",
     "nationality": "United Kingdom",
@@ -3175,6 +3342,7 @@
   {
     "id": "tom_van_asbroeck",
     "name": "Tom Van Asbroeck",
+    "birthYear": 1990,
     "team": "nsn_cycling_team",
     "country": "BEL",
     "nationality": "Belgium",
@@ -3194,6 +3362,7 @@
   {
     "id": "alexey_lutsenko",
     "name": "Alexey Lutsenko",
+    "birthYear": 1992,
     "team": "nsn_cycling_team",
     "country": "KAZ",
     "nationality": "Kazakhstan",
@@ -3213,6 +3382,7 @@
   {
     "id": "jan_hirt",
     "name": "Jan Hirt",
+    "birthYear": 1991,
     "team": "nsn_cycling_team",
     "country": "CZE",
     "nationality": "Czech Republic",
@@ -3232,6 +3402,7 @@
   {
     "id": "mathieu_van_der_poel",
     "name": "Mathieu van der Poel",
+    "birthYear": 1995,
     "team": "alpecin_premier_tech",
     "country": "NED",
     "nationality": "Netherlands",
@@ -3251,6 +3422,7 @@
   {
     "id": "ramses_debruyne",
     "name": "Ramses Debruyne",
+    "birthYear": 2002,
     "team": "alpecin_premier_tech",
     "country": "BEL",
     "nationality": "Belgium",
@@ -3270,6 +3442,7 @@
   {
     "id": "silvan_dillier",
     "name": "Silvan Dillier",
+    "birthYear": 1990,
     "team": "alpecin_premier_tech",
     "country": "SUI",
     "nationality": "Switzerland",
@@ -3289,6 +3462,7 @@
   {
     "id": "tim_marsman",
     "name": "Tim Marsman",
+    "birthYear": 2000,
     "team": "alpecin_premier_tech",
     "country": "NED",
     "nationality": "Netherlands",
@@ -3308,6 +3482,7 @@
   {
     "id": "jasper_philipsen",
     "name": "Jasper Philipsen",
+    "birthYear": 1998,
     "team": "alpecin_premier_tech",
     "country": "BEL",
     "nationality": "Belgium",
@@ -3327,6 +3502,7 @@
   {
     "id": "edward_planckaert",
     "name": "Edward Planckaert",
+    "birthYear": 1995,
     "team": "alpecin_premier_tech",
     "country": "BEL",
     "nationality": "Belgium",
@@ -3346,6 +3522,7 @@
   {
     "id": "jonas_rickaert",
     "name": "Jonas Rickaert",
+    "birthYear": 1994,
     "team": "alpecin_premier_tech",
     "country": "BEL",
     "nationality": "Belgium",
@@ -3365,6 +3542,7 @@
   {
     "id": "emiel_verstrynge",
     "name": "Emiel Verstrynge",
+    "birthYear": 2002,
     "team": "alpecin_premier_tech",
     "country": "BEL",
     "nationality": "Belgium",
@@ -3384,6 +3562,7 @@
   {
     "id": "kaden_groves",
     "name": "Kaden Groves",
+    "birthYear": 1998,
     "team": "alpecin_premier_tech",
     "country": "AUS",
     "nationality": "Australia",
@@ -3403,6 +3582,7 @@
   {
     "id": "gerben_thijssen",
     "name": "Gerben Thijssen",
+    "birthYear": 1998,
     "team": "alpecin_premier_tech",
     "country": "BEL",
     "nationality": "Belgium",
@@ -3422,6 +3602,7 @@
   {
     "id": "martin_marcellusi",
     "name": "Martin Marcellusi",
+    "birthYear": 2000,
     "team": "bardiani_csf_7_saber",
     "country": "ITA",
     "nationality": "Italy",
@@ -3441,6 +3622,7 @@
   {
     "id": "filippo_turconi",
     "name": "Filippo Turconi",
+    "birthYear": 2005,
     "team": "bardiani_csf_7_saber",
     "country": "ITA",
     "nationality": "Italy",
@@ -3460,6 +3642,7 @@
   {
     "id": "filippo_magli",
     "name": "Filippo Magli",
+    "birthYear": 1999,
     "team": "bardiani_csf_7_saber",
     "country": "ITA",
     "nationality": "Italy",
@@ -3479,6 +3662,7 @@
   {
     "id": "alex_tolio",
     "name": "Alex Tolio",
+    "birthYear": 2000,
     "team": "bardiani_csf_7_saber",
     "country": "ITA",
     "nationality": "Italy",
@@ -3498,6 +3682,7 @@
   {
     "id": "enrico_zanoncello",
     "name": "Enrico Zanoncello",
+    "birthYear": 1997,
     "team": "bardiani_csf_7_saber",
     "country": "ITA",
     "nationality": "Italy",
@@ -3517,6 +3702,7 @@
   {
     "id": "luca_paletti",
     "name": "Luca Paletti",
+    "birthYear": 2004,
     "team": "bardiani_csf_7_saber",
     "country": "ITA",
     "nationality": "Italy",
@@ -3536,6 +3722,7 @@
   {
     "id": "manuele_tarozzi",
     "name": "Manuele Tarozzi",
+    "birthYear": 1998,
     "team": "bardiani_csf_7_saber",
     "country": "ITA",
     "nationality": "Italy",
@@ -3555,6 +3742,7 @@
   {
     "id": "luca_colnaghi",
     "name": "Luca Colnaghi",
+    "birthYear": 1999,
     "team": "bardiani_csf_7_saber",
     "country": "ITA",
     "nationality": "Italy",
@@ -3574,6 +3762,7 @@
   {
     "id": "jose_manuel_diaz_gallego",
     "name": "José Manuel Díaz Gallego",
+    "birthYear": 1995,
     "team": "burgos_burpellet_bh",
     "country": "ESP",
     "nationality": "Spain",
@@ -3593,6 +3782,7 @@
   {
     "id": "mario_aparicio_munoz",
     "name": "Mario Aparicio Muñoz",
+    "birthYear": 2000,
     "team": "burgos_burpellet_bh",
     "country": "ESP",
     "nationality": "Spain",
@@ -3612,6 +3802,7 @@
   {
     "id": "antonio_eric_fagundez_lima",
     "name": "Antonio Eric Fagundez Lima",
+    "birthYear": 1998,
     "team": "burgos_burpellet_bh",
     "country": "URU",
     "nationality": "Uruguay",
@@ -3631,6 +3822,7 @@
   {
     "id": "jesus_herrada_lopez",
     "name": "Jesús Herrada López",
+    "birthYear": 1990,
     "team": "burgos_burpellet_bh",
     "country": "ESP",
     "nationality": "Spain",
@@ -3650,6 +3842,7 @@
   {
     "id": "cesar_macias_estrada",
     "name": "Cesar Macias Estrada",
+    "birthYear": 2003,
     "team": "burgos_burpellet_bh",
     "country": "MEX",
     "nationality": "Mexico",
@@ -3669,6 +3862,7 @@
   {
     "id": "clement_alleno",
     "name": "Clement Alleno",
+    "birthYear": 2000,
     "team": "burgos_burpellet_bh",
     "country": "FRA",
     "nationality": "France",
@@ -3688,6 +3882,7 @@
   {
     "id": "daniel_cavia_sanz",
     "name": "Daniel Cavia Sanz",
+    "birthYear": 2002,
     "team": "burgos_burpellet_bh",
     "country": "ESP",
     "nationality": "Spain",
@@ -3707,6 +3902,7 @@
   {
     "id": "alexandre_mayer",
     "name": "Alexandre Mayer",
+    "birthYear": 1998,
     "team": "burgos_burpellet_bh",
     "country": "MUS",
     "nationality": "Mauritius",
@@ -3726,6 +3922,7 @@
   {
     "id": "fernando_gaviria",
     "name": "Fernando Gaviria",
+    "birthYear": 1994,
     "team": "caja_rural_seguros_rga",
     "country": "COL",
     "nationality": "Colombia",
@@ -3745,6 +3942,7 @@
   {
     "id": "abel_balderstone",
     "name": "Abel Balderstone",
+    "birthYear": 2000,
     "team": "caja_rural_seguros_rga",
     "country": "ESP",
     "nationality": "Spain",
@@ -3764,6 +3962,7 @@
   {
     "id": "sebastian_berwick",
     "name": "Sebastian Berwick",
+    "birthYear": 1999,
     "team": "caja_rural_seguros_rga",
     "country": "AUS",
     "nationality": "Australia",
@@ -3783,6 +3982,7 @@
   {
     "id": "alex_molenaar",
     "name": "Alex Molenaar",
+    "birthYear": 1999,
     "team": "caja_rural_seguros_rga",
     "country": "NED",
     "nationality": "Netherlands",
@@ -3802,6 +4002,7 @@
   {
     "id": "joel_nicolau",
     "name": "Joel Nicolau",
+    "birthYear": 1997,
     "team": "caja_rural_seguros_rga",
     "country": "ESP",
     "nationality": "Spain",
@@ -3821,6 +4022,7 @@
   {
     "id": "stefano_oldani",
     "name": "Stefano Oldani",
+    "birthYear": 1998,
     "team": "caja_rural_seguros_rga",
     "country": "ITA",
     "nationality": "Italy",
@@ -3840,6 +4042,7 @@
   {
     "id": "jakub_otruba",
     "name": "Jakub Otruba",
+    "birthYear": 1998,
     "team": "caja_rural_seguros_rga",
     "country": "CZE",
     "nationality": "Czech Republic",
@@ -3859,6 +4062,7 @@
   {
     "id": "jose_felix_parra",
     "name": "José Félix Parra",
+    "birthYear": 1997,
     "team": "caja_rural_seguros_rga",
     "country": "ESP",
     "nationality": "Spain",
@@ -3878,6 +4082,7 @@
   {
     "id": "ion_izagirre",
     "name": "Ion Izagirre",
+    "birthYear": 1989,
     "team": "cofidis",
     "country": "ESP",
     "nationality": "Spain",
@@ -3897,6 +4102,7 @@
   {
     "id": "piet_allegaert",
     "name": "Piet Allegaert",
+    "birthYear": 1995,
     "team": "cofidis",
     "country": "BEL",
     "nationality": "Belgium",
@@ -3916,6 +4122,7 @@
   {
     "id": "alex_aranburu",
     "name": "Alex Aranburu",
+    "birthYear": 1995,
     "team": "cofidis",
     "country": "ESP",
     "nationality": "Spain",
@@ -3935,6 +4142,7 @@
   {
     "id": "jenthe_biermans",
     "name": "Jenthe Biermans",
+    "birthYear": 1995,
     "team": "cofidis",
     "country": "BEL",
     "nationality": "Belgium",
@@ -3954,6 +4162,7 @@
   {
     "id": "milan_fretin",
     "name": "Milan Fretin",
+    "birthYear": 2001,
     "team": "cofidis",
     "country": "BEL",
     "nationality": "Belgium",
@@ -3973,6 +4182,7 @@
   {
     "id": "alex_kirsch",
     "name": "Alex Kirsch",
+    "birthYear": 1992,
     "team": "cofidis",
     "country": "LUX",
     "nationality": "Luxembourg",
@@ -3992,6 +4202,7 @@
   {
     "id": "hugo_page",
     "name": "Hugo Page",
+    "birthYear": 2001,
     "team": "cofidis",
     "country": "FRA",
     "nationality": "France",
@@ -4011,6 +4222,7 @@
   {
     "id": "benjamin_thomas",
     "name": "Benjamin Thomas",
+    "birthYear": 1995,
     "team": "cofidis",
     "country": "FRA",
     "nationality": "France",
@@ -4030,6 +4242,7 @@
   {
     "id": "urko_berrade_fernandez",
     "name": "Urko Berrade Fernández",
+    "birthYear": 1997,
     "team": "equipo_kern_pharma",
     "country": "ESP",
     "nationality": "Spain",
@@ -4049,6 +4262,7 @@
   {
     "id": "ivan_ramiro_sosa_cuervo",
     "name": "Iván Ramiro Sosa Cuervo",
+    "birthYear": 1997,
     "team": "equipo_kern_pharma",
     "country": "COL",
     "nationality": "Colombia",
@@ -4068,6 +4282,7 @@
   {
     "id": "mats_wenzel",
     "name": "Mats Wenzel",
+    "birthYear": 2002,
     "team": "equipo_kern_pharma",
     "country": "LUX",
     "nationality": "Luxembourg",
@@ -4087,6 +4302,7 @@
   {
     "id": "ibon_ruiz_sedano",
     "name": "Ibon Ruiz Sedano",
+    "birthYear": 1999,
     "team": "equipo_kern_pharma",
     "country": "ESP",
     "nationality": "Spain",
@@ -4106,6 +4322,7 @@
   {
     "id": "ivan_cobo_cayon",
     "name": "Iván Cobo Cayón",
+    "birthYear": 2000,
     "team": "equipo_kern_pharma",
     "country": "ESP",
     "nationality": "Spain",
@@ -4125,6 +4342,7 @@
   {
     "id": "marc_brustenga_masague",
     "name": "Marc Brustenga Masague",
+    "birthYear": 1999,
     "team": "equipo_kern_pharma",
     "country": "ESP",
     "nationality": "Spain",
@@ -4144,6 +4362,7 @@
   {
     "id": "jorge_gutierrez_gonzalez",
     "name": "Jorge Gutierrez Gonzalez",
+    "birthYear": 2002,
     "team": "equipo_kern_pharma",
     "country": "ESP",
     "nationality": "Spain",
@@ -4163,6 +4382,7 @@
   {
     "id": "unai_iribar_jauregui",
     "name": "Unai Iribar Jauregui",
+    "birthYear": 1999,
     "team": "equipo_kern_pharma",
     "country": "ESP",
     "nationality": "Spain",
@@ -4182,6 +4402,7 @@
   {
     "id": "xabier_berasategi_garmendia",
     "name": "Xabier Berasategi Garmendia",
+    "birthYear": 2000,
     "team": "euskaltel_euskadi",
     "country": "ESP",
     "nationality": "Spain",
@@ -4201,6 +4422,7 @@
   {
     "id": "gotzon_martin_sanz",
     "name": "Gotzon Martin Sanz",
+    "birthYear": 1996,
     "team": "euskaltel_euskadi",
     "country": "ESP",
     "nationality": "Spain",
@@ -4220,6 +4442,7 @@
   {
     "id": "txomin_juaristi_arrieta",
     "name": "Txomin Juaristi Arrieta",
+    "birthYear": 1995,
     "team": "euskaltel_euskadi",
     "country": "ESP",
     "nationality": "Spain",
@@ -4239,6 +4462,7 @@
   {
     "id": "jon_agirre_egana",
     "name": "Jon Agirre Egaña",
+    "birthYear": 1997,
     "team": "euskaltel_euskadi",
     "country": "ESP",
     "nationality": "Spain",
@@ -4258,6 +4482,7 @@
   {
     "id": "axel_van_der_tuuk",
     "name": "Axel Van Der Tuuk",
+    "birthYear": 2001,
     "team": "euskaltel_euskadi",
     "country": "NED",
     "nationality": "Netherlands",
@@ -4277,6 +4502,7 @@
   {
     "id": "jonathan_lastra_martinez",
     "name": "Jonathan Lastra Martínez",
+    "birthYear": 1993,
     "team": "euskaltel_euskadi",
     "country": "ESP",
     "nationality": "Spain",
@@ -4296,6 +4522,7 @@
   {
     "id": "iker_mintegi_claver",
     "name": "Iker Mintegi Claver",
+    "birthYear": 2002,
     "team": "euskaltel_euskadi",
     "country": "ESP",
     "nationality": "Spain",
@@ -4315,6 +4542,7 @@
   {
     "id": "jokin_murguialday_elorza",
     "name": "Jokin Murguialday Elorza",
+    "birthYear": 2000,
     "team": "euskaltel_euskadi",
     "country": "ESP",
     "nationality": "Spain",
@@ -4334,6 +4562,7 @@
   {
     "id": "alessandro_fancellu",
     "name": "Alessandro Fancellu",
+    "birthYear": 2000,
     "team": "mbh_bank_csb_telecom_fort",
     "country": "ITA",
     "nationality": "Italy",
@@ -4353,6 +4582,7 @@
   {
     "id": "alessandro_verre",
     "name": "Alessandro Verre",
+    "birthYear": 2001,
     "team": "mbh_bank_csb_telecom_fort",
     "country": "ITA",
     "nationality": "Italy",
@@ -4372,6 +4602,7 @@
   {
     "id": "marcin_budzinski",
     "name": "Marcin Budziński",
+    "birthYear": 1998,
     "team": "mbh_bank_csb_telecom_fort",
     "country": "POL",
     "nationality": "Poland",
@@ -4391,6 +4622,7 @@
   {
     "id": "florian_samuel_kajamini",
     "name": "Florian Samuel Kajamini",
+    "birthYear": 2003,
     "team": "mbh_bank_csb_telecom_fort",
     "country": "ITA",
     "nationality": "Italy",
@@ -4410,6 +4642,7 @@
   {
     "id": "fausto_masnada",
     "name": "Fausto Masnada",
+    "birthYear": 1993,
     "team": "mbh_bank_csb_telecom_fort",
     "country": "ITA",
     "nationality": "Italy",
@@ -4429,6 +4662,7 @@
   {
     "id": "marton_dina",
     "name": "Márton Dina",
+    "birthYear": 1996,
     "team": "mbh_bank_csb_telecom_fort",
     "country": "HUN",
     "nationality": "Hungary",
@@ -4448,6 +4682,7 @@
   {
     "id": "samuele_zoccarato",
     "name": "Samuele Zoccarato",
+    "birthYear": 1998,
     "team": "mbh_bank_csb_telecom_fort",
     "country": "ITA",
     "nationality": "Italy",
@@ -4467,6 +4702,7 @@
   {
     "id": "davide_persico",
     "name": "Davide Persico",
+    "birthYear": 2001,
     "team": "mbh_bank_csb_telecom_fort",
     "country": "ITA",
     "nationality": "Italy",
@@ -4486,6 +4722,7 @@
   {
     "id": "ben_oliver",
     "name": "Ben Oliver",
+    "birthYear": 1996,
     "team": "modern_adventure_pro_cycling",
     "country": "NZL",
     "nationality": "New Zealand",
@@ -4505,6 +4742,7 @@
   {
     "id": "byron_munton",
     "name": "Byron Munton",
+    "birthYear": 1998,
     "team": "modern_adventure_pro_cycling",
     "country": "RSA",
     "nationality": "South Africa",
@@ -4524,6 +4762,7 @@
   {
     "id": "riley_pickrell",
     "name": "Riley Pickrell",
+    "birthYear": 2001,
     "team": "modern_adventure_pro_cycling",
     "country": "CAN",
     "nationality": "Canada",
@@ -4543,6 +4782,7 @@
   {
     "id": "stefan_de_bod",
     "name": "Stefan De Bod",
+    "birthYear": 1996,
     "team": "modern_adventure_pro_cycling",
     "country": "RSA",
     "nationality": "South Africa",
@@ -4562,6 +4802,7 @@
   {
     "id": "kieran_haug",
     "name": "Kieran Haug",
+    "birthYear": 2002,
     "team": "modern_adventure_pro_cycling",
     "country": "USA",
     "nationality": "United States",
@@ -4581,6 +4822,7 @@
   {
     "id": "mark_stewart",
     "name": "Mark Stewart",
+    "birthYear": 1995,
     "team": "modern_adventure_pro_cycling",
     "country": "GBR",
     "nationality": "United Kingdom",
@@ -4600,6 +4842,7 @@
   {
     "id": "tyler_stites",
     "name": "Tyler Stites",
+    "birthYear": 1998,
     "team": "modern_adventure_pro_cycling",
     "country": "USA",
     "nationality": "United States",
@@ -4619,6 +4862,7 @@
   {
     "id": "ezra_caudell",
     "name": "Ezra Caudell",
+    "birthYear": 2006,
     "team": "modern_adventure_pro_cycling",
     "country": "USA",
     "nationality": "United States",
@@ -4638,6 +4882,7 @@
   {
     "id": "tom_pidcock",
     "name": "Tom Pidcock",
+    "birthYear": 1999,
     "team": "pinarello_q36_5_pro_cycling_team",
     "country": "GBR",
     "nationality": "United Kingdom",
@@ -4657,6 +4902,7 @@
   {
     "id": "xabier_azparren",
     "name": "Xabier Azparren",
+    "birthYear": 1999,
     "team": "pinarello_q36_5_pro_cycling_team",
     "country": "ESP",
     "nationality": "Spain",
@@ -4676,6 +4922,7 @@
   {
     "id": "chris_harper",
     "name": "Chris Harper",
+    "birthYear": 1994,
     "team": "pinarello_q36_5_pro_cycling_team",
     "country": "AUS",
     "nationality": "Australia",
@@ -4695,6 +4942,7 @@
   {
     "id": "quinten_hermans",
     "name": "Quinten Hermans",
+    "birthYear": 1995,
     "team": "pinarello_q36_5_pro_cycling_team",
     "country": "BEL",
     "nationality": "Belgium",
@@ -4714,6 +4962,7 @@
   {
     "id": "damien_howson",
     "name": "Damien Howson",
+    "birthYear": 1992,
     "team": "pinarello_q36_5_pro_cycling_team",
     "country": "AUS",
     "nationality": "Australia",
@@ -4733,6 +4982,7 @@
   {
     "id": "xandro_meurisse",
     "name": "Xandro Meurisse",
+    "birthYear": 1992,
     "team": "pinarello_q36_5_pro_cycling_team",
     "country": "BEL",
     "nationality": "Belgium",
@@ -4752,6 +5002,7 @@
   {
     "id": "brent_van_moer",
     "name": "Brent Van Moer",
+    "birthYear": 1998,
     "team": "pinarello_q36_5_pro_cycling_team",
     "country": "BEL",
     "nationality": "Belgium",
@@ -4771,6 +5022,7 @@
   {
     "id": "fred_wright",
     "name": "Fred Wright",
+    "birthYear": 1999,
     "team": "pinarello_q36_5_pro_cycling_team",
     "country": "GBR",
     "nationality": "United Kingdom",
@@ -4790,6 +5042,7 @@
   {
     "id": "dusan_rajovic",
     "name": "Dušan Rajović",
+    "birthYear": 1997,
     "team": "solution_tech_nippo_rali",
     "country": "SRB",
     "nationality": "Serbia",
@@ -4809,6 +5062,7 @@
   {
     "id": "domenico_pozzovivo",
     "name": "Domenico Pozzovivo",
+    "birthYear": 1982,
     "team": "solution_tech_nippo_rali",
     "country": "ITA",
     "nationality": "Italy",
@@ -4828,6 +5082,7 @@
   {
     "id": "alexandre_balmer",
     "name": "Alexandre Balmer",
+    "birthYear": 2000,
     "team": "solution_tech_nippo_rali",
     "country": "SUI",
     "nationality": "Switzerland",
@@ -4847,6 +5102,7 @@
   {
     "id": "abner_santiago_umba_lopez",
     "name": "Abner Santiago Umba Lopez",
+    "birthYear": 2002,
     "team": "solution_tech_nippo_rali",
     "country": "COL",
     "nationality": "Colombia",
@@ -4866,6 +5122,7 @@
   {
     "id": "kamiel_bonneu",
     "name": "Kamiel Bonneu",
+    "birthYear": 1999,
     "team": "solution_tech_nippo_rali",
     "country": "BEL",
     "nationality": "Belgium",
@@ -4885,6 +5142,7 @@
   {
     "id": "matteo_fabbro",
     "name": "Matteo Fabbro",
+    "birthYear": 1995,
     "team": "solution_tech_nippo_rali",
     "country": "ITA",
     "nationality": "Italy",
@@ -4904,6 +5162,7 @@
   {
     "id": "tilen_finkst",
     "name": "Tilen Finkšt",
+    "birthYear": 1997,
     "team": "solution_tech_nippo_rali",
     "country": "SLO",
     "nationality": "Slovenia",
@@ -4923,6 +5182,7 @@
   {
     "id": "roberto_carlos_gonzalez_castillero",
     "name": "Roberto Carlos González Castillero",
+    "birthYear": 1994,
     "team": "solution_tech_nippo_rali",
     "country": "PAN",
     "nationality": "Panama",
@@ -4942,6 +5202,7 @@
   {
     "id": "michiel_lambrecht",
     "name": "Michiel Lambrecht",
+    "birthYear": 2003,
     "team": "team_flanders_baloise",
     "country": "BEL",
     "nationality": "Belgium",
@@ -4961,6 +5222,7 @@
   {
     "id": "vincent_van_hemelen",
     "name": "Vincent Van Hemelen",
+    "birthYear": 2000,
     "team": "team_flanders_baloise",
     "country": "BEL",
     "nationality": "Belgium",
@@ -4980,6 +5242,7 @@
   {
     "id": "senne_thonnon",
     "name": "Senne Thonnon",
+    "birthYear": 2003,
     "team": "team_flanders_baloise",
     "country": "BEL",
     "nationality": "Belgium",
@@ -4999,6 +5262,7 @@
   {
     "id": "milan_lanhove",
     "name": "Milan Lanhove",
+    "birthYear": 2003,
     "team": "team_flanders_baloise",
     "country": "BEL",
     "nationality": "Belgium",
@@ -5018,6 +5282,7 @@
   {
     "id": "tom_crabbe",
     "name": "Tom Crabbe",
+    "birthYear": 2005,
     "team": "team_flanders_baloise",
     "country": "BEL",
     "nationality": "Belgium",
@@ -5037,6 +5302,7 @@
   {
     "id": "siebe_deweirdt",
     "name": "Siebe Deweirdt",
+    "birthYear": 2002,
     "team": "team_flanders_baloise",
     "country": "BEL",
     "nationality": "Belgium",
@@ -5056,6 +5322,7 @@
   {
     "id": "victor_vercouillie",
     "name": "Victor Vercouillie",
+    "birthYear": 2002,
     "team": "team_flanders_baloise",
     "country": "BEL",
     "nationality": "Belgium",
@@ -5075,6 +5342,7 @@
   {
     "id": "jules_hesters",
     "name": "Jules Hesters",
+    "birthYear": 1998,
     "team": "team_flanders_baloise",
     "country": "BEL",
     "nationality": "Belgium",
@@ -5094,6 +5362,7 @@
   {
     "id": "filippo_ridolfo",
     "name": "Filippo Ridolfo",
+    "birthYear": 2001,
     "team": "team_novo_nordisk",
     "country": "ITA",
     "nationality": "Italy",
@@ -5113,6 +5382,7 @@
   {
     "id": "hamish_armitt",
     "name": "Hamish Armitt",
+    "birthYear": 2002,
     "team": "team_novo_nordisk",
     "country": "GBR",
     "nationality": "United Kingdom",
@@ -5132,6 +5402,7 @@
   {
     "id": "samuel_brand",
     "name": "Samuel Brand",
+    "birthYear": 1991,
     "team": "team_novo_nordisk",
     "country": "GBR",
     "nationality": "United Kingdom",
@@ -5151,6 +5422,7 @@
   {
     "id": "antonio_polga",
     "name": "Antonio Polga",
+    "birthYear": 1999,
     "team": "team_novo_nordisk",
     "country": "ITA",
     "nationality": "Italy",
@@ -5170,6 +5442,7 @@
   {
     "id": "umberto_poli",
     "name": "Umberto Poli",
+    "birthYear": 1996,
     "team": "team_novo_nordisk",
     "country": "ITA",
     "nationality": "Italy",
@@ -5189,6 +5462,7 @@
   {
     "id": "david_lozano_riba",
     "name": "David Lozano Riba",
+    "birthYear": 1988,
     "team": "team_novo_nordisk",
     "country": "ESP",
     "nationality": "Spain",
@@ -5208,6 +5482,7 @@
   {
     "id": "andrea_peron",
     "name": "Andrea Peron",
+    "birthYear": 1988,
     "team": "team_novo_nordisk",
     "country": "ITA",
     "nationality": "Italy",
@@ -5227,6 +5502,7 @@
   {
     "id": "celestin_wattelle",
     "name": "Celestin Wattelle",
+    "birthYear": 2003,
     "team": "team_novo_nordisk",
     "country": "FRA",
     "nationality": "France",
@@ -5246,6 +5522,7 @@
   {
     "id": "ludovico_crescioli",
     "name": "Ludovico Crescioli",
+    "birthYear": 2003,
     "team": "team_polti_visitmalta",
     "country": "ITA",
     "nationality": "Italy",
@@ -5265,6 +5542,7 @@
   {
     "id": "giovanni_lonardi",
     "name": "Giovanni Lonardi",
+    "birthYear": 1996,
     "team": "team_polti_visitmalta",
     "country": "ITA",
     "nationality": "Italy",
@@ -5284,6 +5562,7 @@
   {
     "id": "mattia_bais",
     "name": "Mattia Bais",
+    "birthYear": 1996,
     "team": "team_polti_visitmalta",
     "country": "ITA",
     "nationality": "Italy",
@@ -5303,6 +5582,7 @@
   {
     "id": "mirco_maestri",
     "name": "Mirco Maestri",
+    "birthYear": 1991,
     "team": "team_polti_visitmalta",
     "country": "ITA",
     "nationality": "Italy",
@@ -5322,6 +5602,7 @@
   {
     "id": "andrea_mifsud",
     "name": "Andrea Mifsud",
+    "birthYear": 1999,
     "team": "team_polti_visitmalta",
     "country": "MLT",
     "nationality": "Malta",
@@ -5341,6 +5622,7 @@
   {
     "id": "thomas_pesenti",
     "name": "Thomas Pesenti",
+    "birthYear": 1999,
     "team": "team_polti_visitmalta",
     "country": "ITA",
     "nationality": "Italy",
@@ -5360,6 +5642,7 @@
   {
     "id": "diego_pablo_sevilla_lopez",
     "name": "Diego Pablo Sevilla López",
+    "birthYear": 1996,
     "team": "team_polti_visitmalta",
     "country": "ESP",
     "nationality": "Spain",
@@ -5379,6 +5662,7 @@
   {
     "id": "francisco_munoz_llana",
     "name": "Francisco Muñoz Llana",
+    "birthYear": 2001,
     "team": "team_polti_visitmalta",
     "country": "ESP",
     "nationality": "Spain",
@@ -5398,6 +5682,7 @@
   {
     "id": "jordan_jegat",
     "name": "Jordan Jegat",
+    "birthYear": 1999,
     "team": "team_totalenergies",
     "country": "FRA",
     "nationality": "France",
@@ -5417,6 +5702,7 @@
   {
     "id": "nicolas_breuillard",
     "name": "Nicolas Breuillard",
+    "birthYear": 2000,
     "team": "team_totalenergies",
     "country": "FRA",
     "nationality": "France",
@@ -5436,6 +5722,7 @@
   {
     "id": "joris_delbove",
     "name": "Joris Delbove",
+    "birthYear": 2000,
     "team": "team_totalenergies",
     "country": "FRA",
     "nationality": "France",
@@ -5455,6 +5742,7 @@
   {
     "id": "alexandre_delettre",
     "name": "Alexandre Delettre",
+    "birthYear": 1997,
     "team": "team_totalenergies",
     "country": "FRA",
     "nationality": "France",
@@ -5474,6 +5762,7 @@
   {
     "id": "thibault_guernalec",
     "name": "Thibault Guernalec",
+    "birthYear": 1997,
     "team": "team_totalenergies",
     "country": "FRA",
     "nationality": "France",
@@ -5493,6 +5782,7 @@
   {
     "id": "mathis_le_berre",
     "name": "Mathis Le Berre",
+    "birthYear": 2001,
     "team": "team_totalenergies",
     "country": "FRA",
     "nationality": "France",
@@ -5512,6 +5802,7 @@
   {
     "id": "anthony_turgis",
     "name": "Anthony Turgis",
+    "birthYear": 1994,
     "team": "team_totalenergies",
     "country": "FRA",
     "nationality": "France",
@@ -5531,6 +5822,7 @@
   {
     "id": "matteo_vercher",
     "name": "Mattéo Vercher",
+    "birthYear": 2001,
     "team": "team_totalenergies",
     "country": "FRA",
     "nationality": "France",
@@ -5550,6 +5842,7 @@
   {
     "id": "julian_alaphilippe",
     "name": "Julian Alaphilippe",
+    "birthYear": 1992,
     "team": "tudor_pro_cycling_team",
     "country": "FRA",
     "nationality": "France",
@@ -5569,6 +5862,7 @@
   {
     "id": "arvid_de_kleijn",
     "name": "Arvid de Kleijn",
+    "birthYear": 1994,
     "team": "tudor_pro_cycling_team",
     "country": "NED",
     "nationality": "Netherlands",
@@ -5588,6 +5882,7 @@
   {
     "id": "marco_haller",
     "name": "Marco Haller",
+    "birthYear": 1991,
     "team": "tudor_pro_cycling_team",
     "country": "AUT",
     "nationality": "Austria",
@@ -5607,6 +5902,7 @@
   {
     "id": "marc_hirschi",
     "name": "Marc Hirschi",
+    "birthYear": 1998,
     "team": "tudor_pro_cycling_team",
     "country": "SUI",
     "nationality": "Switzerland",
@@ -5626,6 +5922,7 @@
   {
     "id": "rick_pluimers",
     "name": "Rick Pluimers",
+    "birthYear": 2000,
     "team": "tudor_pro_cycling_team",
     "country": "NED",
     "nationality": "Netherlands",
@@ -5645,6 +5942,7 @@
   {
     "id": "michael_storer",
     "name": "Michael Storer",
+    "birthYear": 1997,
     "team": "tudor_pro_cycling_team",
     "country": "AUS",
     "nationality": "Australia",
@@ -5664,6 +5962,7 @@
   {
     "id": "matteo_trentin",
     "name": "Matteo Trentin",
+    "birthYear": 1989,
     "team": "tudor_pro_cycling_team",
     "country": "ITA",
     "nationality": "Italy",
@@ -5683,6 +5982,7 @@
   {
     "id": "yannis_voisard",
     "name": "Yannis Voisard",
+    "birthYear": 1998,
     "team": "tudor_pro_cycling_team",
     "country": "SUI",
     "nationality": "Switzerland",
@@ -5702,6 +6002,7 @@
   {
     "id": "dylan_groenewegen",
     "name": "Dylan Groenewegen",
+    "birthYear": 1993,
     "team": "unibet_rose_rockets",
     "country": "NED",
     "nationality": "Netherlands",
@@ -5721,6 +6022,7 @@
   {
     "id": "lukas_kubis",
     "name": "Lukáš Kubiš",
+    "birthYear": 2000,
     "team": "unibet_rose_rockets",
     "country": "SVK",
     "nationality": "Slovakia",
@@ -5740,6 +6042,7 @@
   {
     "id": "clement_venturini",
     "name": "Clément Venturini",
+    "birthYear": 1993,
     "team": "unibet_rose_rockets",
     "country": "FRA",
     "nationality": "France",
@@ -5759,6 +6062,7 @@
   {
     "id": "wout_poels",
     "name": "Wout Poels",
+    "birthYear": 1987,
     "team": "unibet_rose_rockets",
     "country": "NED",
     "nationality": "Netherlands",
@@ -5778,6 +6082,7 @@
   {
     "id": "matyas_kopecky",
     "name": "Matyas Kopecky",
+    "birthYear": 2003,
     "team": "unibet_rose_rockets",
     "country": "CZE",
     "nationality": "Czech Republic",
@@ -5797,6 +6102,7 @@
   {
     "id": "tomas_kopecky",
     "name": "Tomáš Kopecký",
+    "birthYear": 2000,
     "team": "unibet_rose_rockets",
     "country": "CZE",
     "nationality": "Czech Republic",
@@ -5816,6 +6122,7 @@
   {
     "id": "tobias_muller",
     "name": "Tobias Müller",
+    "birthYear": 2004,
     "team": "unibet_rose_rockets",
     "country": "GER",
     "nationality": "Germany",
@@ -5835,6 +6142,7 @@
   {
     "id": "lander_loockx",
     "name": "Lander Loockx",
+    "birthYear": 1997,
     "team": "unibet_rose_rockets",
     "country": "BEL",
     "nationality": "Belgium",
@@ -5854,6 +6162,7 @@
   {
     "id": "hector_alvarez_martinez",
     "name": "Hector Alvarez Martinez",
+    "birthYear": 2006,
     "team": "lidl_trek_future_racing",
     "country": "ESP",
     "nationality": "Spain",
@@ -5873,6 +6182,7 @@
   {
     "id": "enaut_urkaregi_sanz",
     "name": "Eñaut Urkaregi Sanz",
+    "birthYear": 2007,
     "team": "lidl_trek_future_racing",
     "country": "ESP",
     "nationality": "Spain",
@@ -5892,6 +6202,7 @@
   {
     "id": "jack_ward",
     "name": "Jack Ward",
+    "birthYear": 2005,
     "team": "lidl_trek_future_racing",
     "country": "AUS",
     "nationality": "Australia",
@@ -5911,6 +6222,7 @@
   {
     "id": "kristian_egholm",
     "name": "Kristian Egholm",
+    "birthYear": 2004,
     "team": "lidl_trek_future_racing",
     "country": "DEN",
     "nationality": "Denmark",
@@ -5930,6 +6242,7 @@
   {
     "id": "lorenzo_finn",
     "name": "Lorenzo Finn",
+    "birthYear": 2006,
     "team": "red_bull_bora_hansgrohe_rookies",
     "country": "ITA",
     "nationality": "Italy",
@@ -5949,6 +6262,7 @@
   {
     "id": "romet_pajur",
     "name": "Romet Pajur",
+    "birthYear": 2004,
     "team": "red_bull_bora_hansgrohe_rookies",
     "country": "EST",
     "nationality": "Estonia",
@@ -5968,6 +6282,7 @@
   {
     "id": "alessio_magagnotti",
     "name": "Alessio Magagnotti",
+    "birthYear": 2007,
     "team": "red_bull_bora_hansgrohe_rookies",
     "country": "ITA",
     "nationality": "Italy",
@@ -5987,6 +6302,7 @@
   {
     "id": "davide_donati",
     "name": "Davide Donati",
+    "birthYear": 2005,
     "team": "red_bull_bora_hansgrohe_rookies",
     "country": "ITA",
     "nationality": "Italy",
@@ -6006,6 +6322,7 @@
   {
     "id": "henrique_ribeiro_bravo",
     "name": "Henrique Ribeiro Bravo",
+    "birthYear": 2006,
     "team": "soudal_quick_step_devo_team",
     "country": "BRA",
     "nationality": "Brazil",
@@ -6025,6 +6342,7 @@
   {
     "id": "jasper_schoofs",
     "name": "Jasper Schoofs",
+    "birthYear": 2006,
     "team": "soudal_quick_step_devo_team",
     "country": "BEL",
     "nationality": "Belgium",
@@ -6044,6 +6362,7 @@
   {
     "id": "erazem_valjavec",
     "name": "Erazem Valjavec",
+    "birthYear": 2006,
     "team": "soudal_quick_step_devo_team",
     "country": "SLO",
     "nationality": "Slovenia",
@@ -6063,6 +6382,7 @@
   {
     "id": "viktor_soenens",
     "name": "Viktor Soenens",
+    "birthYear": 2005,
     "team": "soudal_quick_step_devo_team",
     "country": "BEL",
     "nationality": "Belgium",
@@ -6082,6 +6402,7 @@
   {
     "id": "david_haverdings",
     "name": "David Haverdings",
+    "birthYear": 2004,
     "team": "alpecin_premier_tech_development_team",
     "country": "NED",
     "nationality": "Netherlands",
@@ -6101,6 +6422,7 @@
   {
     "id": "guus_van_den_eijnden",
     "name": "Guus Van Den Eijnden",
+    "birthYear": 2005,
     "team": "alpecin_premier_tech_development_team",
     "country": "NED",
     "nationality": "Netherlands",
@@ -6120,6 +6442,7 @@
   {
     "id": "nio_vandevorst",
     "name": "Nio Vandevorst",
+    "birthYear": 2006,
     "team": "alpecin_premier_tech_development_team",
     "country": "BEL",
     "nationality": "Belgium",
@@ -6139,6 +6462,7 @@
   {
     "id": "aless_de_bock",
     "name": "Aless De Bock",
+    "birthYear": 2006,
     "team": "alpecin_premier_tech_development_team",
     "country": "BEL",
     "nationality": "Belgium",
@@ -6158,6 +6482,7 @@
   {
     "id": "aubin_sparfel",
     "name": "Aubin Sparfel",
+    "birthYear": 2006,
     "team": "decathlon_cma_cgm_development_team",
     "country": "FRA",
     "nationality": "France",
@@ -6177,6 +6502,7 @@
   {
     "id": "kasper_haugland",
     "name": "Kasper Haugland",
+    "birthYear": 2005,
     "team": "decathlon_cma_cgm_development_team",
     "country": "NOR",
     "nationality": "Norway",
@@ -6196,6 +6522,7 @@
   {
     "id": "remi_arsac",
     "name": "Rémi Arsac",
+    "birthYear": 2005,
     "team": "decathlon_cma_cgm_development_team",
     "country": "FRA",
     "nationality": "France",
@@ -6215,6 +6542,7 @@
   {
     "id": "liam_van_bylen",
     "name": "Liam Van Bylen",
+    "birthYear": 2005,
     "team": "decathlon_cma_cgm_development_team",
     "country": "BEL",
     "nationality": "Belgium",
@@ -6234,6 +6562,7 @@
   {
     "id": "victor_loulergue",
     "name": "Victor Loulergue",
+    "birthYear": 2004,
     "team": "groupama_fdj_united_continental_team",
     "country": "FRA",
     "nationality": "France",
@@ -6253,6 +6582,7 @@
   {
     "id": "remi_daumas",
     "name": "Rémi Daumas",
+    "birthYear": 2006,
     "team": "groupama_fdj_united_continental_team",
     "country": "FRA",
     "nationality": "France",
@@ -6272,6 +6602,7 @@
   {
     "id": "eliott_boulet",
     "name": "Eliott Boulet",
+    "birthYear": 2006,
     "team": "groupama_fdj_united_continental_team",
     "country": "FRA",
     "nationality": "France",
@@ -6291,6 +6622,7 @@
   {
     "id": "reef_roberts",
     "name": "Reef Roberts",
+    "birthYear": 2006,
     "team": "groupama_fdj_united_continental_team",
     "country": "NZL",
     "nationality": "New Zealand",
@@ -6310,6 +6642,7 @@
   {
     "id": "jan_jackowiak",
     "name": "Jan Jackowiak",
+    "birthYear": 2007,
     "team": "bahrain_victorious_development_team",
     "country": "POL",
     "nationality": "Poland",
@@ -6329,6 +6662,7 @@
   {
     "id": "kasper_borremans",
     "name": "Kasper Borremans",
+    "birthYear": 2006,
     "team": "bahrain_victorious_development_team",
     "country": "FIN",
     "nationality": "Finland",
@@ -6348,6 +6682,7 @@
   {
     "id": "thomas_capra",
     "name": "Thomas Capra",
+    "birthYear": 2005,
     "team": "bahrain_victorious_development_team",
     "country": "ITA",
     "nationality": "Italy",
@@ -6367,6 +6702,7 @@
   {
     "id": "seth_dunwoody",
     "name": "Seth Dunwoody",
+    "birthYear": 2006,
     "team": "bahrain_victorious_development_team",
     "country": "IRL",
     "nationality": "Ireland",
@@ -6386,6 +6722,7 @@
   {
     "id": "ben_wiggins",
     "name": "Ben Wiggins",
+    "birthYear": 2005,
     "team": "hagens_berman_jayco",
     "country": "GBR",
     "nationality": "United Kingdom",
@@ -6405,6 +6742,7 @@
   {
     "id": "daniel_filipe_vieira_moreira",
     "name": "Daniel Filipe Vieira Moreira",
+    "birthYear": 2006,
     "team": "hagens_berman_jayco",
     "country": "POR",
     "nationality": "Portugal",
@@ -6424,6 +6762,7 @@
   {
     "id": "william_holmes",
     "name": "William Holmes",
+    "birthYear": 2006,
     "team": "hagens_berman_jayco",
     "country": "AUS",
     "nationality": "Australia",
@@ -6443,6 +6782,7 @@
   {
     "id": "adam_rafferty",
     "name": "Adam Rafferty",
+    "birthYear": 2005,
     "team": "hagens_berman_jayco",
     "country": "IRL",
     "nationality": "Ireland",
@@ -6462,6 +6802,7 @@
   {
     "id": "cameron_rogers",
     "name": "Cameron Rogers",
+    "birthYear": 2004,
     "team": "ineos_grenadiers_racing_academy",
     "country": "AUS",
     "nationality": "Australia",
@@ -6481,6 +6822,7 @@
   {
     "id": "nicolas_milesi",
     "name": "Nicolas Milesi",
+    "birthYear": 2004,
     "team": "ineos_grenadiers_racing_academy",
     "country": "ITA",
     "nationality": "Italy",
@@ -6500,6 +6842,7 @@
   {
     "id": "matthew_dodd",
     "name": "Matthew Dodd",
+    "birthYear": 2004,
     "team": "ineos_grenadiers_racing_academy",
     "country": "GBR",
     "nationality": "United Kingdom",
@@ -6519,6 +6862,7 @@
   {
     "id": "milkias_maekele",
     "name": "Milkias Maekele",
+    "birthYear": 2005,
     "team": "ineos_grenadiers_racing_academy",
     "country": "ERI",
     "nationality": "Eritrea",
@@ -6538,6 +6882,7 @@
   {
     "id": "paul_viehbock",
     "name": "Paul Viehböck",
+    "birthYear": 2006,
     "team": "tirol_ktm_cycling_team",
     "country": "AUT",
     "nationality": "Austria",
@@ -6557,6 +6902,7 @@
   {
     "id": "monty_rigby",
     "name": "Monty Rigby",
+    "birthYear": 2007,
     "team": "tirol_ktm_cycling_team",
     "country": "CAN",
     "nationality": "Canada",
@@ -6576,6 +6922,7 @@
   {
     "id": "jonas_holzknecht",
     "name": "Jonas Holzknecht",
+    "birthYear": 2004,
     "team": "tirol_ktm_cycling_team",
     "country": "AUT",
     "nationality": "Austria",
@@ -6595,6 +6942,7 @@
   {
     "id": "zeno_levi_winter",
     "name": "Zeno Levi Winter",
+    "birthYear": 2007,
     "team": "tirol_ktm_cycling_team",
     "country": "GER",
     "nationality": "Germany",
@@ -6614,6 +6962,7 @@
   {
     "id": "colin_stussi",
     "name": "Colin Stüssi",
+    "birthYear": 1993,
     "team": "team_vorarlberg",
     "country": "SUI",
     "nationality": "Switzerland",
@@ -6633,6 +6982,7 @@
   {
     "id": "philipp_hofbauer",
     "name": "Philipp Hofbauer",
+    "birthYear": 2002,
     "team": "team_vorarlberg",
     "country": "AUT",
     "nationality": "Austria",
@@ -6652,6 +7002,7 @@
   {
     "id": "emanuel_zangerle",
     "name": "Emanuel Zangerle",
+    "birthYear": 2000,
     "team": "team_vorarlberg",
     "country": "AUT",
     "nationality": "Austria",
@@ -6671,6 +7022,7 @@
   {
     "id": "kilian_feurstein",
     "name": "Kilian Feurstein",
+    "birthYear": 2003,
     "team": "team_vorarlberg",
     "country": "AUT",
     "nationality": "Austria",
@@ -6690,6 +7042,7 @@
   {
     "id": "killian_theot",
     "name": "Killian Théot",
+    "birthYear": 1999,
     "team": "van_rysel_roubaix",
     "country": "FRA",
     "nationality": "France",
@@ -6709,6 +7062,7 @@
   {
     "id": "louis_hardouin",
     "name": "Louis Hardouin",
+    "birthYear": 2000,
     "team": "van_rysel_roubaix",
     "country": "FRA",
     "nationality": "France",
@@ -6728,6 +7082,7 @@
   {
     "id": "maxime_jarnet",
     "name": "Maxime Jarnet",
+    "birthYear": 1998,
     "team": "van_rysel_roubaix",
     "country": "FRA",
     "nationality": "France",
@@ -6747,6 +7102,7 @@
   {
     "id": "joppe_heremans",
     "name": "Joppe Heremans",
+    "birthYear": 2003,
     "team": "van_rysel_roubaix",
     "country": "BEL",
     "nationality": "Belgium",
@@ -6766,6 +7122,7 @@
   {
     "id": "antoine_berger",
     "name": "Antoine Berger",
+    "birthYear": 1999,
     "team": "st_michel_preference_home_auber93",
     "country": "FRA",
     "nationality": "France",
@@ -6785,6 +7142,7 @@
   {
     "id": "jeremy_lecroq",
     "name": "Jérémy Lecroq",
+    "birthYear": 1995,
     "team": "st_michel_preference_home_auber93",
     "country": "FRA",
     "nationality": "France",
@@ -6804,6 +7162,7 @@
   {
     "id": "simon_guglielmi",
     "name": "Simon Guglielmi",
+    "birthYear": 1997,
     "team": "st_michel_preference_home_auber93",
     "country": "FRA",
     "nationality": "France",
@@ -6823,6 +7182,7 @@
   {
     "id": "romain_cardis",
     "name": "Romain Cardis",
+    "birthYear": 1992,
     "team": "st_michel_preference_home_auber93",
     "country": "FRA",
     "nationality": "France",
@@ -6842,6 +7202,7 @@
   {
     "id": "timothy_dupont",
     "name": "Timothy Dupont",
+    "birthYear": 1987,
     "team": "tarteletto_isorex",
     "country": "BEL",
     "nationality": "Belgium",
@@ -6861,6 +7222,7 @@
   {
     "id": "lennert_teugels",
     "name": "Lennert Teugels",
+    "birthYear": 1993,
     "team": "tarteletto_isorex",
     "country": "BEL",
     "nationality": "Belgium",
@@ -6880,6 +7242,7 @@
   {
     "id": "yorben_lauryssen",
     "name": "Yorben Lauryssen",
+    "birthYear": 2002,
     "team": "tarteletto_isorex",
     "country": "BEL",
     "nationality": "Belgium",
@@ -6899,6 +7262,7 @@
   {
     "id": "gianni_marchand",
     "name": "Gianni Marchand",
+    "birthYear": 1990,
     "team": "tarteletto_isorex",
     "country": "BEL",
     "nationality": "Belgium",
@@ -6918,6 +7282,7 @@
   {
     "id": "mads_landbo",
     "name": "Mads Landbo",
+    "birthYear": 2004,
     "team": "team_coloquick",
     "country": "DEN",
     "nationality": "Denmark",
@@ -6937,6 +7302,7 @@
   {
     "id": "sebastian_nielsen",
     "name": "Sebastian Nielsen",
+    "birthYear": 2000,
     "team": "team_coloquick",
     "country": "DEN",
     "nationality": "Denmark",
@@ -6956,6 +7322,7 @@
   {
     "id": "joshua_amos_gudnitz",
     "name": "Joshua Amos Gudnitz",
+    "birthYear": 2001,
     "team": "team_coloquick",
     "country": "DEN",
     "nationality": "Denmark",
@@ -6975,6 +7342,7 @@
   {
     "id": "otto_schultz_jolving",
     "name": "Otto Schultz Jolving",
+    "birthYear": 2006,
     "team": "team_coloquick",
     "country": "DEN",
     "nationality": "Denmark",
@@ -6994,6 +7362,7 @@
   {
     "id": "marceli_bogus_awski",
     "name": "Marceli Bogusławski",
+    "birthYear": 1997,
     "team": "att_investments",
     "country": "POL",
     "nationality": "Poland",
@@ -7013,6 +7382,7 @@
   {
     "id": "piotr_peka_a",
     "name": "Piotr Pękała",
+    "birthYear": 1998,
     "team": "att_investments",
     "country": "POL",
     "nationality": "Poland",
@@ -7032,6 +7402,7 @@
   {
     "id": "dominik_neuman",
     "name": "Dominik Neuman",
+    "birthYear": 1995,
     "team": "att_investments",
     "country": "CZE",
     "nationality": "Czech Republic",
@@ -7051,6 +7422,7 @@
   {
     "id": "michal_pomorski",
     "name": "Michal Pomorski",
+    "birthYear": 2003,
     "team": "att_investments",
     "country": "POL",
     "nationality": "Poland",
@@ -7070,6 +7442,7 @@
   {
     "id": "daniel_turek",
     "name": "Daniel Turek",
+    "birthYear": 1993,
     "team": "fany_gastro_integray_l27",
     "country": "CZE",
     "nationality": "Czech Republic",
@@ -7089,6 +7462,7 @@
   {
     "id": "maximilian_kerl",
     "name": "Maximilian Kerl",
+    "birthYear": 2004,
     "team": "fany_gastro_integray_l27",
     "country": "CZE",
     "nationality": "Czech Republic",
@@ -7108,6 +7482,7 @@
   {
     "id": "petr_fiala",
     "name": "Petr Fiala",
+    "birthYear": 1995,
     "team": "fany_gastro_integray_l27",
     "country": "CZE",
     "nationality": "Czech Republic",
@@ -7127,6 +7502,7 @@
   {
     "id": "robert_hula",
     "name": "Robert Hula",
+    "birthYear": 2000,
     "team": "fany_gastro_integray_l27",
     "country": "CZE",
     "nationality": "Czech Republic",
@@ -7146,6 +7522,7 @@
   {
     "id": "vaclav_jezek",
     "name": "Václav Ježek",
+    "birthYear": 2005,
     "team": "kasper_crypto4me",
     "country": "CZE",
     "nationality": "Czech Republic",
@@ -7165,6 +7542,7 @@
   {
     "id": "michael_kukrle",
     "name": "Michael Kukrle",
+    "birthYear": 1994,
     "team": "kasper_crypto4me",
     "country": "CZE",
     "nationality": "Czech Republic",
@@ -7184,6 +7562,7 @@
   {
     "id": "patrik_toman",
     "name": "Patrik Toman",
+    "birthYear": 2005,
     "team": "kasper_crypto4me",
     "country": "CZE",
     "nationality": "Czech Republic",
@@ -7203,6 +7582,7 @@
   {
     "id": "stepan_zahalka",
     "name": "Štěpán Zahálka",
+    "birthYear": 2006,
     "team": "kasper_crypto4me",
     "country": "CZE",
     "nationality": "Czech Republic",
@@ -7222,6 +7602,7 @@
   {
     "id": "jan_kaspar",
     "name": "Jan Kašpar",
+    "birthYear": 2000,
     "team": "tufo_pardus_prostejov",
     "country": "CZE",
     "nationality": "Czech Republic",
@@ -7241,6 +7622,7 @@
   {
     "id": "ondrej_pokorny",
     "name": "Ondřej Pokorný",
+    "birthYear": 2004,
     "team": "tufo_pardus_prostejov",
     "country": "CZE",
     "nationality": "Czech Republic",
@@ -7260,6 +7642,7 @@
   {
     "id": "ondrej_michalovic",
     "name": "Ondřej Michalovič",
+    "birthYear": 2007,
     "team": "tufo_pardus_prostejov",
     "country": "CZE",
     "nationality": "Czech Republic",
@@ -7279,6 +7662,7 @@
   {
     "id": "lukas_raska",
     "name": "Lukáš Raška",
+    "birthYear": 2007,
     "team": "tufo_pardus_prostejov",
     "country": "CZE",
     "nationality": "Czech Republic",
@@ -7298,6 +7682,7 @@
   {
     "id": "wilmar_andres_paredes_zapata",
     "name": "Wilmar Andrés Paredes Zapata",
+    "birthYear": 1996,
     "team": "team_medellin_epm",
     "country": "COL",
     "nationality": "Colombia",
@@ -7317,6 +7702,7 @@
   {
     "id": "walter_alejandro_vargas_alzate",
     "name": "Walter Alejandro Vargas Alzate",
+    "birthYear": 1992,
     "team": "team_medellin_epm",
     "country": "COL",
     "nationality": "Colombia",
@@ -7336,6 +7722,7 @@
   {
     "id": "diego_andres_camargo_pineda",
     "name": "Diego Andrés Camargo Piñeda",
+    "birthYear": 1998,
     "team": "team_medellin_epm",
     "country": "COL",
     "nationality": "Colombia",
@@ -7355,6 +7742,7 @@
   {
     "id": "alvaro_jose_hodeg_chagui",
     "name": "Álvaro José Hodeg Chagüi",
+    "birthYear": 1996,
     "team": "team_medellin_epm",
     "country": "COL",
     "nationality": "Colombia",
