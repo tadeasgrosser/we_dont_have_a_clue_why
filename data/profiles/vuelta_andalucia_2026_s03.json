@@ -1,2180 +1,2180 @@
 [
   {
     "km": 0.0,
-    "elevation": 54,
+    "elevation": 476,
     "gradient": 0.0,
     "surface": "road"
   },
   {
     "km": 0.5,
-    "elevation": 53,
-    "gradient": -0.2,
+    "elevation": 477,
+    "gradient": 0.2,
     "surface": "road"
   },
   {
     "km": 1.0,
-    "elevation": 57,
-    "gradient": 0.8,
+    "elevation": 465,
+    "gradient": -2.4,
     "surface": "road"
   },
   {
     "km": 1.5,
-    "elevation": 58,
-    "gradient": 0.2,
-    "surface": "road"
-  },
-  {
-    "km": 2.0,
-    "elevation": 59,
-    "gradient": 0.2,
-    "surface": "road"
-  },
-  {
-    "km": 2.5,
-    "elevation": 55,
-    "gradient": -0.8,
-    "surface": "road"
-  },
-  {
-    "km": 3.0,
-    "elevation": 57,
-    "gradient": 0.4,
-    "surface": "road"
-  },
-  {
-    "km": 3.5,
-    "elevation": 55,
-    "gradient": -0.4,
-    "surface": "road"
-  },
-  {
-    "km": 4.0,
-    "elevation": 55,
-    "gradient": 0.0,
-    "surface": "road"
-  },
-  {
-    "km": 4.5,
-    "elevation": 60,
-    "gradient": 1.0,
-    "surface": "road"
-  },
-  {
-    "km": 5.0,
-    "elevation": 56,
-    "gradient": -0.8,
-    "surface": "road"
-  },
-  {
-    "km": 5.5,
-    "elevation": 63,
-    "gradient": 1.4,
-    "surface": "road"
-  },
-  {
-    "km": 6.0,
-    "elevation": 63,
-    "gradient": 0.0,
-    "surface": "road"
-  },
-  {
-    "km": 6.5,
-    "elevation": 57,
-    "gradient": -1.2,
-    "surface": "road"
-  },
-  {
-    "km": 7.0,
-    "elevation": 64,
-    "gradient": 1.4,
-    "surface": "road"
-  },
-  {
-    "km": 7.5,
-    "elevation": 59,
-    "gradient": -1.0,
-    "surface": "road"
-  },
-  {
-    "km": 8.0,
-    "elevation": 62,
-    "gradient": 0.6,
-    "surface": "road"
-  },
-  {
-    "km": 8.5,
-    "elevation": 62,
-    "gradient": 0.0,
-    "surface": "road"
-  },
-  {
-    "km": 9.0,
-    "elevation": 61,
+    "elevation": 464,
     "gradient": -0.2,
     "surface": "road"
   },
   {
+    "km": 2.0,
+    "elevation": 483,
+    "gradient": 3.8,
+    "surface": "road"
+  },
+  {
+    "km": 2.5,
+    "elevation": 492,
+    "gradient": 1.8,
+    "surface": "road"
+  },
+  {
+    "km": 3.0,
+    "elevation": 485,
+    "gradient": -1.4,
+    "surface": "road"
+  },
+  {
+    "km": 3.5,
+    "elevation": 477,
+    "gradient": -1.6,
+    "surface": "road"
+  },
+  {
+    "km": 4.0,
+    "elevation": 453,
+    "gradient": -4.8,
+    "surface": "road"
+  },
+  {
+    "km": 4.5,
+    "elevation": 450,
+    "gradient": -0.6,
+    "surface": "road"
+  },
+  {
+    "km": 5.0,
+    "elevation": 445,
+    "gradient": -1.0,
+    "surface": "road"
+  },
+  {
+    "km": 5.5,
+    "elevation": 444,
+    "gradient": -0.2,
+    "surface": "road"
+  },
+  {
+    "km": 6.0,
+    "elevation": 423,
+    "gradient": -4.2,
+    "surface": "road"
+  },
+  {
+    "km": 6.5,
+    "elevation": 409,
+    "gradient": -2.8,
+    "surface": "road"
+  },
+  {
+    "km": 7.0,
+    "elevation": 406,
+    "gradient": -0.6,
+    "surface": "road"
+  },
+  {
+    "km": 7.5,
+    "elevation": 407,
+    "gradient": 0.2,
+    "surface": "road"
+  },
+  {
+    "km": 8.0,
+    "elevation": 414,
+    "gradient": 1.4,
+    "surface": "road"
+  },
+  {
+    "km": 8.5,
+    "elevation": 429,
+    "gradient": 3.0,
+    "surface": "road"
+  },
+  {
+    "km": 9.0,
+    "elevation": 453,
+    "gradient": 4.8,
+    "surface": "road"
+  },
+  {
     "km": 9.5,
-    "elevation": 65,
-    "gradient": 0.8,
+    "elevation": 467,
+    "gradient": 2.8,
     "surface": "road"
   },
   {
     "km": 10.0,
-    "elevation": 67,
-    "gradient": 0.4,
+    "elevation": 463,
+    "gradient": -0.8,
     "surface": "road"
   },
   {
     "km": 10.5,
-    "elevation": 65,
-    "gradient": -0.4,
+    "elevation": 464,
+    "gradient": 0.2,
     "surface": "road"
   },
   {
     "km": 11.0,
-    "elevation": 67,
+    "elevation": 466,
     "gradient": 0.4,
     "surface": "road"
   },
   {
     "km": 11.5,
-    "elevation": 64,
-    "gradient": -0.6,
+    "elevation": 455,
+    "gradient": -2.2,
     "surface": "road"
   },
   {
     "km": 12.0,
-    "elevation": 70,
-    "gradient": 1.2,
+    "elevation": 446,
+    "gradient": -1.8,
     "surface": "road"
   },
   {
     "km": 12.5,
-    "elevation": 66,
-    "gradient": -0.8,
+    "elevation": 429,
+    "gradient": -3.4,
     "surface": "road"
   },
   {
     "km": 13.0,
-    "elevation": 73,
-    "gradient": 1.4,
+    "elevation": 431,
+    "gradient": 0.4,
     "surface": "road"
   },
   {
     "km": 13.5,
-    "elevation": 71,
-    "gradient": -0.4,
+    "elevation": 404,
+    "gradient": -5.4,
     "surface": "road"
   },
   {
     "km": 14.0,
-    "elevation": 75,
-    "gradient": 0.8,
+    "elevation": 396,
+    "gradient": -1.6,
     "surface": "road"
   },
   {
     "km": 14.5,
-    "elevation": 77,
-    "gradient": 0.4,
-    "surface": "road"
-  },
-  {
-    "km": 15.0,
-    "elevation": 79,
-    "gradient": 0.4,
-    "surface": "road"
-  },
-  {
-    "km": 15.5,
-    "elevation": 74,
+    "elevation": 391,
     "gradient": -1.0,
     "surface": "road"
   },
   {
+    "km": 15.0,
+    "elevation": 379,
+    "gradient": -2.4,
+    "surface": "road"
+  },
+  {
+    "km": 15.5,
+    "elevation": 359,
+    "gradient": -4.0,
+    "surface": "road"
+  },
+  {
     "km": 16.0,
-    "elevation": 80,
-    "gradient": 1.2,
+    "elevation": 339,
+    "gradient": -4.0,
     "surface": "road"
   },
   {
     "km": 16.5,
-    "elevation": 82,
-    "gradient": 0.4,
+    "elevation": 362,
+    "gradient": 4.6,
     "surface": "road"
   },
   {
     "km": 17.0,
-    "elevation": 80,
-    "gradient": -0.4,
+    "elevation": 373,
+    "gradient": 2.2,
     "surface": "road"
   },
   {
     "km": 17.5,
-    "elevation": 89,
-    "gradient": 1.8,
-    "surface": "road"
-  },
-  {
-    "km": 18.0,
-    "elevation": 89,
-    "gradient": 0.0,
-    "surface": "road"
-  },
-  {
-    "km": 18.5,
-    "elevation": 90,
-    "gradient": 0.2,
-    "surface": "road"
-  },
-  {
-    "km": 19.0,
-    "elevation": 96,
+    "elevation": 379,
     "gradient": 1.2,
     "surface": "road"
   },
   {
+    "km": 18.0,
+    "elevation": 396,
+    "gradient": 3.4,
+    "surface": "road"
+  },
+  {
+    "km": 18.5,
+    "elevation": 405,
+    "gradient": 1.8,
+    "surface": "road"
+  },
+  {
+    "km": 19.0,
+    "elevation": 399,
+    "gradient": -1.2,
+    "surface": "road"
+  },
+  {
     "km": 19.5,
-    "elevation": 99,
-    "gradient": 0.6,
+    "elevation": 380,
+    "gradient": -3.8,
     "surface": "road"
   },
   {
     "km": 20.0,
-    "elevation": 100,
-    "gradient": 0.2,
+    "elevation": 364,
+    "gradient": -3.2,
     "surface": "road"
   },
   {
     "km": 20.5,
-    "elevation": 99,
-    "gradient": -0.2,
+    "elevation": 354,
+    "gradient": -2.0,
     "surface": "road"
   },
   {
     "km": 21.0,
-    "elevation": 106,
-    "gradient": 1.4,
+    "elevation": 357,
+    "gradient": 0.6,
     "surface": "road"
   },
   {
     "km": 21.5,
-    "elevation": 104,
-    "gradient": -0.4,
+    "elevation": 363,
+    "gradient": 1.2,
     "surface": "road"
   },
   {
     "km": 22.0,
-    "elevation": 112,
-    "gradient": 1.6,
+    "elevation": 375,
+    "gradient": 2.4,
     "surface": "road"
   },
   {
     "km": 22.5,
-    "elevation": 111,
-    "gradient": -0.2,
+    "elevation": 388,
+    "gradient": 2.6,
     "surface": "road"
   },
   {
     "km": 23.0,
-    "elevation": 114,
-    "gradient": 0.6,
+    "elevation": 406,
+    "gradient": 3.6,
     "surface": "road"
   },
   {
     "km": 23.5,
-    "elevation": 122,
-    "gradient": 1.6,
+    "elevation": 427,
+    "gradient": 4.2,
     "surface": "road"
   },
   {
     "km": 24.0,
-    "elevation": 119,
-    "gradient": -0.6,
+    "elevation": 456,
+    "gradient": 5.8,
     "surface": "road"
   },
   {
     "km": 24.5,
-    "elevation": 126,
-    "gradient": 1.4,
+    "elevation": 469,
+    "gradient": 2.6,
     "surface": "road"
   },
   {
     "km": 25.0,
-    "elevation": 131,
-    "gradient": 1.0,
-    "surface": "road"
-  },
-  {
-    "km": 25.5,
-    "elevation": 132,
-    "gradient": 0.2,
-    "surface": "road"
-  },
-  {
-    "km": 26.0,
-    "elevation": 139,
-    "gradient": 1.4,
-    "surface": "road"
-  },
-  {
-    "km": 26.5,
-    "elevation": 140,
-    "gradient": 0.2,
-    "surface": "road"
-  },
-  {
-    "km": 27.0,
-    "elevation": 143,
+    "elevation": 472,
     "gradient": 0.6,
     "surface": "road"
   },
   {
+    "km": 25.5,
+    "elevation": 481,
+    "gradient": 1.8,
+    "surface": "road"
+  },
+  {
+    "km": 26.0,
+    "elevation": 479,
+    "gradient": -0.4,
+    "surface": "road"
+  },
+  {
+    "km": 26.5,
+    "elevation": 491,
+    "gradient": 2.4,
+    "surface": "road"
+  },
+  {
+    "km": 27.0,
+    "elevation": 506,
+    "gradient": 3.0,
+    "surface": "road"
+  },
+  {
     "km": 27.5,
-    "elevation": 151,
-    "gradient": 1.6,
+    "elevation": 517,
+    "gradient": 2.2,
     "surface": "road"
   },
   {
     "km": 28.0,
-    "elevation": 155,
+    "elevation": 521,
     "gradient": 0.8,
     "surface": "road"
   },
   {
     "km": 28.5,
-    "elevation": 158,
-    "gradient": 0.6,
+    "elevation": 527,
+    "gradient": 1.2,
     "surface": "road"
   },
   {
     "km": 29.0,
-    "elevation": 157,
-    "gradient": -0.2,
+    "elevation": 541,
+    "gradient": 2.8,
     "surface": "road"
   },
   {
     "km": 29.5,
-    "elevation": 159,
-    "gradient": 0.4,
+    "elevation": 555,
+    "gradient": 2.8,
     "surface": "road"
   },
   {
     "km": 30.0,
-    "elevation": 164,
-    "gradient": 1.0,
+    "elevation": 567,
+    "gradient": 2.4,
     "surface": "road"
   },
   {
     "km": 30.5,
-    "elevation": 171,
-    "gradient": 1.4,
-    "surface": "road"
-  },
-  {
-    "km": 31.0,
-    "elevation": 169,
-    "gradient": -0.4,
-    "surface": "road"
-  },
-  {
-    "km": 31.5,
-    "elevation": 178,
-    "gradient": 1.8,
-    "surface": "road"
-  },
-  {
-    "km": 32.0,
-    "elevation": 177,
-    "gradient": -0.2,
-    "surface": "road"
-  },
-  {
-    "km": 32.5,
-    "elevation": 185,
+    "elevation": 575,
     "gradient": 1.6,
     "surface": "road"
   },
   {
+    "km": 31.0,
+    "elevation": 590,
+    "gradient": 3.0,
+    "surface": "road"
+  },
+  {
+    "km": 31.5,
+    "elevation": 625,
+    "gradient": 7.0,
+    "surface": "road"
+  },
+  {
+    "km": 32.0,
+    "elevation": 628,
+    "gradient": 0.6,
+    "surface": "road"
+  },
+  {
+    "km": 32.5,
+    "elevation": 642,
+    "gradient": 2.8,
+    "surface": "road"
+  },
+  {
     "km": 33.0,
-    "elevation": 185,
-    "gradient": 0.0,
+    "elevation": 660,
+    "gradient": 3.6,
     "surface": "road"
   },
   {
     "km": 33.5,
-    "elevation": 190,
-    "gradient": 1.0,
+    "elevation": 696,
+    "gradient": 7.2,
     "surface": "road"
   },
   {
     "km": 34.0,
-    "elevation": 188,
-    "gradient": -0.4,
+    "elevation": 744,
+    "gradient": 9.6,
     "surface": "road"
   },
   {
     "km": 34.5,
-    "elevation": 194,
-    "gradient": 1.2,
+    "elevation": 766,
+    "gradient": 4.4,
     "surface": "road"
   },
   {
     "km": 35.0,
-    "elevation": 193,
-    "gradient": -0.2,
+    "elevation": 742,
+    "gradient": -4.8,
     "surface": "road"
   },
   {
     "km": 35.5,
-    "elevation": 197,
-    "gradient": 0.8,
+    "elevation": 719,
+    "gradient": -4.6,
     "surface": "road"
   },
   {
     "km": 36.0,
-    "elevation": 199,
-    "gradient": 0.4,
+    "elevation": 706,
+    "gradient": -2.6,
     "surface": "road"
   },
   {
     "km": 36.5,
-    "elevation": 202,
-    "gradient": 0.6,
+    "elevation": 693,
+    "gradient": -2.6,
     "surface": "road"
   },
   {
     "km": 37.0,
-    "elevation": 202,
-    "gradient": 0.0,
+    "elevation": 683,
+    "gradient": -2.0,
     "surface": "road"
   },
   {
     "km": 37.5,
-    "elevation": 198,
-    "gradient": -0.8,
+    "elevation": 675,
+    "gradient": -1.6,
     "surface": "road"
   },
   {
     "km": 38.0,
-    "elevation": 201,
-    "gradient": 0.6,
+    "elevation": 660,
+    "gradient": -3.0,
     "surface": "road"
   },
   {
     "km": 38.5,
-    "elevation": 203,
-    "gradient": 0.4,
+    "elevation": 642,
+    "gradient": -3.6,
     "surface": "road"
   },
   {
     "km": 39.0,
-    "elevation": 204,
-    "gradient": 0.2,
+    "elevation": 623,
+    "gradient": -3.8,
     "surface": "road"
   },
   {
     "km": 39.5,
-    "elevation": 204,
-    "gradient": 0.0,
+    "elevation": 607,
+    "gradient": -3.2,
     "surface": "road"
   },
   {
     "km": 40.0,
-    "elevation": 208,
-    "gradient": 0.8,
+    "elevation": 598,
+    "gradient": -1.8,
     "surface": "road"
   },
   {
     "km": 40.5,
-    "elevation": 205,
-    "gradient": -0.6,
+    "elevation": 581,
+    "gradient": -3.4,
     "surface": "road"
   },
   {
     "km": 41.0,
-    "elevation": 205,
-    "gradient": 0.0,
+    "elevation": 560,
+    "gradient": -4.2,
     "surface": "road"
   },
   {
     "km": 41.5,
-    "elevation": 199,
-    "gradient": -1.2,
+    "elevation": 547,
+    "gradient": -2.6,
     "surface": "road"
   },
   {
     "km": 42.0,
-    "elevation": 198,
-    "gradient": -0.2,
+    "elevation": 542,
+    "gradient": -1.0,
     "surface": "road"
   },
   {
     "km": 42.5,
-    "elevation": 204,
-    "gradient": 1.2,
+    "elevation": 534,
+    "gradient": -1.6,
     "surface": "road"
   },
   {
     "km": 43.0,
-    "elevation": 197,
-    "gradient": -1.4,
+    "elevation": 536,
+    "gradient": 0.4,
     "surface": "road"
   },
   {
     "km": 43.5,
-    "elevation": 199,
-    "gradient": 0.4,
+    "elevation": 521,
+    "gradient": -3.0,
     "surface": "road"
   },
   {
     "km": 44.0,
-    "elevation": 194,
-    "gradient": -1.0,
+    "elevation": 505,
+    "gradient": -3.2,
     "surface": "road"
   },
   {
     "km": 44.5,
-    "elevation": 197,
-    "gradient": 0.6,
+    "elevation": 487,
+    "gradient": -3.6,
     "surface": "road"
   },
   {
     "km": 45.0,
-    "elevation": 190,
-    "gradient": -1.4,
+    "elevation": 463,
+    "gradient": -4.8,
     "surface": "road"
   },
   {
     "km": 45.5,
-    "elevation": 187,
-    "gradient": -0.6,
+    "elevation": 453,
+    "gradient": -2.0,
     "surface": "road"
   },
   {
     "km": 46.0,
-    "elevation": 183,
-    "gradient": -0.8,
+    "elevation": 447,
+    "gradient": -1.2,
     "surface": "road"
   },
   {
     "km": 46.5,
-    "elevation": 185,
-    "gradient": 0.4,
-    "surface": "road"
-  },
-  {
-    "km": 47.0,
-    "elevation": 178,
-    "gradient": -1.4,
-    "surface": "road"
-  },
-  {
-    "km": 47.5,
-    "elevation": 177,
-    "gradient": -0.2,
-    "surface": "road"
-  },
-  {
-    "km": 48.0,
-    "elevation": 173,
-    "gradient": -0.8,
-    "surface": "road"
-  },
-  {
-    "km": 48.5,
-    "elevation": 173,
-    "gradient": 0.0,
-    "surface": "road"
-  },
-  {
-    "km": 49.0,
-    "elevation": 166,
-    "gradient": -1.4,
-    "surface": "road"
-  },
-  {
-    "km": 49.5,
-    "elevation": 161,
-    "gradient": -1.0,
-    "surface": "road"
-  },
-  {
-    "km": 50.0,
-    "elevation": 160,
-    "gradient": -0.2,
-    "surface": "road"
-  },
-  {
-    "km": 50.5,
-    "elevation": 158,
-    "gradient": -0.4,
-    "surface": "road"
-  },
-  {
-    "km": 51.0,
-    "elevation": 157,
-    "gradient": -0.2,
-    "surface": "road"
-  },
-  {
-    "km": 51.5,
-    "elevation": 151,
-    "gradient": -1.2,
-    "surface": "road"
-  },
-  {
-    "km": 52.0,
-    "elevation": 147,
-    "gradient": -0.8,
-    "surface": "road"
-  },
-  {
-    "km": 52.5,
-    "elevation": 141,
-    "gradient": -1.2,
-    "surface": "road"
-  },
-  {
-    "km": 53.0,
-    "elevation": 141,
-    "gradient": 0.0,
-    "surface": "road"
-  },
-  {
-    "km": 53.5,
-    "elevation": 134,
-    "gradient": -1.4,
-    "surface": "road"
-  },
-  {
-    "km": 54.0,
-    "elevation": 130,
-    "gradient": -0.8,
-    "surface": "road"
-  },
-  {
-    "km": 54.5,
-    "elevation": 127,
-    "gradient": -0.6,
-    "surface": "road"
-  },
-  {
-    "km": 55.0,
-    "elevation": 123,
-    "gradient": -0.8,
-    "surface": "road"
-  },
-  {
-    "km": 55.5,
-    "elevation": 128,
-    "gradient": 1.0,
-    "surface": "road"
-  },
-  {
-    "km": 56.0,
-    "elevation": 123,
-    "gradient": -1.0,
-    "surface": "road"
-  },
-  {
-    "km": 56.5,
-    "elevation": 117,
-    "gradient": -1.2,
-    "surface": "road"
-  },
-  {
-    "km": 57.0,
-    "elevation": 119,
-    "gradient": 0.4,
-    "surface": "road"
-  },
-  {
-    "km": 57.5,
-    "elevation": 114,
-    "gradient": -1.0,
-    "surface": "road"
-  },
-  {
-    "km": 58.0,
-    "elevation": 110,
-    "gradient": -0.8,
-    "surface": "road"
-  },
-  {
-    "km": 58.5,
-    "elevation": 108,
-    "gradient": -0.4,
-    "surface": "road"
-  },
-  {
-    "km": 59.0,
-    "elevation": 104,
-    "gradient": -0.8,
-    "surface": "road"
-  },
-  {
-    "km": 59.5,
-    "elevation": 104,
-    "gradient": 0.0,
-    "surface": "road"
-  },
-  {
-    "km": 60.0,
-    "elevation": 102,
-    "gradient": -0.4,
-    "surface": "road"
-  },
-  {
-    "km": 60.5,
-    "elevation": 100,
-    "gradient": -0.4,
-    "surface": "road"
-  },
-  {
-    "km": 61.0,
-    "elevation": 98,
-    "gradient": -0.4,
-    "surface": "road"
-  },
-  {
-    "km": 61.5,
-    "elevation": 92,
-    "gradient": -1.2,
-    "surface": "road"
-  },
-  {
-    "km": 62.0,
-    "elevation": 95,
+    "elevation": 450,
     "gradient": 0.6,
     "surface": "road"
   },
   {
-    "km": 62.5,
-    "elevation": 94,
-    "gradient": -0.2,
+    "km": 47.0,
+    "elevation": 444,
+    "gradient": -1.2,
     "surface": "road"
   },
   {
-    "km": 63.0,
-    "elevation": 93,
-    "gradient": -0.2,
+    "km": 47.5,
+    "elevation": 444,
+    "gradient": 0.0,
     "surface": "road"
   },
   {
-    "km": 63.5,
-    "elevation": 88,
-    "gradient": -1.0,
-    "surface": "road"
-  },
-  {
-    "km": 64.0,
-    "elevation": 86,
-    "gradient": -0.4,
-    "surface": "road"
-  },
-  {
-    "km": 64.5,
-    "elevation": 91,
-    "gradient": 1.0,
-    "surface": "road"
-  },
-  {
-    "km": 65.0,
-    "elevation": 89,
-    "gradient": -0.4,
-    "surface": "road"
-  },
-  {
-    "km": 65.5,
-    "elevation": 86,
+    "km": 48.0,
+    "elevation": 441,
     "gradient": -0.6,
     "surface": "road"
   },
   {
-    "km": 66.0,
-    "elevation": 87,
-    "gradient": 0.2,
-    "surface": "road"
-  },
-  {
-    "km": 66.5,
-    "elevation": 88,
-    "gradient": 0.2,
-    "surface": "road"
-  },
-  {
-    "km": 67.0,
-    "elevation": 86,
-    "gradient": -0.4,
-    "surface": "road"
-  },
-  {
-    "km": 67.5,
-    "elevation": 88,
+    "km": 48.5,
+    "elevation": 443,
     "gradient": 0.4,
     "surface": "road"
   },
   {
-    "km": 68.0,
-    "elevation": 85,
-    "gradient": -0.6,
-    "surface": "road"
-  },
-  {
-    "km": 68.5,
-    "elevation": 90,
-    "gradient": 1.0,
-    "surface": "road"
-  },
-  {
-    "km": 69.0,
-    "elevation": 86,
-    "gradient": -0.8,
-    "surface": "road"
-  },
-  {
-    "km": 69.5,
-    "elevation": 88,
-    "gradient": 0.4,
-    "surface": "road"
-  },
-  {
-    "km": 70.0,
-    "elevation": 92,
-    "gradient": 0.8,
-    "surface": "road"
-  },
-  {
-    "km": 70.5,
-    "elevation": 93,
-    "gradient": 0.2,
-    "surface": "road"
-  },
-  {
-    "km": 71.0,
-    "elevation": 89,
-    "gradient": -0.8,
-    "surface": "road"
-  },
-  {
-    "km": 71.5,
-    "elevation": 96,
-    "gradient": 1.4,
-    "surface": "road"
-  },
-  {
-    "km": 72.0,
-    "elevation": 91,
-    "gradient": -1.0,
-    "surface": "road"
-  },
-  {
-    "km": 72.5,
-    "elevation": 97,
+    "km": 49.0,
+    "elevation": 449,
     "gradient": 1.2,
     "surface": "road"
   },
   {
+    "km": 49.5,
+    "elevation": 456,
+    "gradient": 1.4,
+    "surface": "road"
+  },
+  {
+    "km": 50.0,
+    "elevation": 474,
+    "gradient": 3.6,
+    "surface": "road"
+  },
+  {
+    "km": 50.5,
+    "elevation": 489,
+    "gradient": 3.0,
+    "surface": "road"
+  },
+  {
+    "km": 51.0,
+    "elevation": 472,
+    "gradient": -3.4,
+    "surface": "road"
+  },
+  {
+    "km": 51.5,
+    "elevation": 464,
+    "gradient": -1.6,
+    "surface": "road"
+  },
+  {
+    "km": 52.0,
+    "elevation": 456,
+    "gradient": -1.6,
+    "surface": "road"
+  },
+  {
+    "km": 52.5,
+    "elevation": 449,
+    "gradient": -1.4,
+    "surface": "road"
+  },
+  {
+    "km": 53.0,
+    "elevation": 443,
+    "gradient": -1.2,
+    "surface": "road"
+  },
+  {
+    "km": 53.5,
+    "elevation": 418,
+    "gradient": -5.0,
+    "surface": "road"
+  },
+  {
+    "km": 54.0,
+    "elevation": 397,
+    "gradient": -4.2,
+    "surface": "road"
+  },
+  {
+    "km": 54.5,
+    "elevation": 391,
+    "gradient": -1.2,
+    "surface": "road"
+  },
+  {
+    "km": 55.0,
+    "elevation": 379,
+    "gradient": -2.4,
+    "surface": "road"
+  },
+  {
+    "km": 55.5,
+    "elevation": 344,
+    "gradient": -7.0,
+    "surface": "road"
+  },
+  {
+    "km": 56.0,
+    "elevation": 318,
+    "gradient": -5.2,
+    "surface": "road"
+  },
+  {
+    "km": 56.5,
+    "elevation": 303,
+    "gradient": -3.0,
+    "surface": "road"
+  },
+  {
+    "km": 57.0,
+    "elevation": 306,
+    "gradient": 0.6,
+    "surface": "road"
+  },
+  {
+    "km": 57.5,
+    "elevation": 319,
+    "gradient": 2.6,
+    "surface": "road"
+  },
+  {
+    "km": 58.0,
+    "elevation": 305,
+    "gradient": -2.8,
+    "surface": "road"
+  },
+  {
+    "km": 58.5,
+    "elevation": 300,
+    "gradient": -1.0,
+    "surface": "road"
+  },
+  {
+    "km": 59.0,
+    "elevation": 307,
+    "gradient": 1.4,
+    "surface": "road"
+  },
+  {
+    "km": 59.5,
+    "elevation": 312,
+    "gradient": 1.0,
+    "surface": "road"
+  },
+  {
+    "km": 60.0,
+    "elevation": 317,
+    "gradient": 1.0,
+    "surface": "road"
+  },
+  {
+    "km": 60.5,
+    "elevation": 325,
+    "gradient": 1.6,
+    "surface": "road"
+  },
+  {
+    "km": 61.0,
+    "elevation": 342,
+    "gradient": 3.4,
+    "surface": "road"
+  },
+  {
+    "km": 61.5,
+    "elevation": 356,
+    "gradient": 2.8,
+    "surface": "road"
+  },
+  {
+    "km": 62.0,
+    "elevation": 378,
+    "gradient": 4.4,
+    "surface": "road"
+  },
+  {
+    "km": 62.5,
+    "elevation": 385,
+    "gradient": 1.4,
+    "surface": "road"
+  },
+  {
+    "km": 63.0,
+    "elevation": 383,
+    "gradient": -0.4,
+    "surface": "road"
+  },
+  {
+    "km": 63.5,
+    "elevation": 374,
+    "gradient": -1.8,
+    "surface": "road"
+  },
+  {
+    "km": 64.0,
+    "elevation": 357,
+    "gradient": -3.4,
+    "surface": "road"
+  },
+  {
+    "km": 64.5,
+    "elevation": 347,
+    "gradient": -2.0,
+    "surface": "road"
+  },
+  {
+    "km": 65.0,
+    "elevation": 350,
+    "gradient": 0.6,
+    "surface": "road"
+  },
+  {
+    "km": 65.5,
+    "elevation": 366,
+    "gradient": 3.2,
+    "surface": "road"
+  },
+  {
+    "km": 66.0,
+    "elevation": 373,
+    "gradient": 1.4,
+    "surface": "road"
+  },
+  {
+    "km": 66.5,
+    "elevation": 393,
+    "gradient": 4.0,
+    "surface": "road"
+  },
+  {
+    "km": 67.0,
+    "elevation": 418,
+    "gradient": 5.0,
+    "surface": "road"
+  },
+  {
+    "km": 67.5,
+    "elevation": 433,
+    "gradient": 3.0,
+    "surface": "road"
+  },
+  {
+    "km": 68.0,
+    "elevation": 428,
+    "gradient": -1.0,
+    "surface": "road"
+  },
+  {
+    "km": 68.5,
+    "elevation": 406,
+    "gradient": -4.4,
+    "surface": "road"
+  },
+  {
+    "km": 69.0,
+    "elevation": 382,
+    "gradient": -4.8,
+    "surface": "road"
+  },
+  {
+    "km": 69.5,
+    "elevation": 348,
+    "gradient": -6.8,
+    "surface": "road"
+  },
+  {
+    "km": 70.0,
+    "elevation": 321,
+    "gradient": -5.4,
+    "surface": "road"
+  },
+  {
+    "km": 70.5,
+    "elevation": 301,
+    "gradient": -4.0,
+    "surface": "road"
+  },
+  {
+    "km": 71.0,
+    "elevation": 290,
+    "gradient": -2.2,
+    "surface": "road"
+  },
+  {
+    "km": 71.5,
+    "elevation": 284,
+    "gradient": -1.2,
+    "surface": "road"
+  },
+  {
+    "km": 72.0,
+    "elevation": 274,
+    "gradient": -2.0,
+    "surface": "road"
+  },
+  {
+    "km": 72.5,
+    "elevation": 247,
+    "gradient": -5.4,
+    "surface": "road"
+  },
+  {
     "km": 73.0,
-    "elevation": 96,
-    "gradient": -0.2,
+    "elevation": 241,
+    "gradient": -1.2,
     "surface": "road"
   },
   {
     "km": 73.5,
-    "elevation": 100,
+    "elevation": 245,
     "gradient": 0.8,
     "surface": "road"
   },
   {
     "km": 74.0,
-    "elevation": 97,
-    "gradient": -0.6,
+    "elevation": 252,
+    "gradient": 1.4,
     "surface": "road"
   },
   {
     "km": 74.5,
-    "elevation": 103,
-    "gradient": 1.2,
+    "elevation": 261,
+    "gradient": 1.8,
     "surface": "road"
   },
   {
     "km": 75.0,
-    "elevation": 104,
-    "gradient": 0.2,
+    "elevation": 273,
+    "gradient": 2.4,
     "surface": "road"
   },
   {
     "km": 75.5,
-    "elevation": 104,
-    "gradient": 0.0,
+    "elevation": 290,
+    "gradient": 3.4,
     "surface": "road"
   },
   {
     "km": 76.0,
-    "elevation": 110,
-    "gradient": 1.2,
+    "elevation": 322,
+    "gradient": 6.4,
     "surface": "road"
   },
   {
     "km": 76.5,
-    "elevation": 108,
-    "gradient": -0.4,
+    "elevation": 355,
+    "gradient": 6.6,
     "surface": "road"
   },
   {
     "km": 77.0,
-    "elevation": 113,
-    "gradient": 1.0,
+    "elevation": 376,
+    "gradient": 4.2,
     "surface": "road"
   },
   {
     "km": 77.5,
-    "elevation": 117,
-    "gradient": 0.8,
+    "elevation": 385,
+    "gradient": 1.8,
     "surface": "road"
   },
   {
     "km": 78.0,
-    "elevation": 114,
-    "gradient": -0.6,
+    "elevation": 374,
+    "gradient": -2.2,
     "surface": "road"
   },
   {
     "km": 78.5,
-    "elevation": 122,
-    "gradient": 1.6,
+    "elevation": 370,
+    "gradient": -0.8,
     "surface": "road"
   },
   {
     "km": 79.0,
-    "elevation": 122,
-    "gradient": 0.0,
+    "elevation": 355,
+    "gradient": -3.0,
     "surface": "road"
   },
   {
     "km": 79.5,
-    "elevation": 124,
-    "gradient": 0.4,
+    "elevation": 341,
+    "gradient": -2.8,
     "surface": "road"
   },
   {
     "km": 80.0,
-    "elevation": 129,
-    "gradient": 1.0,
+    "elevation": 309,
+    "gradient": -6.4,
     "surface": "road"
   },
   {
     "km": 80.5,
-    "elevation": 130,
-    "gradient": 0.2,
+    "elevation": 292,
+    "gradient": -3.4,
     "surface": "road"
   },
   {
     "km": 81.0,
-    "elevation": 132,
-    "gradient": 0.4,
+    "elevation": 266,
+    "gradient": -5.2,
     "surface": "road"
   },
   {
     "km": 81.5,
-    "elevation": 136,
-    "gradient": 0.8,
+    "elevation": 257,
+    "gradient": -1.8,
     "surface": "road"
   },
   {
     "km": 82.0,
-    "elevation": 136,
-    "gradient": 0.0,
+    "elevation": 251,
+    "gradient": -1.2,
     "surface": "road"
   },
   {
     "km": 82.5,
-    "elevation": 145,
-    "gradient": 1.8,
+    "elevation": 246,
+    "gradient": -1.0,
     "surface": "road"
   },
   {
     "km": 83.0,
-    "elevation": 148,
-    "gradient": 0.6,
+    "elevation": 226,
+    "gradient": -4.0,
     "surface": "road"
   },
   {
     "km": 83.5,
-    "elevation": 151,
-    "gradient": 0.6,
+    "elevation": 221,
+    "gradient": -1.0,
     "surface": "road"
   },
   {
     "km": 84.0,
-    "elevation": 157,
-    "gradient": 1.2,
+    "elevation": 220,
+    "gradient": -0.2,
     "surface": "road"
   },
   {
     "km": 84.5,
-    "elevation": 155,
-    "gradient": -0.4,
+    "elevation": 220,
+    "gradient": 0.0,
     "surface": "road"
   },
   {
     "km": 85.0,
-    "elevation": 157,
-    "gradient": 0.4,
+    "elevation": 221,
+    "gradient": 0.2,
     "surface": "road"
   },
   {
     "km": 85.5,
-    "elevation": 166,
-    "gradient": 1.8,
+    "elevation": 220,
+    "gradient": -0.2,
     "surface": "road"
   },
   {
     "km": 86.0,
-    "elevation": 169,
-    "gradient": 0.6,
+    "elevation": 222,
+    "gradient": 0.4,
     "surface": "road"
   },
   {
     "km": 86.5,
-    "elevation": 169,
+    "elevation": 222,
     "gradient": 0.0,
     "surface": "road"
   },
   {
     "km": 87.0,
-    "elevation": 177,
-    "gradient": 1.6,
+    "elevation": 217,
+    "gradient": -1.0,
     "surface": "road"
   },
   {
     "km": 87.5,
-    "elevation": 185,
-    "gradient": 1.6,
+    "elevation": 213,
+    "gradient": -0.8,
     "surface": "road"
   },
   {
     "km": 88.0,
-    "elevation": 185,
-    "gradient": 0.0,
-    "surface": "road"
-  },
-  {
-    "km": 88.5,
-    "elevation": 193,
-    "gradient": 1.6,
-    "surface": "road"
-  },
-  {
-    "km": 89.0,
-    "elevation": 195,
-    "gradient": 0.4,
-    "surface": "road"
-  },
-  {
-    "km": 89.5,
-    "elevation": 199,
-    "gradient": 0.8,
-    "surface": "road"
-  },
-  {
-    "km": 90.0,
-    "elevation": 201,
-    "gradient": 0.4,
-    "surface": "road"
-  },
-  {
-    "km": 90.5,
-    "elevation": 209,
-    "gradient": 1.6,
-    "surface": "road"
-  },
-  {
-    "km": 91.0,
-    "elevation": 212,
-    "gradient": 0.6,
-    "surface": "road"
-  },
-  {
-    "km": 91.5,
-    "elevation": 216,
-    "gradient": 0.8,
-    "surface": "road"
-  },
-  {
-    "km": 92.0,
-    "elevation": 219,
-    "gradient": 0.6,
-    "surface": "road"
-  },
-  {
-    "km": 92.5,
-    "elevation": 225,
-    "gradient": 1.2,
-    "surface": "road"
-  },
-  {
-    "km": 93.0,
-    "elevation": 233,
-    "gradient": 1.6,
-    "surface": "road"
-  },
-  {
-    "km": 93.5,
-    "elevation": 237,
-    "gradient": 0.8,
-    "surface": "road"
-  },
-  {
-    "km": 94.0,
-    "elevation": 239,
-    "gradient": 0.4,
-    "surface": "road"
-  },
-  {
-    "km": 94.5,
-    "elevation": 247,
-    "gradient": 1.6,
-    "surface": "road"
-  },
-  {
-    "km": 95.0,
-    "elevation": 253,
-    "gradient": 1.2,
-    "surface": "road"
-  },
-  {
-    "km": 95.5,
-    "elevation": 254,
+    "elevation": 214,
     "gradient": 0.2,
     "surface": "road"
   },
   {
+    "km": 88.5,
+    "elevation": 213,
+    "gradient": -0.2,
+    "surface": "road"
+  },
+  {
+    "km": 89.0,
+    "elevation": 213,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 89.5,
+    "elevation": 222,
+    "gradient": 1.8,
+    "surface": "road"
+  },
+  {
+    "km": 90.0,
+    "elevation": 223,
+    "gradient": 0.2,
+    "surface": "road"
+  },
+  {
+    "km": 90.5,
+    "elevation": 226,
+    "gradient": 0.6,
+    "surface": "road"
+  },
+  {
+    "km": 91.0,
+    "elevation": 225,
+    "gradient": -0.2,
+    "surface": "road"
+  },
+  {
+    "km": 91.5,
+    "elevation": 228,
+    "gradient": 0.6,
+    "surface": "road"
+  },
+  {
+    "km": 92.0,
+    "elevation": 229,
+    "gradient": 0.2,
+    "surface": "road"
+  },
+  {
+    "km": 92.5,
+    "elevation": 223,
+    "gradient": -1.2,
+    "surface": "road"
+  },
+  {
+    "km": 93.0,
+    "elevation": 216,
+    "gradient": -1.4,
+    "surface": "road"
+  },
+  {
+    "km": 93.5,
+    "elevation": 212,
+    "gradient": -0.8,
+    "surface": "road"
+  },
+  {
+    "km": 94.0,
+    "elevation": 210,
+    "gradient": -0.4,
+    "surface": "road"
+  },
+  {
+    "km": 94.5,
+    "elevation": 210,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 95.0,
+    "elevation": 208,
+    "gradient": -0.4,
+    "surface": "road"
+  },
+  {
+    "km": 95.5,
+    "elevation": 210,
+    "gradient": 0.4,
+    "surface": "road"
+  },
+  {
     "km": 96.0,
-    "elevation": 262,
+    "elevation": 218,
     "gradient": 1.6,
     "surface": "road"
   },
   {
     "km": 96.5,
-    "elevation": 260,
-    "gradient": -0.4,
+    "elevation": 221,
+    "gradient": 0.6,
     "surface": "road"
   },
   {
     "km": 97.0,
-    "elevation": 266,
-    "gradient": 1.2,
-    "surface": "road"
-  },
-  {
-    "km": 97.5,
-    "elevation": 274,
-    "gradient": 1.6,
-    "surface": "road"
-  },
-  {
-    "km": 98.0,
-    "elevation": 274,
-    "gradient": 0.0,
-    "surface": "road"
-  },
-  {
-    "km": 98.5,
-    "elevation": 283,
-    "gradient": 1.8,
-    "surface": "road"
-  },
-  {
-    "km": 99.0,
-    "elevation": 280,
-    "gradient": -0.6,
-    "surface": "road"
-  },
-  {
-    "km": 99.5,
-    "elevation": 289,
-    "gradient": 1.8,
-    "surface": "road"
-  },
-  {
-    "km": 100.0,
-    "elevation": 293,
-    "gradient": 0.8,
-    "surface": "road"
-  },
-  {
-    "km": 100.5,
-    "elevation": 290,
-    "gradient": -0.6,
-    "surface": "road"
-  },
-  {
-    "km": 101.0,
-    "elevation": 292,
-    "gradient": 0.4,
-    "surface": "road"
-  },
-  {
-    "km": 101.5,
-    "elevation": 297,
-    "gradient": 1.0,
-    "surface": "road"
-  },
-  {
-    "km": 102.0,
-    "elevation": 300,
-    "gradient": 0.6,
-    "surface": "road"
-  },
-  {
-    "km": 102.5,
-    "elevation": 303,
-    "gradient": 0.6,
-    "surface": "road"
-  },
-  {
-    "km": 103.0,
-    "elevation": 302,
-    "gradient": -0.2,
-    "surface": "road"
-  },
-  {
-    "km": 103.5,
-    "elevation": 305,
-    "gradient": 0.6,
-    "surface": "road"
-  },
-  {
-    "km": 104.0,
-    "elevation": 302,
-    "gradient": -0.6,
-    "surface": "road"
-  },
-  {
-    "km": 104.5,
-    "elevation": 303,
-    "gradient": 0.2,
-    "surface": "road"
-  },
-  {
-    "km": 105.0,
-    "elevation": 310,
-    "gradient": 1.4,
-    "surface": "road"
-  },
-  {
-    "km": 105.5,
-    "elevation": 307,
-    "gradient": -0.6,
-    "surface": "road"
-  },
-  {
-    "km": 106.0,
-    "elevation": 309,
-    "gradient": 0.4,
-    "surface": "road"
-  },
-  {
-    "km": 106.5,
-    "elevation": 310,
-    "gradient": 0.2,
-    "surface": "road"
-  },
-  {
-    "km": 107.0,
-    "elevation": 303,
-    "gradient": -1.4,
-    "surface": "road"
-  },
-  {
-    "km": 107.5,
-    "elevation": 305,
-    "gradient": 0.4,
-    "surface": "road"
-  },
-  {
-    "km": 108.0,
-    "elevation": 300,
-    "gradient": -1.0,
-    "surface": "road"
-  },
-  {
-    "km": 108.5,
-    "elevation": 302,
-    "gradient": 0.4,
-    "surface": "road"
-  },
-  {
-    "km": 109.0,
-    "elevation": 303,
-    "gradient": 0.2,
-    "surface": "road"
-  },
-  {
-    "km": 109.5,
-    "elevation": 296,
-    "gradient": -1.4,
-    "surface": "road"
-  },
-  {
-    "km": 110.0,
-    "elevation": 291,
-    "gradient": -1.0,
-    "surface": "road"
-  },
-  {
-    "km": 110.5,
-    "elevation": 294,
-    "gradient": 0.6,
-    "surface": "road"
-  },
-  {
-    "km": 111.0,
-    "elevation": 287,
-    "gradient": -1.4,
-    "surface": "road"
-  },
-  {
-    "km": 111.5,
-    "elevation": 283,
-    "gradient": -0.8,
-    "surface": "road"
-  },
-  {
-    "km": 112.0,
-    "elevation": 284,
-    "gradient": 0.2,
-    "surface": "road"
-  },
-  {
-    "km": 112.5,
-    "elevation": 283,
-    "gradient": -0.2,
-    "surface": "road"
-  },
-  {
-    "km": 113.0,
-    "elevation": 275,
-    "gradient": -1.6,
-    "surface": "road"
-  },
-  {
-    "km": 113.5,
-    "elevation": 277,
-    "gradient": 0.4,
-    "surface": "road"
-  },
-  {
-    "km": 114.0,
-    "elevation": 267,
-    "gradient": -2.0,
-    "surface": "road"
-  },
-  {
-    "km": 114.5,
-    "elevation": 262,
-    "gradient": -1.0,
-    "surface": "road"
-  },
-  {
-    "km": 115.0,
-    "elevation": 258,
-    "gradient": -0.8,
-    "surface": "road"
-  },
-  {
-    "km": 115.5,
-    "elevation": 258,
-    "gradient": 0.0,
-    "surface": "road"
-  },
-  {
-    "km": 116.0,
-    "elevation": 253,
-    "gradient": -1.0,
-    "surface": "road"
-  },
-  {
-    "km": 116.5,
-    "elevation": 251,
-    "gradient": -0.4,
-    "surface": "road"
-  },
-  {
-    "km": 117.0,
-    "elevation": 242,
-    "gradient": -1.8,
-    "surface": "road"
-  },
-  {
-    "km": 117.5,
-    "elevation": 242,
-    "gradient": 0.0,
-    "surface": "road"
-  },
-  {
-    "km": 118.0,
-    "elevation": 240,
-    "gradient": -0.4,
-    "surface": "road"
-  },
-  {
-    "km": 118.5,
-    "elevation": 236,
-    "gradient": -0.8,
-    "surface": "road"
-  },
-  {
-    "km": 119.0,
-    "elevation": 228,
-    "gradient": -1.6,
-    "surface": "road"
-  },
-  {
-    "km": 119.5,
-    "elevation": 221,
-    "gradient": -1.4,
-    "surface": "road"
-  },
-  {
-    "km": 120.0,
     "elevation": 222,
     "gradient": 0.2,
     "surface": "road"
   },
   {
-    "km": 120.5,
-    "elevation": 212,
-    "gradient": -2.0,
+    "km": 97.5,
+    "elevation": 230,
+    "gradient": 1.6,
     "surface": "road"
   },
   {
-    "km": 121.0,
-    "elevation": 209,
-    "gradient": -0.6,
+    "km": 98.0,
+    "elevation": 237,
+    "gradient": 1.4,
     "surface": "road"
   },
   {
-    "km": 121.5,
-    "elevation": 208,
-    "gradient": -0.2,
-    "surface": "road"
-  },
-  {
-    "km": 122.0,
-    "elevation": 203,
+    "km": 98.5,
+    "elevation": 232,
     "gradient": -1.0,
     "surface": "road"
   },
   {
-    "km": 122.5,
-    "elevation": 194,
+    "km": 99.0,
+    "elevation": 228,
+    "gradient": -0.8,
+    "surface": "road"
+  },
+  {
+    "km": 99.5,
+    "elevation": 234,
+    "gradient": 1.2,
+    "surface": "road"
+  },
+  {
+    "km": 100.0,
+    "elevation": 240,
+    "gradient": 1.2,
+    "surface": "road"
+  },
+  {
+    "km": 100.5,
+    "elevation": 254,
+    "gradient": 2.8,
+    "surface": "road"
+  },
+  {
+    "km": 101.0,
+    "elevation": 268,
+    "gradient": 2.8,
+    "surface": "road"
+  },
+  {
+    "km": 101.5,
+    "elevation": 286,
+    "gradient": 3.6,
+    "surface": "road"
+  },
+  {
+    "km": 102.0,
+    "elevation": 299,
+    "gradient": 2.6,
+    "surface": "road"
+  },
+  {
+    "km": 102.5,
+    "elevation": 295,
+    "gradient": -0.8,
+    "surface": "road"
+  },
+  {
+    "km": 103.0,
+    "elevation": 296,
+    "gradient": 0.2,
+    "surface": "road"
+  },
+  {
+    "km": 103.5,
+    "elevation": 299,
+    "gradient": 0.6,
+    "surface": "road"
+  },
+  {
+    "km": 104.0,
+    "elevation": 299,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 104.5,
+    "elevation": 299,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 105.0,
+    "elevation": 298,
+    "gradient": -0.2,
+    "surface": "road"
+  },
+  {
+    "km": 105.5,
+    "elevation": 286,
+    "gradient": -2.4,
+    "surface": "road"
+  },
+  {
+    "km": 106.0,
+    "elevation": 279,
+    "gradient": -1.4,
+    "surface": "road"
+  },
+  {
+    "km": 106.5,
+    "elevation": 284,
+    "gradient": 1.0,
+    "surface": "road"
+  },
+  {
+    "km": 107.0,
+    "elevation": 292,
+    "gradient": 1.6,
+    "surface": "road"
+  },
+  {
+    "km": 107.5,
+    "elevation": 314,
+    "gradient": 4.4,
+    "surface": "road"
+  },
+  {
+    "km": 108.0,
+    "elevation": 345,
+    "gradient": 6.2,
+    "surface": "road"
+  },
+  {
+    "km": 108.5,
+    "elevation": 367,
+    "gradient": 4.4,
+    "surface": "road"
+  },
+  {
+    "km": 109.0,
+    "elevation": 388,
+    "gradient": 4.2,
+    "surface": "road"
+  },
+  {
+    "km": 109.5,
+    "elevation": 418,
+    "gradient": 6.0,
+    "surface": "road"
+  },
+  {
+    "km": 110.0,
+    "elevation": 455,
+    "gradient": 7.4,
+    "surface": "road"
+  },
+  {
+    "km": 110.5,
+    "elevation": 469,
+    "gradient": 2.8,
+    "surface": "road"
+  },
+  {
+    "km": 111.0,
+    "elevation": 479,
+    "gradient": 2.0,
+    "surface": "road"
+  },
+  {
+    "km": 111.5,
+    "elevation": 488,
+    "gradient": 1.8,
+    "surface": "road"
+  },
+  {
+    "km": 112.0,
+    "elevation": 479,
     "gradient": -1.8,
+    "surface": "road"
+  },
+  {
+    "km": 112.5,
+    "elevation": 485,
+    "gradient": 1.2,
+    "surface": "road"
+  },
+  {
+    "km": 113.0,
+    "elevation": 459,
+    "gradient": -5.2,
+    "surface": "road"
+  },
+  {
+    "km": 113.5,
+    "elevation": 434,
+    "gradient": -5.0,
+    "surface": "road"
+  },
+  {
+    "km": 114.0,
+    "elevation": 417,
+    "gradient": -3.4,
+    "surface": "road"
+  },
+  {
+    "km": 114.5,
+    "elevation": 403,
+    "gradient": -2.8,
+    "surface": "road"
+  },
+  {
+    "km": 115.0,
+    "elevation": 391,
+    "gradient": -2.4,
+    "surface": "road"
+  },
+  {
+    "km": 115.5,
+    "elevation": 377,
+    "gradient": -2.8,
+    "surface": "road"
+  },
+  {
+    "km": 116.0,
+    "elevation": 369,
+    "gradient": -1.6,
+    "surface": "road"
+  },
+  {
+    "km": 116.5,
+    "elevation": 365,
+    "gradient": -0.8,
+    "surface": "road"
+  },
+  {
+    "km": 117.0,
+    "elevation": 337,
+    "gradient": -5.6,
+    "surface": "road"
+  },
+  {
+    "km": 117.5,
+    "elevation": 312,
+    "gradient": -5.0,
+    "surface": "road"
+  },
+  {
+    "km": 118.0,
+    "elevation": 306,
+    "gradient": -1.2,
+    "surface": "road"
+  },
+  {
+    "km": 118.5,
+    "elevation": 289,
+    "gradient": -3.4,
+    "surface": "road"
+  },
+  {
+    "km": 119.0,
+    "elevation": 277,
+    "gradient": -2.4,
+    "surface": "road"
+  },
+  {
+    "km": 119.5,
+    "elevation": 262,
+    "gradient": -3.0,
+    "surface": "road"
+  },
+  {
+    "km": 120.0,
+    "elevation": 251,
+    "gradient": -2.2,
+    "surface": "road"
+  },
+  {
+    "km": 120.5,
+    "elevation": 247,
+    "gradient": -0.8,
+    "surface": "road"
+  },
+  {
+    "km": 121.0,
+    "elevation": 243,
+    "gradient": -0.8,
+    "surface": "road"
+  },
+  {
+    "km": 121.5,
+    "elevation": 234,
+    "gradient": -1.8,
+    "surface": "road"
+  },
+  {
+    "km": 122.0,
+    "elevation": 231,
+    "gradient": -0.6,
+    "surface": "road"
+  },
+  {
+    "km": 122.5,
+    "elevation": 227,
+    "gradient": -0.8,
     "surface": "road"
   },
   {
     "km": 123.0,
-    "elevation": 196,
-    "gradient": 0.4,
+    "elevation": 223,
+    "gradient": -0.8,
     "surface": "road"
   },
   {
     "km": 123.5,
-    "elevation": 186,
-    "gradient": -2.0,
+    "elevation": 221,
+    "gradient": -0.4,
     "surface": "road"
   },
   {
     "km": 124.0,
-    "elevation": 183,
-    "gradient": -0.6,
+    "elevation": 213,
+    "gradient": -1.6,
     "surface": "road"
   },
   {
     "km": 124.5,
-    "elevation": 185,
-    "gradient": 0.4,
+    "elevation": 214,
+    "gradient": 0.2,
     "surface": "road"
   },
   {
     "km": 125.0,
-    "elevation": 176,
-    "gradient": -1.8,
+    "elevation": 213,
+    "gradient": -0.2,
     "surface": "road"
   },
   {
     "km": 125.5,
-    "elevation": 175,
-    "gradient": -0.2,
+    "elevation": 206,
+    "gradient": -1.4,
     "surface": "road"
   },
   {
     "km": 126.0,
-    "elevation": 167,
-    "gradient": -1.6,
+    "elevation": 206,
+    "gradient": 0.0,
     "surface": "road"
   },
   {
     "km": 126.5,
-    "elevation": 165,
-    "gradient": -0.4,
+    "elevation": 200,
+    "gradient": -1.2,
     "surface": "road"
   },
   {
     "km": 127.0,
-    "elevation": 157,
-    "gradient": -1.6,
-    "surface": "road"
-  },
-  {
-    "km": 127.5,
-    "elevation": 155,
-    "gradient": -0.4,
-    "surface": "road"
-  },
-  {
-    "km": 128.0,
-    "elevation": 154,
-    "gradient": -0.2,
-    "surface": "road"
-  },
-  {
-    "km": 128.5,
-    "elevation": 153,
-    "gradient": -0.2,
-    "surface": "road"
-  },
-  {
-    "km": 129.0,
-    "elevation": 143,
-    "gradient": -2.0,
-    "surface": "road"
-  },
-  {
-    "km": 129.5,
-    "elevation": 140,
+    "elevation": 197,
     "gradient": -0.6,
     "surface": "road"
   },
   {
+    "km": 127.5,
+    "elevation": 199,
+    "gradient": 0.4,
+    "surface": "road"
+  },
+  {
+    "km": 128.0,
+    "elevation": 197,
+    "gradient": -0.4,
+    "surface": "road"
+  },
+  {
+    "km": 128.5,
+    "elevation": 197,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 129.0,
+    "elevation": 198,
+    "gradient": 0.2,
+    "surface": "road"
+  },
+  {
+    "km": 129.5,
+    "elevation": 198,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
     "km": 130.0,
-    "elevation": 140,
+    "elevation": 198,
     "gradient": 0.0,
     "surface": "road"
   },
   {
     "km": 130.5,
-    "elevation": 135,
-    "gradient": -1.0,
+    "elevation": 199,
+    "gradient": 0.2,
     "surface": "road"
   },
   {
     "km": 131.0,
-    "elevation": 134,
-    "gradient": -0.2,
+    "elevation": 199,
+    "gradient": 0.0,
     "surface": "road"
   },
   {
     "km": 131.5,
-    "elevation": 132,
-    "gradient": -0.4,
+    "elevation": 199,
+    "gradient": 0.0,
     "surface": "road"
   },
   {
     "km": 132.0,
-    "elevation": 123,
-    "gradient": -1.8,
-    "surface": "road"
-  },
-  {
-    "km": 132.5,
-    "elevation": 118,
-    "gradient": -1.0,
-    "surface": "road"
-  },
-  {
-    "km": 133.0,
-    "elevation": 120,
-    "gradient": 0.4,
-    "surface": "road"
-  },
-  {
-    "km": 133.5,
-    "elevation": 115,
-    "gradient": -1.0,
-    "surface": "road"
-  },
-  {
-    "km": 134.0,
-    "elevation": 110,
-    "gradient": -1.0,
-    "surface": "road"
-  },
-  {
-    "km": 134.5,
-    "elevation": 109,
+    "elevation": 198,
     "gradient": -0.2,
     "surface": "road"
   },
   {
-    "km": 135.0,
-    "elevation": 112,
+    "km": 132.5,
+    "elevation": 198,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 133.0,
+    "elevation": 201,
     "gradient": 0.6,
+    "surface": "road"
+  },
+  {
+    "km": 133.5,
+    "elevation": 200,
+    "gradient": -0.2,
+    "surface": "road"
+  },
+  {
+    "km": 134.0,
+    "elevation": 207,
+    "gradient": 1.4,
+    "surface": "road"
+  },
+  {
+    "km": 134.5,
+    "elevation": 231,
+    "gradient": 4.8,
+    "surface": "road"
+  },
+  {
+    "km": 135.0,
+    "elevation": 239,
+    "gradient": 1.6,
     "surface": "road"
   },
   {
     "km": 135.5,
-    "elevation": 109,
-    "gradient": -0.6,
+    "elevation": 240,
+    "gradient": 0.2,
     "surface": "road"
   },
   {
     "km": 136.0,
-    "elevation": 103,
-    "gradient": -1.2,
+    "elevation": 242,
+    "gradient": 0.4,
     "surface": "road"
   },
   {
     "km": 136.5,
-    "elevation": 100,
-    "gradient": -0.6,
+    "elevation": 244,
+    "gradient": 0.4,
     "surface": "road"
   },
   {
     "km": 137.0,
-    "elevation": 103,
-    "gradient": 0.6,
+    "elevation": 246,
+    "gradient": 0.4,
     "surface": "road"
   },
   {
     "km": 137.5,
-    "elevation": 96,
-    "gradient": -1.4,
+    "elevation": 241,
+    "gradient": -1.0,
     "surface": "road"
   },
   {
     "km": 138.0,
-    "elevation": 93,
-    "gradient": -0.6,
+    "elevation": 225,
+    "gradient": -3.2,
     "surface": "road"
   },
   {
     "km": 138.5,
-    "elevation": 91,
-    "gradient": -0.4,
+    "elevation": 202,
+    "gradient": -4.6,
     "surface": "road"
   },
   {
     "km": 139.0,
-    "elevation": 95,
-    "gradient": 0.8,
+    "elevation": 189,
+    "gradient": -2.6,
     "surface": "road"
   },
   {
     "km": 139.5,
-    "elevation": 90,
+    "elevation": 184,
     "gradient": -1.0,
     "surface": "road"
   },
   {
     "km": 140.0,
-    "elevation": 93,
-    "gradient": 0.6,
+    "elevation": 185,
+    "gradient": 0.2,
     "surface": "road"
   },
   {
     "km": 140.5,
-    "elevation": 88,
-    "gradient": -1.0,
+    "elevation": 204,
+    "gradient": 3.8,
     "surface": "road"
   },
   {
     "km": 141.0,
-    "elevation": 86,
-    "gradient": -0.4,
+    "elevation": 224,
+    "gradient": 4.0,
     "surface": "road"
   },
   {
     "km": 141.5,
-    "elevation": 85,
-    "gradient": -0.2,
+    "elevation": 243,
+    "gradient": 3.8,
     "surface": "road"
   },
   {
     "km": 142.0,
-    "elevation": 88,
-    "gradient": 0.6,
-    "surface": "road"
-  },
-  {
-    "km": 142.5,
-    "elevation": 87,
-    "gradient": -0.2,
-    "surface": "road"
-  },
-  {
-    "km": 143.0,
-    "elevation": 84,
-    "gradient": -0.6,
-    "surface": "road"
-  },
-  {
-    "km": 143.5,
-    "elevation": 87,
-    "gradient": 0.6,
-    "surface": "road"
-  },
-  {
-    "km": 144.0,
-    "elevation": 86,
-    "gradient": -0.2,
-    "surface": "road"
-  },
-  {
-    "km": 144.5,
-    "elevation": 86,
-    "gradient": 0.0,
-    "surface": "road"
-  },
-  {
-    "km": 145.0,
-    "elevation": 80,
-    "gradient": -1.2,
-    "surface": "road"
-  },
-  {
-    "km": 145.5,
-    "elevation": 86,
-    "gradient": 1.2,
-    "surface": "road"
-  },
-  {
-    "km": 146.0,
-    "elevation": 83,
-    "gradient": -0.6,
-    "surface": "road"
-  },
-  {
-    "km": 146.5,
-    "elevation": 89,
-    "gradient": 1.2,
-    "surface": "road"
-  },
-  {
-    "km": 147.0,
-    "elevation": 86,
-    "gradient": -0.6,
-    "surface": "road"
-  },
-  {
-    "km": 147.5,
-    "elevation": 89,
-    "gradient": 0.6,
-    "surface": "road"
-  },
-  {
-    "km": 148.0,
-    "elevation": 92,
-    "gradient": 0.6,
-    "surface": "road"
-  },
-  {
-    "km": 148.5,
-    "elevation": 90,
-    "gradient": -0.4,
-    "surface": "road"
-  },
-  {
-    "km": 149.0,
-    "elevation": 91,
-    "gradient": 0.2,
-    "surface": "road"
-  },
-  {
-    "km": 149.5,
-    "elevation": 90,
-    "gradient": -0.2,
-    "surface": "road"
-  },
-  {
-    "km": 150.0,
-    "elevation": 95,
-    "gradient": 1.0,
-    "surface": "road"
-  },
-  {
-    "km": 150.5,
-    "elevation": 100,
-    "gradient": 1.0,
-    "surface": "road"
-  },
-  {
-    "km": 151.0,
-    "elevation": 100,
-    "gradient": 0.0,
-    "surface": "road"
-  },
-  {
-    "km": 151.5,
-    "elevation": 98,
-    "gradient": -0.4,
-    "surface": "road"
-  },
-  {
-    "km": 152.0,
-    "elevation": 103,
-    "gradient": 1.0,
-    "surface": "road"
-  },
-  {
-    "km": 152.5,
-    "elevation": 108,
-    "gradient": 1.0,
-    "surface": "road"
-  },
-  {
-    "km": 153.0,
-    "elevation": 110,
-    "gradient": 0.4,
-    "surface": "road"
-  },
-  {
-    "km": 153.5,
-    "elevation": 112,
-    "gradient": 0.4,
-    "surface": "road"
-  },
-  {
-    "km": 154.0,
-    "elevation": 115,
-    "gradient": 0.6,
-    "surface": "road"
-  },
-  {
-    "km": 154.5,
-    "elevation": 111,
-    "gradient": -0.8,
-    "surface": "road"
-  },
-  {
-    "km": 155.0,
-    "elevation": 116,
-    "gradient": 1.0,
-    "surface": "road"
-  },
-  {
-    "km": 155.5,
-    "elevation": 119,
-    "gradient": 0.6,
-    "surface": "road"
-  },
-  {
-    "km": 156.0,
-    "elevation": 120,
-    "gradient": 0.2,
-    "surface": "road"
-  },
-  {
-    "km": 156.5,
-    "elevation": 128,
-    "gradient": 1.6,
-    "surface": "road"
-  },
-  {
-    "km": 157.0,
-    "elevation": 126,
-    "gradient": -0.4,
-    "surface": "road"
-  },
-  {
-    "km": 157.5,
-    "elevation": 127,
-    "gradient": 0.2,
-    "surface": "road"
-  },
-  {
-    "km": 158.0,
-    "elevation": 137,
-    "gradient": 2.0,
-    "surface": "road"
-  },
-  {
-    "km": 158.5,
-    "elevation": 132,
-    "gradient": -1.0,
-    "surface": "road"
-  },
-  {
-    "km": 159.0,
-    "elevation": 135,
-    "gradient": 0.6,
-    "surface": "road"
-  },
-  {
-    "km": 159.5,
-    "elevation": 141,
-    "gradient": 1.2,
-    "surface": "road"
-  },
-  {
-    "km": 160.0,
-    "elevation": 142,
-    "gradient": 0.2,
-    "surface": "road"
-  },
-  {
-    "km": 160.5,
-    "elevation": 144,
-    "gradient": 0.4,
-    "surface": "road"
-  },
-  {
-    "km": 161.0,
-    "elevation": 148,
-    "gradient": 0.8,
-    "surface": "road"
-  },
-  {
-    "km": 161.5,
-    "elevation": 146,
-    "gradient": -0.4,
-    "surface": "road"
-  },
-  {
-    "km": 162.0,
-    "elevation": 153,
+    "elevation": 250,
     "gradient": 1.4,
     "surface": "road"
   },
   {
-    "km": 162.5,
-    "elevation": 149,
-    "gradient": -0.8,
+    "km": 142.5,
+    "elevation": 260,
+    "gradient": 2.0,
     "surface": "road"
   },
   {
-    "km": 163.0,
-    "elevation": 153,
-    "gradient": 0.8,
+    "km": 143.0,
+    "elevation": 260,
+    "gradient": 0.0,
     "surface": "road"
   },
   {
-    "km": 163.5,
-    "elevation": 156,
+    "km": 143.5,
+    "elevation": 252,
+    "gradient": -1.6,
+    "surface": "road"
+  },
+  {
+    "km": 144.0,
+    "elevation": 240,
+    "gradient": -2.4,
+    "surface": "road"
+  },
+  {
+    "km": 144.5,
+    "elevation": 231,
+    "gradient": -1.8,
+    "surface": "road"
+  },
+  {
+    "km": 145.0,
+    "elevation": 228,
+    "gradient": -0.6,
+    "surface": "road"
+  },
+  {
+    "km": 145.5,
+    "elevation": 231,
     "gradient": 0.6,
     "surface": "road"
   },
   {
-    "km": 164.0,
-    "elevation": 150,
-    "gradient": -1.2,
+    "km": 146.0,
+    "elevation": 254,
+    "gradient": 4.6,
     "surface": "road"
   },
   {
-    "km": 164.5,
-    "elevation": 151,
-    "gradient": 0.2,
+    "km": 146.5,
+    "elevation": 270,
+    "gradient": 3.2,
     "surface": "road"
   },
   {
-    "km": 165.0,
-    "elevation": 153,
-    "gradient": 0.4,
+    "km": 147.0,
+    "elevation": 285,
+    "gradient": 3.0,
     "surface": "road"
   },
   {
-    "km": 165.5,
-    "elevation": 157,
+    "km": 147.5,
+    "elevation": 300,
+    "gradient": 3.0,
+    "surface": "road"
+  },
+  {
+    "km": 148.0,
+    "elevation": 309,
+    "gradient": 1.8,
+    "surface": "road"
+  },
+  {
+    "km": 148.5,
+    "elevation": 320,
+    "gradient": 2.2,
+    "surface": "road"
+  },
+  {
+    "km": 149.0,
+    "elevation": 327,
+    "gradient": 1.4,
+    "surface": "road"
+  },
+  {
+    "km": 149.5,
+    "elevation": 325,
+    "gradient": -0.4,
+    "surface": "road"
+  },
+  {
+    "km": 150.0,
+    "elevation": 329,
     "gradient": 0.8,
     "surface": "road"
   },
   {
-    "km": 166.0,
-    "elevation": 156,
-    "gradient": -0.2,
+    "km": 150.5,
+    "elevation": 343,
+    "gradient": 2.8,
     "surface": "road"
   },
   {
-    "km": 166.5,
-    "elevation": 150,
-    "gradient": -1.2,
+    "km": 151.0,
+    "elevation": 348,
+    "gradient": 1.0,
     "surface": "road"
   },
   {
-    "km": 167.0,
-    "elevation": 154,
+    "km": 151.5,
+    "elevation": 352,
     "gradient": 0.8,
     "surface": "road"
   },
   {
-    "km": 167.5,
-    "elevation": 154,
-    "gradient": 0.0,
+    "km": 152.0,
+    "elevation": 359,
+    "gradient": 1.4,
     "surface": "road"
   },
   {
-    "km": 168.0,
-    "elevation": 150,
-    "gradient": -0.8,
+    "km": 152.5,
+    "elevation": 367,
+    "gradient": 1.6,
     "surface": "road"
   },
   {
-    "km": 168.5,
-    "elevation": 149,
-    "gradient": -0.2,
+    "km": 153.0,
+    "elevation": 370,
+    "gradient": 0.6,
     "surface": "road"
   },
   {
-    "km": 169.0,
-    "elevation": 149,
-    "gradient": 0.0,
+    "km": 153.5,
+    "elevation": 375,
+    "gradient": 1.0,
     "surface": "road"
   },
   {
-    "km": 169.5,
-    "elevation": 149,
-    "gradient": 0.0,
+    "km": 154.0,
+    "elevation": 383,
+    "gradient": 1.6,
     "surface": "road"
   },
   {
-    "km": 170.0,
-    "elevation": 141,
+    "km": 154.5,
+    "elevation": 375,
     "gradient": -1.6,
     "surface": "road"
   },
   {
-    "km": 170.5,
-    "elevation": 139,
-    "gradient": -0.4,
+    "km": 155.0,
+    "elevation": 379,
+    "gradient": 0.8,
     "surface": "road"
   },
   {
-    "km": 171.0,
-    "elevation": 140,
-    "gradient": 0.2,
+    "km": 155.5,
+    "elevation": 393,
+    "gradient": 2.8,
     "surface": "road"
   },
   {
-    "km": 171.5,
-    "elevation": 137,
-    "gradient": -0.6,
+    "km": 156.0,
+    "elevation": 396,
+    "gradient": 0.6,
     "surface": "road"
   },
   {
-    "km": 172.0,
-    "elevation": 136,
-    "gradient": -0.2,
+    "km": 156.5,
+    "elevation": 409,
+    "gradient": 2.6,
     "surface": "road"
   },
   {
-    "km": 172.5,
-    "elevation": 136,
-    "gradient": 0.0,
+    "km": 157.0,
+    "elevation": 420,
+    "gradient": 2.2,
     "surface": "road"
   },
   {
-    "km": 173.0,
-    "elevation": 134,
-    "gradient": -0.4,
-    "surface": "road"
-  },
-  {
-    "km": 173.5,
-    "elevation": 126,
-    "gradient": -1.6,
-    "surface": "road"
-  },
-  {
-    "km": 174.0,
-    "elevation": 123,
-    "gradient": -0.6,
-    "surface": "road"
-  },
-  {
-    "km": 174.5,
-    "elevation": 122,
-    "gradient": -0.2,
-    "surface": "road"
-  },
-  {
-    "km": 175.0,
-    "elevation": 118,
-    "gradient": -0.8,
-    "surface": "road"
-  },
-  {
-    "km": 175.5,
-    "elevation": 115,
-    "gradient": -0.6,
-    "surface": "road"
-  },
-  {
-    "km": 176.0,
-    "elevation": 111,
-    "gradient": -0.8,
-    "surface": "road"
-  },
-  {
-    "km": 176.5,
-    "elevation": 113,
-    "gradient": 0.4,
-    "surface": "road"
-  },
-  {
-    "km": 177.0,
-    "elevation": 111,
-    "gradient": -0.4,
-    "surface": "road"
-  },
-  {
-    "km": 177.5,
-    "elevation": 106,
+    "km": 157.5,
+    "elevation": 415,
     "gradient": -1.0,
     "surface": "road"
   },
   {
+    "km": 158.0,
+    "elevation": 400,
+    "gradient": -3.0,
+    "surface": "road"
+  },
+  {
+    "km": 158.5,
+    "elevation": 380,
+    "gradient": -4.0,
+    "surface": "road"
+  },
+  {
+    "km": 159.0,
+    "elevation": 346,
+    "gradient": -6.8,
+    "surface": "road"
+  },
+  {
+    "km": 159.5,
+    "elevation": 324,
+    "gradient": -4.4,
+    "surface": "road"
+  },
+  {
+    "km": 160.0,
+    "elevation": 315,
+    "gradient": -1.8,
+    "surface": "road"
+  },
+  {
+    "km": 160.5,
+    "elevation": 326,
+    "gradient": 2.2,
+    "surface": "road"
+  },
+  {
+    "km": 161.0,
+    "elevation": 336,
+    "gradient": 2.0,
+    "surface": "road"
+  },
+  {
+    "km": 161.5,
+    "elevation": 346,
+    "gradient": 2.0,
+    "surface": "road"
+  },
+  {
+    "km": 162.0,
+    "elevation": 355,
+    "gradient": 1.8,
+    "surface": "road"
+  },
+  {
+    "km": 162.5,
+    "elevation": 363,
+    "gradient": 1.6,
+    "surface": "road"
+  },
+  {
+    "km": 163.0,
+    "elevation": 369,
+    "gradient": 1.2,
+    "surface": "road"
+  },
+  {
+    "km": 163.5,
+    "elevation": 379,
+    "gradient": 2.0,
+    "surface": "road"
+  },
+  {
+    "km": 164.0,
+    "elevation": 379,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 164.5,
+    "elevation": 376,
+    "gradient": -0.6,
+    "surface": "road"
+  },
+  {
+    "km": 165.0,
+    "elevation": 375,
+    "gradient": -0.2,
+    "surface": "road"
+  },
+  {
+    "km": 165.5,
+    "elevation": 383,
+    "gradient": 1.6,
+    "surface": "road"
+  },
+  {
+    "km": 166.0,
+    "elevation": 395,
+    "gradient": 2.4,
+    "surface": "road"
+  },
+  {
+    "km": 166.5,
+    "elevation": 407,
+    "gradient": 2.4,
+    "surface": "road"
+  },
+  {
+    "km": 167.0,
+    "elevation": 428,
+    "gradient": 4.2,
+    "surface": "road"
+  },
+  {
+    "km": 167.5,
+    "elevation": 454,
+    "gradient": 5.2,
+    "surface": "road"
+  },
+  {
+    "km": 168.0,
+    "elevation": 469,
+    "gradient": 3.0,
+    "surface": "road"
+  },
+  {
+    "km": 168.5,
+    "elevation": 461,
+    "gradient": -1.6,
+    "surface": "road"
+  },
+  {
+    "km": 169.0,
+    "elevation": 445,
+    "gradient": -3.2,
+    "surface": "road"
+  },
+  {
+    "km": 169.5,
+    "elevation": 446,
+    "gradient": 0.2,
+    "surface": "road"
+  },
+  {
+    "km": 170.0,
+    "elevation": 446,
+    "gradient": 0.0,
+    "surface": "road"
+  },
+  {
+    "km": 170.5,
+    "elevation": 425,
+    "gradient": -4.2,
+    "surface": "road"
+  },
+  {
+    "km": 171.0,
+    "elevation": 396,
+    "gradient": -5.8,
+    "surface": "road"
+  },
+  {
+    "km": 171.5,
+    "elevation": 376,
+    "gradient": -4.0,
+    "surface": "road"
+  },
+  {
+    "km": 172.0,
+    "elevation": 350,
+    "gradient": -5.2,
+    "surface": "road"
+  },
+  {
+    "km": 172.5,
+    "elevation": 327,
+    "gradient": -4.6,
+    "surface": "road"
+  },
+  {
+    "km": 173.0,
+    "elevation": 305,
+    "gradient": -4.4,
+    "surface": "road"
+  },
+  {
+    "km": 173.5,
+    "elevation": 289,
+    "gradient": -3.2,
+    "surface": "road"
+  },
+  {
+    "km": 174.0,
+    "elevation": 272,
+    "gradient": -3.4,
+    "surface": "road"
+  },
+  {
+    "km": 174.5,
+    "elevation": 247,
+    "gradient": -5.0,
+    "surface": "road"
+  },
+  {
+    "km": 175.0,
+    "elevation": 250,
+    "gradient": 0.6,
+    "surface": "road"
+  },
+  {
+    "km": 175.5,
+    "elevation": 258,
+    "gradient": 1.6,
+    "surface": "road"
+  },
+  {
+    "km": 176.0,
+    "elevation": 257,
+    "gradient": -0.2,
+    "surface": "road"
+  },
+  {
+    "km": 176.5,
+    "elevation": 247,
+    "gradient": -2.0,
+    "surface": "road"
+  },
+  {
+    "km": 177.0,
+    "elevation": 251,
+    "gradient": 0.8,
+    "surface": "road"
+  },
+  {
+    "km": 177.5,
+    "elevation": 249,
+    "gradient": -0.4,
+    "surface": "road"
+  },
+  {
     "km": 178.0,
-    "elevation": 103,
+    "elevation": 246,
     "gradient": -0.6,
     "surface": "road"
   },
   {
     "km": 178.5,
-    "elevation": 104,
-    "gradient": 0.2,
+    "elevation": 243,
+    "gradient": -0.6,
     "surface": "road"
   },
   {
     "km": 179.0,
-    "elevation": 99,
-    "gradient": -1.0,
+    "elevation": 243,
+    "gradient": 0.0,
     "surface": "road"
   },
   {
     "km": 179.5,
-    "elevation": 92,
-    "gradient": -1.4,
+    "elevation": 244,
+    "gradient": 0.2,
     "surface": "road"
   },
   {
     "km": 180.0,
-    "elevation": 90,
-    "gradient": -0.4,
+    "elevation": 263,
+    "gradient": 3.8,
     "surface": "road"
   },
   {
     "km": 180.5,
-    "elevation": 94,
-    "gradient": 0.8,
+    "elevation": 268,
+    "gradient": 1.0,
     "surface": "road"
   },
   {
     "km": 180.9,
-    "elevation": 91,
-    "gradient": -0.7,
+    "elevation": 276,
+    "gradient": 2.0,
     "surface": "road"
   }
 ]
