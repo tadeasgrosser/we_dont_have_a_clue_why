@@ -200,6 +200,406 @@
     }
   },
   {
+    "id": "igor_arrieta",
+    "name": "Igor Arrieta",
+    "birthYear": 2002,
+    "team": "uae_team_emirates_xrg",
+    "country": "ESP",
+    "nationality": "Spain",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 84,
+      "hills": 84,
+      "flat": 90,
+      "timeTrial": 88,
+      "cobbles": 83,
+      "sprint": 80,
+      "downhill": 82,
+      "stamina": 85,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "filippo_baroncini",
+    "name": "Filippo Baroncini",
+    "birthYear": 2000,
+    "team": "uae_team_emirates_xrg",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 97,
+      "hills": 95,
+      "flat": 81,
+      "timeTrial": 93,
+      "cobbles": 79,
+      "sprint": 77,
+      "downhill": 97,
+      "stamina": 96,
+      "recovery": 96
+    }
+  },
+  {
+    "id": "mikkel_bjerg",
+    "name": "Mikkel Bjerg",
+    "birthYear": 1998,
+    "team": "uae_team_emirates_xrg",
+    "country": "DEN",
+    "nationality": "Denmark",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 94,
+      "hills": 96,
+      "flat": 78,
+      "timeTrial": 96,
+      "cobbles": 77,
+      "sprint": 75,
+      "downhill": 90,
+      "stamina": 98,
+      "recovery": 91
+    }
+  },
+  {
+    "id": "jan_christen",
+    "name": "Jan Christen",
+    "birthYear": 2004,
+    "team": "uae_team_emirates_xrg",
+    "country": "SUI",
+    "nationality": "Switzerland",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 74,
+      "hills": 79,
+      "flat": 98,
+      "timeTrial": 81,
+      "cobbles": 80,
+      "sprint": 99,
+      "downhill": 86,
+      "stamina": 92,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "benoit_cosnefroy",
+    "name": "Benoît Cosnefroy",
+    "birthYear": 1995,
+    "team": "uae_team_emirates_xrg",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 84,
+      "hills": 98,
+      "flat": 80,
+      "timeTrial": 80,
+      "cobbles": 84,
+      "sprint": 82,
+      "downhill": 86,
+      "stamina": 83,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "luca_giaimi",
+    "name": "Luca Giaimi",
+    "birthYear": 2005,
+    "team": "uae_team_emirates_xrg",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Climber",
+    "stats": {
+      "mountains": 95,
+      "hills": 92,
+      "flat": 73,
+      "timeTrial": 78,
+      "cobbles": 67,
+      "sprint": 76,
+      "downhill": 88,
+      "stamina": 90,
+      "recovery": 90
+    }
+  },
+  {
+    "id": "rune_herregodts",
+    "name": "Rune Herregodts",
+    "birthYear": 1998,
+    "team": "uae_team_emirates_xrg",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Classics",
+    "stats": {
+      "mountains": 71,
+      "hills": 86,
+      "flat": 90,
+      "timeTrial": 82,
+      "cobbles": 94,
+      "sprint": 88,
+      "downhill": 87,
+      "stamina": 88,
+      "recovery": 80
+    }
+  },
+  {
+    "id": "julius_johansen",
+    "name": "Julius Johansen",
+    "birthYear": 1999,
+    "team": "uae_team_emirates_xrg",
+    "country": "DEN",
+    "nationality": "Denmark",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 79,
+      "hills": 83,
+      "flat": 99,
+      "timeTrial": 79,
+      "cobbles": 88,
+      "sprint": 99,
+      "downhill": 89,
+      "stamina": 91,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "vegard_stake_laengen",
+    "name": "Vegard Stake Laengen",
+    "birthYear": 1989,
+    "team": "uae_team_emirates_xrg",
+    "country": "NOR",
+    "nationality": "Norway",
+    "role": "Classics",
+    "stats": {
+      "mountains": 69,
+      "hills": 88,
+      "flat": 88,
+      "timeTrial": 84,
+      "cobbles": 97,
+      "sprint": 87,
+      "downhill": 87,
+      "stamina": 90,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "juan_sebastian_molano",
+    "name": "Juan Sebastián Molano",
+    "birthYear": 1994,
+    "team": "uae_team_emirates_xrg",
+    "country": "COL",
+    "nationality": "Colombia",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 95,
+      "hills": 94,
+      "flat": 81,
+      "timeTrial": 98,
+      "cobbles": 79,
+      "sprint": 79,
+      "downhill": 93,
+      "stamina": 99,
+      "recovery": 98
+    }
+  },
+  {
+    "id": "antonio_morgado",
+    "name": "António Morgado",
+    "birthYear": 2004,
+    "team": "uae_team_emirates_xrg",
+    "country": "POR",
+    "nationality": "Portugal",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 79,
+      "hills": 94,
+      "flat": 79,
+      "timeTrial": 84,
+      "cobbles": 88,
+      "sprint": 82,
+      "downhill": 87,
+      "stamina": 84,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "jhonatan_narvaez",
+    "name": "Jhonatan Narváez",
+    "birthYear": 1997,
+    "team": "uae_team_emirates_xrg",
+    "country": "ECU",
+    "nationality": "Ecuador",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 84,
+      "hills": 86,
+      "flat": 85,
+      "timeTrial": 85,
+      "cobbles": 79,
+      "sprint": 86,
+      "downhill": 85,
+      "stamina": 89,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "domen_novak",
+    "name": "Domen Novak",
+    "birthYear": 1995,
+    "team": "uae_team_emirates_xrg",
+    "country": "SLO",
+    "nationality": "Slovenia",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 83,
+      "hills": 90,
+      "flat": 85,
+      "timeTrial": 79,
+      "cobbles": 88,
+      "sprint": 90,
+      "downhill": 89,
+      "stamina": 87,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "ivo_oliveira",
+    "name": "Ivo Oliveira",
+    "birthYear": 1996,
+    "team": "uae_team_emirates_xrg",
+    "country": "POR",
+    "nationality": "Portugal",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 77,
+      "hills": 97,
+      "flat": 86,
+      "timeTrial": 79,
+      "cobbles": 91,
+      "sprint": 85,
+      "downhill": 84,
+      "stamina": 83,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "rui_oliveira",
+    "name": "Rui Oliveira",
+    "birthYear": 1996,
+    "team": "uae_team_emirates_xrg",
+    "country": "POR",
+    "nationality": "Portugal",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 68,
+      "hills": 76,
+      "flat": 85,
+      "timeTrial": 90,
+      "cobbles": 79,
+      "sprint": 74,
+      "downhill": 86,
+      "stamina": 94,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "adria_pericas",
+    "name": "Adrià Pericas",
+    "birthYear": 2006,
+    "team": "uae_team_emirates_xrg",
+    "country": "ESP",
+    "nationality": "Spain",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 75,
+      "hills": 85,
+      "flat": 97,
+      "timeTrial": 84,
+      "cobbles": 88,
+      "sprint": 99,
+      "downhill": 83,
+      "stamina": 86,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "marc_soler",
+    "name": "Marc Soler",
+    "birthYear": 1993,
+    "team": "uae_team_emirates_xrg",
+    "country": "ESP",
+    "nationality": "Spain",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 94,
+      "hills": 96,
+      "flat": 84,
+      "timeTrial": 93,
+      "cobbles": 78,
+      "sprint": 75,
+      "downhill": 92,
+      "stamina": 98,
+      "recovery": 91
+    }
+  },
+  {
+    "id": "pablo_torres",
+    "name": "Pablo Torres",
+    "birthYear": 2005,
+    "team": "uae_team_emirates_xrg",
+    "country": "ESP",
+    "nationality": "Spain",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 77,
+      "hills": 90,
+      "flat": 82,
+      "timeTrial": 86,
+      "cobbles": 92,
+      "sprint": 85,
+      "downhill": 90,
+      "stamina": 88,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "kevin_vermaerke",
+    "name": "Kevin Vermaerke",
+    "birthYear": 2000,
+    "team": "uae_team_emirates_xrg",
+    "country": "USA",
+    "nationality": "United States",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 80,
+      "hills": 91,
+      "flat": 79,
+      "timeTrial": 84,
+      "cobbles": 86,
+      "sprint": 89,
+      "downhill": 85,
+      "stamina": 84,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "jay_vine",
+    "name": "Jay Vine",
+    "birthYear": 1995,
+    "team": "uae_team_emirates_xrg",
+    "country": "AUS",
+    "nationality": "Australia",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 98,
+      "hills": 92,
+      "flat": 80,
+      "timeTrial": 98,
+      "cobbles": 77,
+      "sprint": 76,
+      "downhill": 97,
+      "stamina": 96,
+      "recovery": 91
+    }
+  },
+  {
     "id": "jonas_vingegaard",
     "name": "Jonas Vingegaard",
     "birthYear": 1996,
@@ -397,6 +797,406 @@
       "downhill": 90,
       "stamina": 99,
       "recovery": 95
+    }
+  },
+  {
+    "id": "louis_barre",
+    "name": "Louis Barré",
+    "birthYear": 2000,
+    "team": "team_visma_lease_a_bike",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 83,
+      "hills": 93,
+      "flat": 81,
+      "timeTrial": 86,
+      "cobbles": 85,
+      "sprint": 87,
+      "downhill": 85,
+      "stamina": 84,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "niklas_behrens",
+    "name": "Niklas Behrens",
+    "birthYear": 2003,
+    "team": "team_visma_lease_a_bike",
+    "country": "GER",
+    "nationality": "Germany",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 78,
+      "hills": 90,
+      "flat": 79,
+      "timeTrial": 82,
+      "cobbles": 91,
+      "sprint": 86,
+      "downhill": 86,
+      "stamina": 84,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "matthew_brennan",
+    "name": "Matthew Brennan",
+    "birthYear": 2005,
+    "team": "team_visma_lease_a_bike",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 88,
+      "hills": 86,
+      "flat": 86,
+      "timeTrial": 80,
+      "cobbles": 79,
+      "sprint": 78,
+      "downhill": 83,
+      "stamina": 87,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "owain_doull",
+    "name": "Owain Doull",
+    "birthYear": 1993,
+    "team": "team_visma_lease_a_bike",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "Classics",
+    "stats": {
+      "mountains": 66,
+      "hills": 82,
+      "flat": 85,
+      "timeTrial": 79,
+      "cobbles": 90,
+      "sprint": 91,
+      "downhill": 94,
+      "stamina": 90,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "filippo_fiorelli",
+    "name": "Filippo Fiorelli",
+    "birthYear": 1994,
+    "team": "team_visma_lease_a_bike",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 80,
+      "hills": 96,
+      "flat": 80,
+      "timeTrial": 80,
+      "cobbles": 90,
+      "sprint": 89,
+      "downhill": 87,
+      "stamina": 87,
+      "recovery": 80
+    }
+  },
+  {
+    "id": "tijmen_graat",
+    "name": "Tijmen Graat",
+    "birthYear": 2003,
+    "team": "team_visma_lease_a_bike",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Climber",
+    "stats": {
+      "mountains": 92,
+      "hills": 87,
+      "flat": 70,
+      "timeTrial": 81,
+      "cobbles": 68,
+      "sprint": 76,
+      "downhill": 87,
+      "stamina": 91,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "menno_huising",
+    "name": "Menno Huising",
+    "birthYear": 2004,
+    "team": "team_visma_lease_a_bike",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Climber",
+    "stats": {
+      "mountains": 89,
+      "hills": 91,
+      "flat": 75,
+      "timeTrial": 75,
+      "cobbles": 67,
+      "sprint": 70,
+      "downhill": 83,
+      "stamina": 94,
+      "recovery": 89
+    }
+  },
+  {
+    "id": "fabio_jakobsen",
+    "name": "Fabio Jakobsen",
+    "birthYear": 1996,
+    "team": "team_visma_lease_a_bike",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 76,
+      "hills": 80,
+      "flat": 85,
+      "timeTrial": 93,
+      "cobbles": 76,
+      "sprint": 75,
+      "downhill": 82,
+      "stamina": 95,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "wilco_kelderman",
+    "name": "Wilco Kelderman",
+    "birthYear": 1991,
+    "team": "team_visma_lease_a_bike",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Classics",
+    "stats": {
+      "mountains": 70,
+      "hills": 86,
+      "flat": 84,
+      "timeTrial": 76,
+      "cobbles": 90,
+      "sprint": 92,
+      "downhill": 91,
+      "stamina": 87,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "timo_kielich",
+    "name": "Timo Kielich",
+    "birthYear": 1999,
+    "team": "team_visma_lease_a_bike",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 86,
+      "hills": 88,
+      "flat": 83,
+      "timeTrial": 85,
+      "cobbles": 78,
+      "sprint": 84,
+      "downhill": 89,
+      "stamina": 85,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "steven_kruijswijk",
+    "name": "Steven Kruijswijk",
+    "birthYear": 1987,
+    "team": "team_visma_lease_a_bike",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 78,
+      "hills": 86,
+      "flat": 99,
+      "timeTrial": 80,
+      "cobbles": 80,
+      "sprint": 99,
+      "downhill": 90,
+      "stamina": 89,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "christophe_laporte",
+    "name": "Christophe Laporte",
+    "birthYear": 1992,
+    "team": "team_visma_lease_a_bike",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 80,
+      "hills": 81,
+      "flat": 98,
+      "timeTrial": 78,
+      "cobbles": 85,
+      "sprint": 99,
+      "downhill": 85,
+      "stamina": 88,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "bart_lemmen",
+    "name": "Bart Lemmen",
+    "birthYear": 1995,
+    "team": "team_visma_lease_a_bike",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Climber",
+    "stats": {
+      "mountains": 88,
+      "hills": 88,
+      "flat": 71,
+      "timeTrial": 79,
+      "cobbles": 70,
+      "sprint": 72,
+      "downhill": 83,
+      "stamina": 89,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "pietro_mattio",
+    "name": "Pietro Mattio",
+    "birthYear": 2004,
+    "team": "team_visma_lease_a_bike",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 98,
+      "hills": 91,
+      "flat": 81,
+      "timeTrial": 93,
+      "cobbles": 76,
+      "sprint": 75,
+      "downhill": 91,
+      "stamina": 97,
+      "recovery": 96
+    }
+  },
+  {
+    "id": "j_rgen_nordhagen",
+    "name": "Jørgen Nordhagen",
+    "birthYear": 2005,
+    "team": "team_visma_lease_a_bike",
+    "country": "NOR",
+    "nationality": "Norway",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 88,
+      "hills": 89,
+      "flat": 85,
+      "timeTrial": 83,
+      "cobbles": 85,
+      "sprint": 82,
+      "downhill": 83,
+      "stamina": 85,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "tim_rex",
+    "name": "Tim Rex",
+    "birthYear": 2004,
+    "team": "team_visma_lease_a_bike",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 88,
+      "hills": 90,
+      "flat": 84,
+      "timeTrial": 84,
+      "cobbles": 83,
+      "sprint": 78,
+      "downhill": 86,
+      "stamina": 91,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "anton_schiffer",
+    "name": "Anton Schiffer",
+    "birthYear": 1999,
+    "team": "team_visma_lease_a_bike",
+    "country": "GER",
+    "nationality": "Germany",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 99,
+      "hills": 95,
+      "flat": 81,
+      "timeTrial": 92,
+      "cobbles": 79,
+      "sprint": 77,
+      "downhill": 91,
+      "stamina": 99,
+      "recovery": 94
+    }
+  },
+  {
+    "id": "ben_tulett",
+    "name": "Ben Tulett",
+    "birthYear": 2001,
+    "team": "team_visma_lease_a_bike",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 97,
+      "hills": 95,
+      "flat": 85,
+      "timeTrial": 90,
+      "cobbles": 77,
+      "sprint": 78,
+      "downhill": 96,
+      "stamina": 99,
+      "recovery": 94
+    }
+  },
+  {
+    "id": "loe_van_belle",
+    "name": "Loe van Belle",
+    "birthYear": 2002,
+    "team": "team_visma_lease_a_bike",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 75,
+      "hills": 79,
+      "flat": 96,
+      "timeTrial": 78,
+      "cobbles": 87,
+      "sprint": 95,
+      "downhill": 85,
+      "stamina": 84,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "axel_zingle",
+    "name": "Axel Zingle",
+    "birthYear": 1998,
+    "team": "team_visma_lease_a_bike",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Climber",
+    "stats": {
+      "mountains": 93,
+      "hills": 90,
+      "flat": 78,
+      "timeTrial": 81,
+      "cobbles": 74,
+      "sprint": 68,
+      "downhill": 84,
+      "stamina": 92,
+      "recovery": 86
     }
   },
   {
@@ -600,6 +1400,406 @@
     }
   },
   {
+    "id": "giovanni_aleotti",
+    "name": "Giovanni Aleotti",
+    "birthYear": 1999,
+    "team": "red_bull_bora_hansgrohe",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 94,
+      "hills": 96,
+      "flat": 82,
+      "timeTrial": 90,
+      "cobbles": 77,
+      "sprint": 77,
+      "downhill": 95,
+      "stamina": 98,
+      "recovery": 96
+    }
+  },
+  {
+    "id": "adrien_boichis",
+    "name": "Adrien Boichis",
+    "birthYear": 2003,
+    "team": "red_bull_bora_hansgrohe",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Climber",
+    "stats": {
+      "mountains": 94,
+      "hills": 91,
+      "flat": 77,
+      "timeTrial": 82,
+      "cobbles": 69,
+      "sprint": 74,
+      "downhill": 83,
+      "stamina": 94,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "jarrad_drizners",
+    "name": "Jarrad Drizners",
+    "birthYear": 1999,
+    "team": "red_bull_bora_hansgrohe",
+    "country": "AUS",
+    "nationality": "Australia",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 99,
+      "hills": 93,
+      "flat": 83,
+      "timeTrial": 95,
+      "cobbles": 83,
+      "sprint": 74,
+      "downhill": 97,
+      "stamina": 94,
+      "recovery": 91
+    }
+  },
+  {
+    "id": "haimar_etxeberria",
+    "name": "Haimar Etxeberria",
+    "birthYear": 2003,
+    "team": "red_bull_bora_hansgrohe",
+    "country": "ESP",
+    "nationality": "Spain",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 99,
+      "hills": 91,
+      "flat": 85,
+      "timeTrial": 98,
+      "cobbles": 81,
+      "sprint": 80,
+      "downhill": 92,
+      "stamina": 98,
+      "recovery": 98
+    }
+  },
+  {
+    "id": "finn_fisher_black",
+    "name": "Finn Fisher-Black",
+    "birthYear": 2001,
+    "team": "red_bull_bora_hansgrohe",
+    "country": "NZL",
+    "nationality": "New Zealand",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 86,
+      "hills": 88,
+      "flat": 86,
+      "timeTrial": 81,
+      "cobbles": 79,
+      "sprint": 85,
+      "downhill": 85,
+      "stamina": 84,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "alexander_hajek",
+    "name": "Alexander Hajek",
+    "birthYear": 2003,
+    "team": "red_bull_bora_hansgrohe",
+    "country": "AUT",
+    "nationality": "Austria",
+    "role": "Classics",
+    "stats": {
+      "mountains": 68,
+      "hills": 83,
+      "flat": 83,
+      "timeTrial": 80,
+      "cobbles": 95,
+      "sprint": 85,
+      "downhill": 91,
+      "stamina": 86,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "emil_herzog",
+    "name": "Emil Herzog",
+    "birthYear": 2004,
+    "team": "red_bull_bora_hansgrohe",
+    "country": "GER",
+    "nationality": "Germany",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 87,
+      "hills": 90,
+      "flat": 87,
+      "timeTrial": 86,
+      "cobbles": 85,
+      "sprint": 85,
+      "downhill": 85,
+      "stamina": 90,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "arne_marit",
+    "name": "Arne Marit",
+    "birthYear": 1999,
+    "team": "red_bull_bora_hansgrohe",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 97,
+      "hills": 97,
+      "flat": 80,
+      "timeTrial": 94,
+      "cobbles": 84,
+      "sprint": 82,
+      "downhill": 92,
+      "stamina": 99,
+      "recovery": 94
+    }
+  },
+  {
+    "id": "jordi_meeus",
+    "name": "Jordi Meeus",
+    "birthYear": 1998,
+    "team": "red_bull_bora_hansgrohe",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 75,
+      "hills": 78,
+      "flat": 97,
+      "timeTrial": 84,
+      "cobbles": 86,
+      "sprint": 96,
+      "downhill": 82,
+      "stamina": 90,
+      "recovery": 92
+    }
+  },
+  {
+    "id": "gianni_moscon",
+    "name": "Gianni Moscon",
+    "birthYear": 1994,
+    "team": "red_bull_bora_hansgrohe",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 80,
+      "hills": 90,
+      "flat": 84,
+      "timeTrial": 87,
+      "cobbles": 81,
+      "sprint": 85,
+      "downhill": 87,
+      "stamina": 88,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "giulio_pellizzari",
+    "name": "Giulio Pellizzari",
+    "birthYear": 2003,
+    "team": "red_bull_bora_hansgrohe",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Classics",
+    "stats": {
+      "mountains": 72,
+      "hills": 88,
+      "flat": 89,
+      "timeTrial": 79,
+      "cobbles": 92,
+      "sprint": 84,
+      "downhill": 86,
+      "stamina": 93,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "laurence_pithie",
+    "name": "Laurence Pithie",
+    "birthYear": 2002,
+    "team": "red_bull_bora_hansgrohe",
+    "country": "NZL",
+    "nationality": "New Zealand",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 80,
+      "hills": 86,
+      "flat": 99,
+      "timeTrial": 83,
+      "cobbles": 83,
+      "sprint": 99,
+      "downhill": 87,
+      "stamina": 84,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "callum_thornley",
+    "name": "Callum Thornley",
+    "birthYear": 2003,
+    "team": "red_bull_bora_hansgrohe",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "Climber",
+    "stats": {
+      "mountains": 89,
+      "hills": 86,
+      "flat": 75,
+      "timeTrial": 74,
+      "cobbles": 74,
+      "sprint": 73,
+      "downhill": 88,
+      "stamina": 92,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "luke_tuckwell",
+    "name": "Luke Tuckwell",
+    "birthYear": 2004,
+    "team": "red_bull_bora_hansgrohe",
+    "country": "AUS",
+    "nationality": "Australia",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 81,
+      "hills": 89,
+      "flat": 86,
+      "timeTrial": 83,
+      "cobbles": 83,
+      "sprint": 79,
+      "downhill": 84,
+      "stamina": 89,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "mick_van_dijke",
+    "name": "Mick van Dijke",
+    "birthYear": 2000,
+    "team": "red_bull_bora_hansgrohe",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Climber",
+    "stats": {
+      "mountains": 90,
+      "hills": 87,
+      "flat": 78,
+      "timeTrial": 80,
+      "cobbles": 71,
+      "sprint": 72,
+      "downhill": 83,
+      "stamina": 91,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "danny_van_poppel",
+    "name": "Danny van Poppel",
+    "birthYear": 1993,
+    "team": "red_bull_bora_hansgrohe",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 71,
+      "hills": 80,
+      "flat": 83,
+      "timeTrial": 95,
+      "cobbles": 84,
+      "sprint": 79,
+      "downhill": 82,
+      "stamina": 91,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "gianni_vermeersch",
+    "name": "Gianni Vermeersch",
+    "birthYear": 1992,
+    "team": "red_bull_bora_hansgrohe",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Climber",
+    "stats": {
+      "mountains": 91,
+      "hills": 90,
+      "flat": 77,
+      "timeTrial": 80,
+      "cobbles": 70,
+      "sprint": 75,
+      "downhill": 83,
+      "stamina": 90,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "aleksandr_vlasov",
+    "name": "Aleksandr Vlasov",
+    "birthYear": 1996,
+    "team": "red_bull_bora_hansgrohe",
+    "country": "RUS",
+    "nationality": "Russia",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 87,
+      "hills": 89,
+      "flat": 90,
+      "timeTrial": 80,
+      "cobbles": 78,
+      "sprint": 82,
+      "downhill": 89,
+      "stamina": 84,
+      "recovery": 90
+    }
+  },
+  {
+    "id": "frederik_wandahl",
+    "name": "Frederik Wandahl",
+    "birthYear": 2001,
+    "team": "red_bull_bora_hansgrohe",
+    "country": "DEN",
+    "nationality": "Denmark",
+    "role": "Climber",
+    "stats": {
+      "mountains": 90,
+      "hills": 86,
+      "flat": 70,
+      "timeTrial": 77,
+      "cobbles": 69,
+      "sprint": 69,
+      "downhill": 81,
+      "stamina": 91,
+      "recovery": 89
+    }
+  },
+  {
+    "id": "ben_zwiehoff",
+    "name": "Ben Zwiehoff",
+    "birthYear": 1994,
+    "team": "red_bull_bora_hansgrohe",
+    "country": "GER",
+    "nationality": "Germany",
+    "role": "Classics",
+    "stats": {
+      "mountains": 67,
+      "hills": 81,
+      "flat": 84,
+      "timeTrial": 84,
+      "cobbles": 94,
+      "sprint": 84,
+      "downhill": 91,
+      "stamina": 88,
+      "recovery": 81
+    }
+  },
+  {
     "id": "juan_ayuso",
     "name": "Juan Ayuso",
     "birthYear": 2002,
@@ -797,6 +1997,406 @@
       "downhill": 88,
       "stamina": 95,
       "recovery": 88
+    }
+  },
+  {
+    "id": "andrea_bagioli",
+    "name": "Andrea Bagioli",
+    "birthYear": 1999,
+    "team": "lidl_trek",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Classics",
+    "stats": {
+      "mountains": 67,
+      "hills": 83,
+      "flat": 82,
+      "timeTrial": 84,
+      "cobbles": 94,
+      "sprint": 88,
+      "downhill": 91,
+      "stamina": 89,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "julien_bernard",
+    "name": "Julien Bernard",
+    "birthYear": 1992,
+    "team": "lidl_trek",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 76,
+      "hills": 80,
+      "flat": 97,
+      "timeTrial": 79,
+      "cobbles": 83,
+      "sprint": 99,
+      "downhill": 83,
+      "stamina": 85,
+      "recovery": 92
+    }
+  },
+  {
+    "id": "simone_consonni",
+    "name": "Simone Consonni",
+    "birthYear": 1994,
+    "team": "lidl_trek",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 73,
+      "hills": 79,
+      "flat": 99,
+      "timeTrial": 76,
+      "cobbles": 82,
+      "sprint": 96,
+      "downhill": 82,
+      "stamina": 87,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "tao_geoghegan_hart",
+    "name": "Tao Geoghegan Hart",
+    "birthYear": 1995,
+    "team": "lidl_trek",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 77,
+      "hills": 96,
+      "flat": 80,
+      "timeTrial": 81,
+      "cobbles": 88,
+      "sprint": 82,
+      "downhill": 89,
+      "stamina": 83,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "amanuel_ghebreigzabhier",
+    "name": "Amanuel Ghebreigzabhier",
+    "birthYear": 1994,
+    "team": "lidl_trek",
+    "country": "ERI",
+    "nationality": "Eritrea",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 75,
+      "hills": 83,
+      "flat": 88,
+      "timeTrial": 90,
+      "cobbles": 79,
+      "sprint": 80,
+      "downhill": 88,
+      "stamina": 92,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "lennard_kamna",
+    "name": "Lennard Kämna",
+    "birthYear": 1996,
+    "team": "lidl_trek",
+    "country": "GER",
+    "nationality": "Germany",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 84,
+      "hills": 82,
+      "flat": 85,
+      "timeTrial": 87,
+      "cobbles": 86,
+      "sprint": 85,
+      "downhill": 83,
+      "stamina": 88,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "patrick_konrad",
+    "name": "Patrick Konrad",
+    "birthYear": 1991,
+    "team": "lidl_trek",
+    "country": "AUT",
+    "nationality": "Austria",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 69,
+      "hills": 76,
+      "flat": 83,
+      "timeTrial": 98,
+      "cobbles": 78,
+      "sprint": 80,
+      "downhill": 88,
+      "stamina": 89,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "s_ren_kragh_andersen",
+    "name": "Søren Kragh Andersen",
+    "birthYear": 1994,
+    "team": "lidl_trek",
+    "country": "DEN",
+    "nationality": "Denmark",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 83,
+      "hills": 89,
+      "flat": 82,
+      "timeTrial": 86,
+      "cobbles": 80,
+      "sprint": 85,
+      "downhill": 87,
+      "stamina": 90,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "bauke_mollema",
+    "name": "Bauke Mollema",
+    "birthYear": 1986,
+    "team": "lidl_trek",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 70,
+      "hills": 82,
+      "flat": 85,
+      "timeTrial": 92,
+      "cobbles": 80,
+      "sprint": 75,
+      "downhill": 84,
+      "stamina": 91,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "jacopo_mosca",
+    "name": "Jacopo Mosca",
+    "birthYear": 1993,
+    "team": "lidl_trek",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 83,
+      "hills": 95,
+      "flat": 81,
+      "timeTrial": 81,
+      "cobbles": 92,
+      "sprint": 85,
+      "downhill": 89,
+      "stamina": 88,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "mathias_norsgaard",
+    "name": "Mathias Norsgaard",
+    "birthYear": 1997,
+    "team": "lidl_trek",
+    "country": "DEN",
+    "nationality": "Denmark",
+    "role": "Climber",
+    "stats": {
+      "mountains": 94,
+      "hills": 87,
+      "flat": 73,
+      "timeTrial": 82,
+      "cobbles": 72,
+      "sprint": 70,
+      "downhill": 85,
+      "stamina": 92,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "thibau_nys",
+    "name": "Thibau Nys",
+    "birthYear": 2002,
+    "team": "lidl_trek",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Classics",
+    "stats": {
+      "mountains": 73,
+      "hills": 85,
+      "flat": 90,
+      "timeTrial": 77,
+      "cobbles": 97,
+      "sprint": 87,
+      "downhill": 93,
+      "stamina": 87,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "sam_oomen",
+    "name": "Sam Oomen",
+    "birthYear": 1995,
+    "team": "lidl_trek",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Climber",
+    "stats": {
+      "mountains": 90,
+      "hills": 92,
+      "flat": 72,
+      "timeTrial": 80,
+      "cobbles": 71,
+      "sprint": 70,
+      "downhill": 84,
+      "stamina": 90,
+      "recovery": 90
+    }
+  },
+  {
+    "id": "matteo_sobrero",
+    "name": "Matteo Sobrero",
+    "birthYear": 1997,
+    "team": "lidl_trek",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Climber",
+    "stats": {
+      "mountains": 92,
+      "hills": 92,
+      "flat": 72,
+      "timeTrial": 76,
+      "cobbles": 72,
+      "sprint": 73,
+      "downhill": 86,
+      "stamina": 89,
+      "recovery": 90
+    }
+  },
+  {
+    "id": "jakob_soderqvist",
+    "name": "Jakob Söderqvist",
+    "birthYear": 2003,
+    "team": "lidl_trek",
+    "country": "SWE",
+    "nationality": "Sweden",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 74,
+      "hills": 86,
+      "flat": 96,
+      "timeTrial": 79,
+      "cobbles": 85,
+      "sprint": 98,
+      "downhill": 82,
+      "stamina": 86,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "tim_torn_teutenberg",
+    "name": "Tim Torn Teutenberg",
+    "birthYear": 2002,
+    "team": "lidl_trek",
+    "country": "GER",
+    "nationality": "Germany",
+    "role": "Classics",
+    "stats": {
+      "mountains": 68,
+      "hills": 81,
+      "flat": 89,
+      "timeTrial": 77,
+      "cobbles": 98,
+      "sprint": 85,
+      "downhill": 93,
+      "stamina": 88,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "edward_theuns",
+    "name": "Edward Theuns",
+    "birthYear": 1991,
+    "team": "lidl_trek",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 79,
+      "hills": 78,
+      "flat": 99,
+      "timeTrial": 79,
+      "cobbles": 83,
+      "sprint": 99,
+      "downhill": 86,
+      "stamina": 84,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "otto_vergaerde",
+    "name": "Otto Vergaerde",
+    "birthYear": 1994,
+    "team": "lidl_trek",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 75,
+      "hills": 79,
+      "flat": 99,
+      "timeTrial": 78,
+      "cobbles": 87,
+      "sprint": 96,
+      "downhill": 88,
+      "stamina": 84,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "max_walscheid",
+    "name": "Max Walscheid",
+    "birthYear": 1993,
+    "team": "lidl_trek",
+    "country": "GER",
+    "nationality": "Germany",
+    "role": "Classics",
+    "stats": {
+      "mountains": 74,
+      "hills": 84,
+      "flat": 86,
+      "timeTrial": 82,
+      "cobbles": 93,
+      "sprint": 85,
+      "downhill": 86,
+      "stamina": 88,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "albert_withen_philipsen",
+    "name": "Albert Withen Philipsen",
+    "birthYear": 2006,
+    "team": "lidl_trek",
+    "country": "DEN",
+    "nationality": "Denmark",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 78,
+      "hills": 85,
+      "flat": 99,
+      "timeTrial": 80,
+      "cobbles": 87,
+      "sprint": 99,
+      "downhill": 83,
+      "stamina": 86,
+      "recovery": 87
     }
   },
   {
@@ -1000,6 +2600,366 @@
     }
   },
   {
+    "id": "andrew_august",
+    "name": "Andrew August",
+    "birthYear": 2005,
+    "team": "ineos_grenadiers",
+    "country": "USA",
+    "nationality": "United States",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 84,
+      "hills": 91,
+      "flat": 86,
+      "timeTrial": 82,
+      "cobbles": 90,
+      "sprint": 90,
+      "downhill": 87,
+      "stamina": 89,
+      "recovery": 80
+    }
+  },
+  {
+    "id": "laurens_de_plus",
+    "name": "Laurens De Plus",
+    "birthYear": 1995,
+    "team": "ineos_grenadiers",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 79,
+      "hills": 92,
+      "flat": 86,
+      "timeTrial": 85,
+      "cobbles": 84,
+      "sprint": 87,
+      "downhill": 89,
+      "stamina": 90,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "jack_haig",
+    "name": "Jack Haig",
+    "birthYear": 1993,
+    "team": "ineos_grenadiers",
+    "country": "AUS",
+    "nationality": "Australia",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 99,
+      "hills": 94,
+      "flat": 80,
+      "timeTrial": 90,
+      "cobbles": 78,
+      "sprint": 74,
+      "downhill": 94,
+      "stamina": 99,
+      "recovery": 98
+    }
+  },
+  {
+    "id": "lucas_hamilton",
+    "name": "Lucas Hamilton",
+    "birthYear": 1996,
+    "team": "ineos_grenadiers",
+    "country": "AUS",
+    "nationality": "Australia",
+    "role": "Classics",
+    "stats": {
+      "mountains": 67,
+      "hills": 88,
+      "flat": 89,
+      "timeTrial": 81,
+      "cobbles": 96,
+      "sprint": 85,
+      "downhill": 94,
+      "stamina": 88,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "kim_heiduk",
+    "name": "Kim Heiduk",
+    "birthYear": 2000,
+    "team": "ineos_grenadiers",
+    "country": "GER",
+    "nationality": "Germany",
+    "role": "Classics",
+    "stats": {
+      "mountains": 71,
+      "hills": 83,
+      "flat": 84,
+      "timeTrial": 82,
+      "cobbles": 95,
+      "sprint": 92,
+      "downhill": 92,
+      "stamina": 89,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "bob_jungels",
+    "name": "Bob Jungels",
+    "birthYear": 1992,
+    "team": "ineos_grenadiers",
+    "country": "LUX",
+    "nationality": "Luxembourg",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 73,
+      "hills": 79,
+      "flat": 87,
+      "timeTrial": 93,
+      "cobbles": 82,
+      "sprint": 76,
+      "downhill": 82,
+      "stamina": 96,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "axel_laurance",
+    "name": "Axel Laurance",
+    "birthYear": 2001,
+    "team": "ineos_grenadiers",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Climber",
+    "stats": {
+      "mountains": 96,
+      "hills": 89,
+      "flat": 77,
+      "timeTrial": 75,
+      "cobbles": 72,
+      "sprint": 76,
+      "downhill": 87,
+      "stamina": 89,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "oscar_onley",
+    "name": "Oscar Onley",
+    "birthYear": 2002,
+    "team": "ineos_grenadiers",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 79,
+      "hills": 82,
+      "flat": 95,
+      "timeTrial": 77,
+      "cobbles": 83,
+      "sprint": 96,
+      "downhill": 84,
+      "stamina": 86,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "peter_xenberg",
+    "name": "Peter Øxenberg",
+    "birthYear": 2005,
+    "team": "ineos_grenadiers",
+    "country": "DEN",
+    "nationality": "Denmark",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 74,
+      "hills": 81,
+      "flat": 99,
+      "timeTrial": 80,
+      "cobbles": 85,
+      "sprint": 99,
+      "downhill": 85,
+      "stamina": 85,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "brandon_rivera",
+    "name": "Brandon Rivera",
+    "birthYear": 1996,
+    "team": "ineos_grenadiers",
+    "country": "COL",
+    "nationality": "Colombia",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 83,
+      "hills": 90,
+      "flat": 81,
+      "timeTrial": 82,
+      "cobbles": 92,
+      "sprint": 84,
+      "downhill": 83,
+      "stamina": 87,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "oscar_rodriguez",
+    "name": "Óscar Rodríguez",
+    "birthYear": 1995,
+    "team": "ineos_grenadiers",
+    "country": "ESP",
+    "nationality": "Spain",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 84,
+      "hills": 86,
+      "flat": 90,
+      "timeTrial": 85,
+      "cobbles": 83,
+      "sprint": 86,
+      "downhill": 90,
+      "stamina": 92,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "artem_shmidt",
+    "name": "Artem Shmidt",
+    "birthYear": 2004,
+    "team": "ineos_grenadiers",
+    "country": "USA",
+    "nationality": "United States",
+    "role": "Classics",
+    "stats": {
+      "mountains": 67,
+      "hills": 81,
+      "flat": 88,
+      "timeTrial": 76,
+      "cobbles": 94,
+      "sprint": 88,
+      "downhill": 88,
+      "stamina": 88,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "embret_svestad_bardseng",
+    "name": "Embret Svestad-Bårdseng",
+    "birthYear": 2002,
+    "team": "ineos_grenadiers",
+    "country": "NOR",
+    "nationality": "Norway",
+    "role": "Classics",
+    "stats": {
+      "mountains": 67,
+      "hills": 88,
+      "flat": 84,
+      "timeTrial": 82,
+      "cobbles": 90,
+      "sprint": 88,
+      "downhill": 94,
+      "stamina": 93,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "ben_swift",
+    "name": "Ben Swift",
+    "birthYear": 1987,
+    "team": "ineos_grenadiers",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 81,
+      "hills": 88,
+      "flat": 90,
+      "timeTrial": 83,
+      "cobbles": 82,
+      "sprint": 79,
+      "downhill": 88,
+      "stamina": 91,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "connor_swift",
+    "name": "Connor Swift",
+    "birthYear": 1995,
+    "team": "ineos_grenadiers",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 98,
+      "hills": 93,
+      "flat": 84,
+      "timeTrial": 97,
+      "cobbles": 81,
+      "sprint": 74,
+      "downhill": 92,
+      "stamina": 98,
+      "recovery": 99
+    }
+  },
+  {
+    "id": "ben_turner",
+    "name": "Ben Turner",
+    "birthYear": 1999,
+    "team": "ineos_grenadiers",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 72,
+      "hills": 77,
+      "flat": 82,
+      "timeTrial": 90,
+      "cobbles": 81,
+      "sprint": 75,
+      "downhill": 82,
+      "stamina": 96,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "samuel_watson",
+    "name": "Samuel Watson",
+    "birthYear": 2001,
+    "team": "ineos_grenadiers",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "Climber",
+    "stats": {
+      "mountains": 93,
+      "hills": 87,
+      "flat": 73,
+      "timeTrial": 80,
+      "cobbles": 67,
+      "sprint": 73,
+      "downhill": 85,
+      "stamina": 94,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "sam_welsford",
+    "name": "Sam Welsford",
+    "birthYear": 1996,
+    "team": "ineos_grenadiers",
+    "country": "AUS",
+    "nationality": "Australia",
+    "role": "Climber",
+    "stats": {
+      "mountains": 90,
+      "hills": 87,
+      "flat": 76,
+      "timeTrial": 75,
+      "cobbles": 73,
+      "sprint": 74,
+      "downhill": 84,
+      "stamina": 91,
+      "recovery": 84
+    }
+  },
+  {
     "id": "tim_merlier",
     "name": "Tim Merlier",
     "birthYear": 1992,
@@ -1197,6 +3157,406 @@
       "downhill": 86,
       "stamina": 88,
       "recovery": 86
+    }
+  },
+  {
+    "id": "ayco_bastiaens",
+    "name": "Ayco Bastiaens",
+    "birthYear": 1996,
+    "team": "soudal_quick_step",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 80,
+      "hills": 87,
+      "flat": 82,
+      "timeTrial": 81,
+      "cobbles": 82,
+      "sprint": 86,
+      "downhill": 83,
+      "stamina": 85,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "steff_cras",
+    "name": "Steff Cras",
+    "birthYear": 1996,
+    "team": "soudal_quick_step",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 76,
+      "hills": 80,
+      "flat": 90,
+      "timeTrial": 98,
+      "cobbles": 82,
+      "sprint": 81,
+      "downhill": 90,
+      "stamina": 92,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "alberto_dainese",
+    "name": "Alberto Dainese",
+    "birthYear": 1998,
+    "team": "soudal_quick_step",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 72,
+      "hills": 82,
+      "flat": 94,
+      "timeTrial": 77,
+      "cobbles": 88,
+      "sprint": 95,
+      "downhill": 83,
+      "stamina": 86,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "gianmarco_garofoli",
+    "name": "Gianmarco Garofoli",
+    "birthYear": 2002,
+    "team": "soudal_quick_step",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 83,
+      "hills": 90,
+      "flat": 83,
+      "timeTrial": 81,
+      "cobbles": 90,
+      "sprint": 89,
+      "downhill": 82,
+      "stamina": 90,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "gil_gelders",
+    "name": "Gil Gelders",
+    "birthYear": 2002,
+    "team": "soudal_quick_step",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Climber",
+    "stats": {
+      "mountains": 96,
+      "hills": 85,
+      "flat": 70,
+      "timeTrial": 77,
+      "cobbles": 67,
+      "sprint": 69,
+      "downhill": 83,
+      "stamina": 90,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "ethan_hayter",
+    "name": "Ethan Hayter",
+    "birthYear": 1998,
+    "team": "soudal_quick_step",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 85,
+      "hills": 90,
+      "flat": 89,
+      "timeTrial": 80,
+      "cobbles": 82,
+      "sprint": 83,
+      "downhill": 82,
+      "stamina": 90,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "yves_lampaert",
+    "name": "Yves Lampaert",
+    "birthYear": 1991,
+    "team": "soudal_quick_step",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Climber",
+    "stats": {
+      "mountains": 93,
+      "hills": 92,
+      "flat": 72,
+      "timeTrial": 78,
+      "cobbles": 73,
+      "sprint": 72,
+      "downhill": 80,
+      "stamina": 88,
+      "recovery": 89
+    }
+  },
+  {
+    "id": "junior_lecerf",
+    "name": "Junior Lecerf",
+    "birthYear": 2002,
+    "team": "soudal_quick_step",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Climber",
+    "stats": {
+      "mountains": 89,
+      "hills": 91,
+      "flat": 71,
+      "timeTrial": 78,
+      "cobbles": 66,
+      "sprint": 72,
+      "downhill": 82,
+      "stamina": 94,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "paul_magnier",
+    "name": "Paul Magnier",
+    "birthYear": 2004,
+    "team": "soudal_quick_step",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 99,
+      "hills": 97,
+      "flat": 80,
+      "timeTrial": 96,
+      "cobbles": 77,
+      "sprint": 80,
+      "downhill": 94,
+      "stamina": 99,
+      "recovery": 97
+    }
+  },
+  {
+    "id": "casper_pedersen",
+    "name": "Casper Pedersen",
+    "birthYear": 1996,
+    "team": "soudal_quick_step",
+    "country": "DEN",
+    "nationality": "Denmark",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 88,
+      "hills": 84,
+      "flat": 90,
+      "timeTrial": 87,
+      "cobbles": 82,
+      "sprint": 79,
+      "downhill": 90,
+      "stamina": 88,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "andrea_raccagni_noviero",
+    "name": "Andrea Raccagni Noviero",
+    "birthYear": 2004,
+    "team": "soudal_quick_step",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 72,
+      "hills": 81,
+      "flat": 99,
+      "timeTrial": 84,
+      "cobbles": 87,
+      "sprint": 99,
+      "downhill": 89,
+      "stamina": 87,
+      "recovery": 91
+    }
+  },
+  {
+    "id": "pepijn_reinderink",
+    "name": "Pepijn Reinderink",
+    "birthYear": 2002,
+    "team": "soudal_quick_step",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Classics",
+    "stats": {
+      "mountains": 73,
+      "hills": 80,
+      "flat": 89,
+      "timeTrial": 78,
+      "cobbles": 91,
+      "sprint": 86,
+      "downhill": 88,
+      "stamina": 90,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "laurenz_rex",
+    "name": "Laurenz Rex",
+    "birthYear": 1999,
+    "team": "soudal_quick_step",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 77,
+      "hills": 98,
+      "flat": 83,
+      "timeTrial": 83,
+      "cobbles": 85,
+      "sprint": 90,
+      "downhill": 87,
+      "stamina": 88,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "martin_svrcek",
+    "name": "Martin Svrček",
+    "birthYear": 2003,
+    "team": "soudal_quick_step",
+    "country": "SVK",
+    "nationality": "Slovakia",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 76,
+      "hills": 92,
+      "flat": 85,
+      "timeTrial": 85,
+      "cobbles": 88,
+      "sprint": 83,
+      "downhill": 87,
+      "stamina": 88,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "fabio_van_den_bossche",
+    "name": "Fabio Van den Bossche",
+    "birthYear": 2000,
+    "team": "soudal_quick_step",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Classics",
+    "stats": {
+      "mountains": 72,
+      "hills": 85,
+      "flat": 84,
+      "timeTrial": 76,
+      "cobbles": 91,
+      "sprint": 90,
+      "downhill": 89,
+      "stamina": 89,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "dries_van_gestel",
+    "name": "Dries Van Gestel",
+    "birthYear": 1994,
+    "team": "soudal_quick_step",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Classics",
+    "stats": {
+      "mountains": 72,
+      "hills": 82,
+      "flat": 88,
+      "timeTrial": 81,
+      "cobbles": 90,
+      "sprint": 91,
+      "downhill": 93,
+      "stamina": 88,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "warre_vangheluwe",
+    "name": "Warre Vangheluwe",
+    "birthYear": 2001,
+    "team": "soudal_quick_step",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 87,
+      "hills": 82,
+      "flat": 86,
+      "timeTrial": 82,
+      "cobbles": 79,
+      "sprint": 82,
+      "downhill": 90,
+      "stamina": 92,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "mauri_vansevenant",
+    "name": "Mauri Vansevenant",
+    "birthYear": 1999,
+    "team": "soudal_quick_step",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Classics",
+    "stats": {
+      "mountains": 74,
+      "hills": 87,
+      "flat": 82,
+      "timeTrial": 81,
+      "cobbles": 90,
+      "sprint": 92,
+      "downhill": 94,
+      "stamina": 88,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "jonathan_vervenne",
+    "name": "Jonathan Vervenne",
+    "birthYear": 2003,
+    "team": "soudal_quick_step",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Climber",
+    "stats": {
+      "mountains": 93,
+      "hills": 90,
+      "flat": 75,
+      "timeTrial": 82,
+      "cobbles": 71,
+      "sprint": 73,
+      "downhill": 83,
+      "stamina": 92,
+      "recovery": 90
+    }
+  },
+  {
+    "id": "filippo_zana",
+    "name": "Filippo Zana",
+    "birthYear": 1999,
+    "team": "soudal_quick_step",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 97,
+      "hills": 96,
+      "flat": 81,
+      "timeTrial": 90,
+      "cobbles": 83,
+      "sprint": 77,
+      "downhill": 97,
+      "stamina": 95,
+      "recovery": 95
     }
   },
   {
@@ -1400,6 +3760,426 @@
     }
   },
   {
+    "id": "filippo_agostinacchio",
+    "name": "Filippo Agostinacchio",
+    "birthYear": 2003,
+    "team": "ef_education_easypost",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 76,
+      "hills": 96,
+      "flat": 83,
+      "timeTrial": 81,
+      "cobbles": 92,
+      "sprint": 84,
+      "downhill": 88,
+      "stamina": 90,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "mattia_agostinacchio",
+    "name": "Mattia Agostinacchio",
+    "birthYear": 2007,
+    "team": "ef_education_easypost",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 80,
+      "hills": 82,
+      "flat": 89,
+      "timeTrial": 86,
+      "cobbles": 84,
+      "sprint": 86,
+      "downhill": 85,
+      "stamina": 89,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "vincenzo_albanese",
+    "name": "Vincenzo Albanese",
+    "birthYear": 1996,
+    "team": "ef_education_easypost",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 99,
+      "hills": 92,
+      "flat": 86,
+      "timeTrial": 97,
+      "cobbles": 83,
+      "sprint": 76,
+      "downhill": 90,
+      "stamina": 94,
+      "recovery": 92
+    }
+  },
+  {
+    "id": "samuele_battistella",
+    "name": "Samuele Battistella",
+    "birthYear": 1998,
+    "team": "ef_education_easypost",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 77,
+      "hills": 80,
+      "flat": 94,
+      "timeTrial": 76,
+      "cobbles": 82,
+      "sprint": 95,
+      "downhill": 87,
+      "stamina": 84,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "markel_beloki",
+    "name": "Markel Beloki",
+    "birthYear": 2005,
+    "team": "ef_education_easypost",
+    "country": "ESP",
+    "nationality": "Spain",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 74,
+      "hills": 82,
+      "flat": 85,
+      "timeTrial": 97,
+      "cobbles": 77,
+      "sprint": 78,
+      "downhill": 84,
+      "stamina": 89,
+      "recovery": 80
+    }
+  },
+  {
+    "id": "noah_hobbs",
+    "name": "Noah Hobbs",
+    "birthYear": 2004,
+    "team": "ef_education_easypost",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "Climber",
+    "stats": {
+      "mountains": 93,
+      "hills": 91,
+      "flat": 71,
+      "timeTrial": 79,
+      "cobbles": 68,
+      "sprint": 71,
+      "downhill": 83,
+      "stamina": 91,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "mikkel_fr_lich_honore",
+    "name": "Mikkel Frølich Honoré",
+    "birthYear": 1997,
+    "team": "ef_education_easypost",
+    "country": "DEN",
+    "nationality": "Denmark",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 82,
+      "hills": 90,
+      "flat": 82,
+      "timeTrial": 80,
+      "cobbles": 89,
+      "sprint": 90,
+      "downhill": 82,
+      "stamina": 87,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "luke_lamperti",
+    "name": "Luke Lamperti",
+    "birthYear": 2002,
+    "team": "ef_education_easypost",
+    "country": "USA",
+    "nationality": "United States",
+    "role": "Classics",
+    "stats": {
+      "mountains": 69,
+      "hills": 87,
+      "flat": 88,
+      "timeTrial": 78,
+      "cobbles": 95,
+      "sprint": 88,
+      "downhill": 94,
+      "stamina": 92,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "michael_leonard",
+    "name": "Michael Leonard",
+    "birthYear": 2004,
+    "team": "ef_education_easypost",
+    "country": "CAN",
+    "nationality": "Canada",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 70,
+      "hills": 76,
+      "flat": 84,
+      "timeTrial": 95,
+      "cobbles": 79,
+      "sprint": 76,
+      "downhill": 84,
+      "stamina": 93,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "alastair_mackellar",
+    "name": "Alastair Mackellar",
+    "birthYear": 2002,
+    "team": "ef_education_easypost",
+    "country": "AUS",
+    "nationality": "Australia",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 79,
+      "hills": 90,
+      "flat": 86,
+      "timeTrial": 85,
+      "cobbles": 91,
+      "sprint": 90,
+      "downhill": 87,
+      "stamina": 89,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "madis_mihkels",
+    "name": "Madis Mihkels",
+    "birthYear": 2003,
+    "team": "ef_education_easypost",
+    "country": "EST",
+    "nationality": "Estonia",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 77,
+      "hills": 97,
+      "flat": 81,
+      "timeTrial": 86,
+      "cobbles": 92,
+      "sprint": 87,
+      "downhill": 82,
+      "stamina": 83,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "lukas_nerurkar",
+    "name": "Lukas Nerurkar",
+    "birthYear": 2003,
+    "team": "ef_education_easypost",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 86,
+      "hills": 89,
+      "flat": 87,
+      "timeTrial": 82,
+      "cobbles": 84,
+      "sprint": 84,
+      "downhill": 89,
+      "stamina": 85,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "darren_rafferty",
+    "name": "Darren Rafferty",
+    "birthYear": 2003,
+    "team": "ef_education_easypost",
+    "country": "IRL",
+    "nationality": "Ireland",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 99,
+      "hills": 97,
+      "flat": 81,
+      "timeTrial": 90,
+      "cobbles": 81,
+      "sprint": 75,
+      "downhill": 95,
+      "stamina": 99,
+      "recovery": 92
+    }
+  },
+  {
+    "id": "juan_felipe_rodriguez",
+    "name": "Juan Felipe Rodríguez",
+    "birthYear": 2003,
+    "team": "ef_education_easypost",
+    "country": "COL",
+    "nationality": "Colombia",
+    "role": "Climber",
+    "stats": {
+      "mountains": 95,
+      "hills": 91,
+      "flat": 78,
+      "timeTrial": 82,
+      "cobbles": 73,
+      "sprint": 73,
+      "downhill": 81,
+      "stamina": 91,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "archie_ryan",
+    "name": "Archie Ryan",
+    "birthYear": 2001,
+    "team": "ef_education_easypost",
+    "country": "IRL",
+    "nationality": "Ireland",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 75,
+      "hills": 81,
+      "flat": 99,
+      "timeTrial": 82,
+      "cobbles": 87,
+      "sprint": 99,
+      "downhill": 88,
+      "stamina": 87,
+      "recovery": 90
+    }
+  },
+  {
+    "id": "matthias_schwarzbacher",
+    "name": "Matthias Schwarzbacher",
+    "birthYear": 2005,
+    "team": "ef_education_easypost",
+    "country": "SVK",
+    "nationality": "Slovakia",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 75,
+      "hills": 77,
+      "flat": 85,
+      "timeTrial": 93,
+      "cobbles": 83,
+      "sprint": 75,
+      "downhill": 85,
+      "stamina": 93,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "james_shaw",
+    "name": "James Shaw",
+    "birthYear": 1996,
+    "team": "ef_education_easypost",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 73,
+      "hills": 84,
+      "flat": 86,
+      "timeTrial": 93,
+      "cobbles": 84,
+      "sprint": 77,
+      "downhill": 84,
+      "stamina": 93,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "colby_simmons",
+    "name": "Colby Simmons",
+    "birthYear": 2003,
+    "team": "ef_education_easypost",
+    "country": "USA",
+    "nationality": "United States",
+    "role": "Climber",
+    "stats": {
+      "mountains": 96,
+      "hills": 85,
+      "flat": 75,
+      "timeTrial": 76,
+      "cobbles": 66,
+      "sprint": 68,
+      "downhill": 81,
+      "stamina": 96,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "harry_sweeny",
+    "name": "Harry Sweeny",
+    "birthYear": 1998,
+    "team": "ef_education_easypost",
+    "country": "AUS",
+    "nationality": "Australia",
+    "role": "Classics",
+    "stats": {
+      "mountains": 70,
+      "hills": 82,
+      "flat": 86,
+      "timeTrial": 78,
+      "cobbles": 91,
+      "sprint": 88,
+      "downhill": 89,
+      "stamina": 91,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "marijn_van_den_berg",
+    "name": "Marijn van den Berg",
+    "birthYear": 1999,
+    "team": "ef_education_easypost",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 74,
+      "hills": 81,
+      "flat": 99,
+      "timeTrial": 79,
+      "cobbles": 88,
+      "sprint": 99,
+      "downhill": 86,
+      "stamina": 84,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "jardi_christiaan_van_der_lee",
+    "name": "Jardi Christiaan van der Lee",
+    "birthYear": 2001,
+    "team": "ef_education_easypost",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Classics",
+    "stats": {
+      "mountains": 67,
+      "hills": 84,
+      "flat": 84,
+      "timeTrial": 82,
+      "cobbles": 91,
+      "sprint": 91,
+      "downhill": 86,
+      "stamina": 90,
+      "recovery": 85
+    }
+  },
+  {
     "id": "paul_seixas",
     "name": "Paul Seixas",
     "birthYear": 2006,
@@ -1597,6 +4377,386 @@
       "downhill": 91,
       "stamina": 95,
       "recovery": 89
+    }
+  },
+  {
+    "id": "tobias_lund_andresen",
+    "name": "Tobias Lund Andresen",
+    "birthYear": 2002,
+    "team": "decathlon_cma_cgm",
+    "country": "DEN",
+    "nationality": "Denmark",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 87,
+      "hills": 88,
+      "flat": 84,
+      "timeTrial": 87,
+      "cobbles": 81,
+      "sprint": 85,
+      "downhill": 90,
+      "stamina": 91,
+      "recovery": 90
+    }
+  },
+  {
+    "id": "leo_bisiaux",
+    "name": "Léo Bisiaux",
+    "birthYear": 2005,
+    "team": "decathlon_cma_cgm",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Climber",
+    "stats": {
+      "mountains": 92,
+      "hills": 90,
+      "flat": 76,
+      "timeTrial": 76,
+      "cobbles": 66,
+      "sprint": 69,
+      "downhill": 81,
+      "stamina": 91,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "oscar_chamberlain",
+    "name": "Oscar Chamberlain",
+    "birthYear": 2005,
+    "team": "decathlon_cma_cgm",
+    "country": "AUS",
+    "nationality": "Australia",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 99,
+      "hills": 95,
+      "flat": 84,
+      "timeTrial": 93,
+      "cobbles": 81,
+      "sprint": 80,
+      "downhill": 97,
+      "stamina": 95,
+      "recovery": 96
+    }
+  },
+  {
+    "id": "sander_de_pestel",
+    "name": "Sander De Pestel",
+    "birthYear": 1998,
+    "team": "decathlon_cma_cgm",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 82,
+      "hills": 86,
+      "flat": 87,
+      "timeTrial": 85,
+      "cobbles": 84,
+      "sprint": 80,
+      "downhill": 87,
+      "stamina": 92,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "stan_dewulf",
+    "name": "Stan Dewulf",
+    "birthYear": 1997,
+    "team": "decathlon_cma_cgm",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Climber",
+    "stats": {
+      "mountains": 93,
+      "hills": 88,
+      "flat": 76,
+      "timeTrial": 78,
+      "cobbles": 72,
+      "sprint": 71,
+      "downhill": 88,
+      "stamina": 95,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "pierre_gautherat",
+    "name": "Pierre Gautherat",
+    "birthYear": 2003,
+    "team": "decathlon_cma_cgm",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Climber",
+    "stats": {
+      "mountains": 89,
+      "hills": 87,
+      "flat": 72,
+      "timeTrial": 75,
+      "cobbles": 72,
+      "sprint": 68,
+      "downhill": 81,
+      "stamina": 90,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "robbe_ghys",
+    "name": "Robbe Ghys",
+    "birthYear": 1997,
+    "team": "decathlon_cma_cgm",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Classics",
+    "stats": {
+      "mountains": 67,
+      "hills": 85,
+      "flat": 89,
+      "timeTrial": 83,
+      "cobbles": 92,
+      "sprint": 84,
+      "downhill": 92,
+      "stamina": 92,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "tord_gudmestad",
+    "name": "Tord Gudmestad",
+    "birthYear": 2001,
+    "team": "decathlon_cma_cgm",
+    "country": "NOR",
+    "nationality": "Norway",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 87,
+      "hills": 87,
+      "flat": 84,
+      "timeTrial": 88,
+      "cobbles": 83,
+      "sprint": 86,
+      "downhill": 85,
+      "stamina": 86,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "noa_isidore",
+    "name": "Noa Isidore",
+    "birthYear": 2004,
+    "team": "decathlon_cma_cgm",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 69,
+      "hills": 83,
+      "flat": 82,
+      "timeTrial": 91,
+      "cobbles": 80,
+      "sprint": 82,
+      "downhill": 86,
+      "stamina": 88,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "emilien_jacquelin",
+    "name": "Émilien Jacquelin",
+    "birthYear": 1995,
+    "team": "decathlon_cma_cgm",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Classics",
+    "stats": {
+      "mountains": 68,
+      "hills": 83,
+      "flat": 90,
+      "timeTrial": 84,
+      "cobbles": 95,
+      "sprint": 91,
+      "downhill": 86,
+      "stamina": 86,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "antoine_l_hote",
+    "name": "Antoine L'Hote",
+    "birthYear": 2005,
+    "team": "decathlon_cma_cgm",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 70,
+      "hills": 79,
+      "flat": 86,
+      "timeTrial": 95,
+      "cobbles": 76,
+      "sprint": 78,
+      "downhill": 88,
+      "stamina": 88,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "jordan_labrosse",
+    "name": "Jordan Labrosse",
+    "birthYear": 2002,
+    "team": "decathlon_cma_cgm",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 82,
+      "hills": 89,
+      "flat": 90,
+      "timeTrial": 88,
+      "cobbles": 86,
+      "sprint": 80,
+      "downhill": 90,
+      "stamina": 84,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "paul_lapeira",
+    "name": "Paul Lapeira",
+    "birthYear": 2000,
+    "team": "decathlon_cma_cgm",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Classics",
+    "stats": {
+      "mountains": 73,
+      "hills": 81,
+      "flat": 85,
+      "timeTrial": 79,
+      "cobbles": 96,
+      "sprint": 90,
+      "downhill": 92,
+      "stamina": 89,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "gregor_muhlberger",
+    "name": "Gregor Mühlberger",
+    "birthYear": 1994,
+    "team": "decathlon_cma_cgm",
+    "country": "AUT",
+    "nationality": "Austria",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 81,
+      "hills": 93,
+      "flat": 78,
+      "timeTrial": 80,
+      "cobbles": 90,
+      "sprint": 82,
+      "downhill": 88,
+      "stamina": 88,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "oliver_naesen",
+    "name": "Oliver Naesen",
+    "birthYear": 1990,
+    "team": "decathlon_cma_cgm",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Climber",
+    "stats": {
+      "mountains": 92,
+      "hills": 91,
+      "flat": 76,
+      "timeTrial": 79,
+      "cobbles": 68,
+      "sprint": 69,
+      "downhill": 88,
+      "stamina": 91,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "rasmus_s_jberg_pedersen",
+    "name": "Rasmus Søjberg Pedersen",
+    "birthYear": 2002,
+    "team": "decathlon_cma_cgm",
+    "country": "DEN",
+    "nationality": "Denmark",
+    "role": "Climber",
+    "stats": {
+      "mountains": 90,
+      "hills": 91,
+      "flat": 75,
+      "timeTrial": 82,
+      "cobbles": 73,
+      "sprint": 71,
+      "downhill": 83,
+      "stamina": 93,
+      "recovery": 89
+    }
+  },
+  {
+    "id": "gianluca_pollefliet",
+    "name": "Gianluca Pollefliet",
+    "birthYear": 2002,
+    "team": "decathlon_cma_cgm",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Classics",
+    "stats": {
+      "mountains": 69,
+      "hills": 80,
+      "flat": 88,
+      "timeTrial": 78,
+      "cobbles": 93,
+      "sprint": 91,
+      "downhill": 87,
+      "stamina": 93,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "callum_scotson",
+    "name": "Callum Scotson",
+    "birthYear": 1996,
+    "team": "decathlon_cma_cgm",
+    "country": "AUS",
+    "nationality": "Australia",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 99,
+      "hills": 99,
+      "flat": 85,
+      "timeTrial": 95,
+      "cobbles": 84,
+      "sprint": 78,
+      "downhill": 94,
+      "stamina": 95,
+      "recovery": 92
+    }
+  },
+  {
+    "id": "johannes_staune_mittet",
+    "name": "Johannes Staune-Mittet",
+    "birthYear": 2002,
+    "team": "decathlon_cma_cgm",
+    "country": "NOR",
+    "nationality": "Norway",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 82,
+      "hills": 97,
+      "flat": 84,
+      "timeTrial": 82,
+      "cobbles": 89,
+      "sprint": 88,
+      "downhill": 85,
+      "stamina": 89,
+      "recovery": 80
     }
   },
   {
@@ -1800,6 +4960,386 @@
     }
   },
   {
+    "id": "cyril_barthe",
+    "name": "Cyril Barthe",
+    "birthYear": 1996,
+    "team": "groupama_fdj_united",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 76,
+      "hills": 86,
+      "flat": 95,
+      "timeTrial": 83,
+      "cobbles": 82,
+      "sprint": 96,
+      "downhill": 89,
+      "stamina": 86,
+      "recovery": 90
+    }
+  },
+  {
+    "id": "lewis_bower",
+    "name": "Lewis Bower",
+    "birthYear": 2004,
+    "team": "groupama_fdj_united",
+    "country": "NZL",
+    "nationality": "New Zealand",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 94,
+      "hills": 96,
+      "flat": 82,
+      "timeTrial": 91,
+      "cobbles": 80,
+      "sprint": 76,
+      "downhill": 97,
+      "stamina": 99,
+      "recovery": 94
+    }
+  },
+  {
+    "id": "maxime_decomble",
+    "name": "Maxime Decomble",
+    "birthYear": 2005,
+    "team": "groupama_fdj_united",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 99,
+      "hills": 96,
+      "flat": 84,
+      "timeTrial": 98,
+      "cobbles": 79,
+      "sprint": 74,
+      "downhill": 98,
+      "stamina": 94,
+      "recovery": 96
+    }
+  },
+  {
+    "id": "tom_donnenwirth",
+    "name": "Tom Donnenwirth",
+    "birthYear": 1998,
+    "team": "groupama_fdj_united",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Climber",
+    "stats": {
+      "mountains": 89,
+      "hills": 90,
+      "flat": 71,
+      "timeTrial": 77,
+      "cobbles": 69,
+      "sprint": 71,
+      "downhill": 86,
+      "stamina": 94,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "titouan_fontaine",
+    "name": "Titouan Fontaine",
+    "birthYear": 2005,
+    "team": "groupama_fdj_united",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 74,
+      "hills": 76,
+      "flat": 89,
+      "timeTrial": 93,
+      "cobbles": 81,
+      "sprint": 78,
+      "downhill": 82,
+      "stamina": 96,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "kevin_geniets",
+    "name": "Kevin Geniets",
+    "birthYear": 1997,
+    "team": "groupama_fdj_united",
+    "country": "LUX",
+    "nationality": "Luxembourg",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 73,
+      "hills": 81,
+      "flat": 84,
+      "timeTrial": 96,
+      "cobbles": 82,
+      "sprint": 78,
+      "downhill": 82,
+      "stamina": 92,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "thibaud_gruel",
+    "name": "Thibaud Gruel",
+    "birthYear": 2004,
+    "team": "groupama_fdj_united",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Classics",
+    "stats": {
+      "mountains": 72,
+      "hills": 85,
+      "flat": 89,
+      "timeTrial": 81,
+      "cobbles": 92,
+      "sprint": 86,
+      "downhill": 89,
+      "stamina": 92,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "axel_huens",
+    "name": "Axel Huens",
+    "birthYear": 2001,
+    "team": "groupama_fdj_united",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 99,
+      "hills": 92,
+      "flat": 83,
+      "timeTrial": 96,
+      "cobbles": 79,
+      "sprint": 76,
+      "downhill": 96,
+      "stamina": 95,
+      "recovery": 93
+    }
+  },
+  {
+    "id": "johan_jacobs",
+    "name": "Johan Jacobs",
+    "birthYear": 1997,
+    "team": "groupama_fdj_united",
+    "country": "SUI",
+    "nationality": "Switzerland",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 77,
+      "hills": 79,
+      "flat": 98,
+      "timeTrial": 78,
+      "cobbles": 81,
+      "sprint": 97,
+      "downhill": 83,
+      "stamina": 87,
+      "recovery": 90
+    }
+  },
+  {
+    "id": "josh_kench",
+    "name": "Josh Kench",
+    "birthYear": 2001,
+    "team": "groupama_fdj_united",
+    "country": "NZL",
+    "nationality": "New Zealand",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 97,
+      "hills": 96,
+      "flat": 84,
+      "timeTrial": 95,
+      "cobbles": 84,
+      "sprint": 80,
+      "downhill": 98,
+      "stamina": 99,
+      "recovery": 92
+    }
+  },
+  {
+    "id": "olivier_le_gac",
+    "name": "Olivier Le Gac",
+    "birthYear": 1993,
+    "team": "groupama_fdj_united",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 69,
+      "hills": 78,
+      "flat": 83,
+      "timeTrial": 94,
+      "cobbles": 77,
+      "sprint": 81,
+      "downhill": 89,
+      "stamina": 95,
+      "recovery": 80
+    }
+  },
+  {
+    "id": "valentin_madouas",
+    "name": "Valentin Madouas",
+    "birthYear": 1996,
+    "team": "groupama_fdj_united",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Classics",
+    "stats": {
+      "mountains": 69,
+      "hills": 83,
+      "flat": 89,
+      "timeTrial": 80,
+      "cobbles": 98,
+      "sprint": 86,
+      "downhill": 94,
+      "stamina": 93,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "matteo_milan",
+    "name": "Matteo Milan",
+    "birthYear": 2003,
+    "team": "groupama_fdj_united",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 78,
+      "hills": 80,
+      "flat": 99,
+      "timeTrial": 83,
+      "cobbles": 86,
+      "sprint": 98,
+      "downhill": 85,
+      "stamina": 88,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "rudy_molard",
+    "name": "Rudy Molard",
+    "birthYear": 1989,
+    "team": "groupama_fdj_united",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Climber",
+    "stats": {
+      "mountains": 91,
+      "hills": 88,
+      "flat": 78,
+      "timeTrial": 79,
+      "cobbles": 69,
+      "sprint": 76,
+      "downhill": 81,
+      "stamina": 91,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "enzo_paleni",
+    "name": "Enzo Paleni",
+    "birthYear": 2002,
+    "team": "groupama_fdj_united",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 84,
+      "hills": 94,
+      "flat": 80,
+      "timeTrial": 85,
+      "cobbles": 89,
+      "sprint": 84,
+      "downhill": 85,
+      "stamina": 90,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "paul_penhoet",
+    "name": "Paul Penhoët",
+    "birthYear": 2001,
+    "team": "groupama_fdj_united",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 69,
+      "hills": 76,
+      "flat": 89,
+      "timeTrial": 92,
+      "cobbles": 80,
+      "sprint": 82,
+      "downhill": 82,
+      "stamina": 89,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "remy_rochas",
+    "name": "Rémy Rochas",
+    "birthYear": 1996,
+    "team": "groupama_fdj_united",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 78,
+      "hills": 92,
+      "flat": 83,
+      "timeTrial": 84,
+      "cobbles": 91,
+      "sprint": 83,
+      "downhill": 83,
+      "stamina": 88,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "brieuc_rolland",
+    "name": "Brieuc Rolland",
+    "birthYear": 2003,
+    "team": "groupama_fdj_united",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 83,
+      "hills": 97,
+      "flat": 80,
+      "timeTrial": 84,
+      "cobbles": 89,
+      "sprint": 87,
+      "downhill": 86,
+      "stamina": 90,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "bastien_tronchon",
+    "name": "Bastien Tronchon",
+    "birthYear": 2002,
+    "team": "groupama_fdj_united",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Classics",
+    "stats": {
+      "mountains": 71,
+      "hills": 82,
+      "flat": 84,
+      "timeTrial": 83,
+      "cobbles": 96,
+      "sprint": 85,
+      "downhill": 90,
+      "stamina": 93,
+      "recovery": 81
+    }
+  },
+  {
     "id": "cian_uijtdebroeks",
     "name": "Cian Uijtdebroeks",
     "birthYear": 2003,
@@ -1997,6 +5537,366 @@
       "downhill": 90,
       "stamina": 97,
       "recovery": 94
+    }
+  },
+  {
+    "id": "roger_adria",
+    "name": "Roger Adrià",
+    "birthYear": 1998,
+    "team": "movistar_team",
+    "country": "ESP",
+    "nationality": "Spain",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 75,
+      "hills": 84,
+      "flat": 98,
+      "timeTrial": 78,
+      "cobbles": 81,
+      "sprint": 99,
+      "downhill": 86,
+      "stamina": 86,
+      "recovery": 91
+    }
+  },
+  {
+    "id": "jorge_arcas",
+    "name": "Jorge Arcas",
+    "birthYear": 1992,
+    "team": "movistar_team",
+    "country": "ESP",
+    "nationality": "Spain",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 77,
+      "hills": 80,
+      "flat": 99,
+      "timeTrial": 79,
+      "cobbles": 83,
+      "sprint": 96,
+      "downhill": 89,
+      "stamina": 89,
+      "recovery": 89
+    }
+  },
+  {
+    "id": "orluis_aular",
+    "name": "Orluis Aular",
+    "birthYear": 1996,
+    "team": "movistar_team",
+    "country": "VEN",
+    "nationality": "Venezuela",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 78,
+      "hills": 92,
+      "flat": 86,
+      "timeTrial": 80,
+      "cobbles": 89,
+      "sprint": 83,
+      "downhill": 85,
+      "stamina": 89,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "jon_barrenetxea",
+    "name": "Jon Barrenetxea",
+    "birthYear": 2000,
+    "team": "movistar_team",
+    "country": "ESP",
+    "nationality": "Spain",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 80,
+      "hills": 91,
+      "flat": 85,
+      "timeTrial": 85,
+      "cobbles": 90,
+      "sprint": 87,
+      "downhill": 88,
+      "stamina": 82,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "carlos_canal",
+    "name": "Carlos Canal",
+    "birthYear": 2001,
+    "team": "movistar_team",
+    "country": "ESP",
+    "nationality": "Spain",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 77,
+      "hills": 78,
+      "flat": 99,
+      "timeTrial": 81,
+      "cobbles": 86,
+      "sprint": 99,
+      "downhill": 86,
+      "stamina": 90,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "davide_formolo",
+    "name": "Davide Formolo",
+    "birthYear": 1992,
+    "team": "movistar_team",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 68,
+      "hills": 79,
+      "flat": 82,
+      "timeTrial": 91,
+      "cobbles": 80,
+      "sprint": 79,
+      "downhill": 84,
+      "stamina": 92,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "ivan_garcia_cortina",
+    "name": "Iván García Cortina",
+    "birthYear": 1995,
+    "team": "movistar_team",
+    "country": "ESP",
+    "nationality": "Spain",
+    "role": "Climber",
+    "stats": {
+      "mountains": 93,
+      "hills": 92,
+      "flat": 74,
+      "timeTrial": 80,
+      "cobbles": 74,
+      "sprint": 69,
+      "downhill": 80,
+      "stamina": 95,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "juan_pedro_lopez",
+    "name": "Juan Pedro López",
+    "birthYear": 1997,
+    "team": "movistar_team",
+    "country": "ESP",
+    "nationality": "Spain",
+    "role": "Classics",
+    "stats": {
+      "mountains": 68,
+      "hills": 86,
+      "flat": 82,
+      "timeTrial": 77,
+      "cobbles": 91,
+      "sprint": 86,
+      "downhill": 91,
+      "stamina": 86,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "filip_maciejuk",
+    "name": "Filip Maciejuk",
+    "birthYear": 1999,
+    "team": "movistar_team",
+    "country": "POL",
+    "nationality": "Poland",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 73,
+      "hills": 82,
+      "flat": 98,
+      "timeTrial": 81,
+      "cobbles": 84,
+      "sprint": 99,
+      "downhill": 87,
+      "stamina": 85,
+      "recovery": 90
+    }
+  },
+  {
+    "id": "lorenzo_milesi",
+    "name": "Lorenzo Milesi",
+    "birthYear": 2002,
+    "team": "movistar_team",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Classics",
+    "stats": {
+      "mountains": 69,
+      "hills": 80,
+      "flat": 88,
+      "timeTrial": 77,
+      "cobbles": 94,
+      "sprint": 90,
+      "downhill": 90,
+      "stamina": 86,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "manlio_moro",
+    "name": "Manlio Moro",
+    "birthYear": 2002,
+    "team": "movistar_team",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Classics",
+    "stats": {
+      "mountains": 69,
+      "hills": 85,
+      "flat": 82,
+      "timeTrial": 80,
+      "cobbles": 93,
+      "sprint": 89,
+      "downhill": 90,
+      "stamina": 89,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "pavel_novak",
+    "name": "Pavel Novák",
+    "birthYear": 2004,
+    "team": "movistar_team",
+    "country": "CZE",
+    "nationality": "Czech Republic",
+    "role": "Classics",
+    "stats": {
+      "mountains": 68,
+      "hills": 86,
+      "flat": 89,
+      "timeTrial": 78,
+      "cobbles": 90,
+      "sprint": 91,
+      "downhill": 91,
+      "stamina": 86,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "diego_pescador",
+    "name": "Diego Pescador",
+    "birthYear": 2004,
+    "team": "movistar_team",
+    "country": "COL",
+    "nationality": "Colombia",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 76,
+      "hills": 82,
+      "flat": 86,
+      "timeTrial": 96,
+      "cobbles": 78,
+      "sprint": 77,
+      "downhill": 83,
+      "stamina": 93,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "ivan_romeo",
+    "name": "Iván Romeo",
+    "birthYear": 2003,
+    "team": "movistar_team",
+    "country": "ESP",
+    "nationality": "Spain",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 75,
+      "hills": 85,
+      "flat": 96,
+      "timeTrial": 84,
+      "cobbles": 83,
+      "sprint": 99,
+      "downhill": 84,
+      "stamina": 85,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "pelayo_sanchez",
+    "name": "Pelayo Sánchez",
+    "birthYear": 2000,
+    "team": "movistar_team",
+    "country": "ESP",
+    "nationality": "Spain",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 86,
+      "hills": 89,
+      "flat": 87,
+      "timeTrial": 83,
+      "cobbles": 83,
+      "sprint": 85,
+      "downhill": 87,
+      "stamina": 84,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "gonzalo_serrano",
+    "name": "Gonzalo Serrano",
+    "birthYear": 1994,
+    "team": "movistar_team",
+    "country": "ESP",
+    "nationality": "Spain",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 99,
+      "hills": 93,
+      "flat": 83,
+      "timeTrial": 91,
+      "cobbles": 81,
+      "sprint": 76,
+      "downhill": 95,
+      "stamina": 95,
+      "recovery": 97
+    }
+  },
+  {
+    "id": "natnael_tesfatsion",
+    "name": "Natnael Tesfatsion",
+    "birthYear": 1999,
+    "team": "movistar_team",
+    "country": "ERI",
+    "nationality": "Eritrea",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 70,
+      "hills": 81,
+      "flat": 84,
+      "timeTrial": 98,
+      "cobbles": 76,
+      "sprint": 80,
+      "downhill": 88,
+      "stamina": 94,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "albert_torres",
+    "name": "Albert Torres",
+    "birthYear": 1990,
+    "team": "movistar_team",
+    "country": "ESP",
+    "nationality": "Spain",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 72,
+      "hills": 84,
+      "flat": 96,
+      "timeTrial": 84,
+      "cobbles": 86,
+      "sprint": 99,
+      "downhill": 86,
+      "stamina": 84,
+      "recovery": 85
     }
   },
   {
@@ -2200,6 +6100,366 @@
     }
   },
   {
+    "id": "nikias_arndt",
+    "name": "Nikias Arndt",
+    "birthYear": 1991,
+    "team": "bahrain_victorious",
+    "country": "GER",
+    "nationality": "Germany",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 72,
+      "hills": 77,
+      "flat": 90,
+      "timeTrial": 91,
+      "cobbles": 82,
+      "sprint": 82,
+      "downhill": 84,
+      "stamina": 91,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "alessandro_borgo",
+    "name": "Alessandro Borgo",
+    "birthYear": 2005,
+    "team": "bahrain_victorious",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 76,
+      "hills": 78,
+      "flat": 99,
+      "timeTrial": 76,
+      "cobbles": 83,
+      "sprint": 98,
+      "downhill": 87,
+      "stamina": 90,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "alberto_bruttomesso",
+    "name": "Alberto Bruttomesso",
+    "birthYear": 2003,
+    "team": "bahrain_victorious",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 99,
+      "hills": 91,
+      "flat": 84,
+      "timeTrial": 90,
+      "cobbles": 84,
+      "sprint": 74,
+      "downhill": 98,
+      "stamina": 94,
+      "recovery": 94
+    }
+  },
+  {
+    "id": "roman_ermakov",
+    "name": "Roman Ermakov",
+    "birthYear": 2004,
+    "team": "bahrain_victorious",
+    "country": "SLO",
+    "nationality": "Slovenia",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 74,
+      "hills": 85,
+      "flat": 94,
+      "timeTrial": 79,
+      "cobbles": 86,
+      "sprint": 98,
+      "downhill": 86,
+      "stamina": 89,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "zak_erzen",
+    "name": "Žak Eržen",
+    "birthYear": 2005,
+    "team": "bahrain_victorious",
+    "country": "SLO",
+    "nationality": "Slovenia",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 76,
+      "hills": 79,
+      "flat": 85,
+      "timeTrial": 93,
+      "cobbles": 80,
+      "sprint": 82,
+      "downhill": 83,
+      "stamina": 90,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "afonso_eulalio",
+    "name": "Afonso Eulálio",
+    "birthYear": 2001,
+    "team": "bahrain_victorious",
+    "country": "POR",
+    "nationality": "Portugal",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 86,
+      "hills": 83,
+      "flat": 90,
+      "timeTrial": 84,
+      "cobbles": 83,
+      "sprint": 81,
+      "downhill": 87,
+      "stamina": 87,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "matevz_govekar",
+    "name": "Matevž Govekar",
+    "birthYear": 2000,
+    "team": "bahrain_victorious",
+    "country": "SLO",
+    "nationality": "Slovenia",
+    "role": "Climber",
+    "stats": {
+      "mountains": 89,
+      "hills": 89,
+      "flat": 78,
+      "timeTrial": 76,
+      "cobbles": 70,
+      "sprint": 71,
+      "downhill": 81,
+      "stamina": 89,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "rainer_kepplinger",
+    "name": "Rainer Kepplinger",
+    "birthYear": 1997,
+    "team": "bahrain_victorious",
+    "country": "AUT",
+    "nationality": "Austria",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 74,
+      "hills": 77,
+      "flat": 88,
+      "timeTrial": 98,
+      "cobbles": 83,
+      "sprint": 74,
+      "downhill": 88,
+      "stamina": 94,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "fran_miholjevic",
+    "name": "Fran Miholjević",
+    "birthYear": 2002,
+    "team": "bahrain_victorious",
+    "country": "CRO",
+    "nationality": "Croatia",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 81,
+      "hills": 93,
+      "flat": 78,
+      "timeTrial": 79,
+      "cobbles": 91,
+      "sprint": 85,
+      "downhill": 88,
+      "stamina": 88,
+      "recovery": 80
+    }
+  },
+  {
+    "id": "pau_miquel",
+    "name": "Pau Miquel",
+    "birthYear": 2000,
+    "team": "bahrain_victorious",
+    "country": "ESP",
+    "nationality": "Spain",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 75,
+      "hills": 79,
+      "flat": 96,
+      "timeTrial": 81,
+      "cobbles": 80,
+      "sprint": 99,
+      "downhill": 84,
+      "stamina": 85,
+      "recovery": 89
+    }
+  },
+  {
+    "id": "jakob_omrzel",
+    "name": "Jakob Omrzel",
+    "birthYear": 2006,
+    "team": "bahrain_victorious",
+    "country": "SLO",
+    "nationality": "Slovenia",
+    "role": "Classics",
+    "stats": {
+      "mountains": 72,
+      "hills": 86,
+      "flat": 83,
+      "timeTrial": 77,
+      "cobbles": 97,
+      "sprint": 86,
+      "downhill": 86,
+      "stamina": 87,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "mathijs_paasschens",
+    "name": "Mathijs Paasschens",
+    "birthYear": 1996,
+    "team": "bahrain_victorious",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Classics",
+    "stats": {
+      "mountains": 68,
+      "hills": 85,
+      "flat": 87,
+      "timeTrial": 80,
+      "cobbles": 92,
+      "sprint": 87,
+      "downhill": 86,
+      "stamina": 91,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "alec_segaert",
+    "name": "Alec Segaert",
+    "birthYear": 2003,
+    "team": "bahrain_victorious",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 76,
+      "hills": 79,
+      "flat": 83,
+      "timeTrial": 92,
+      "cobbles": 77,
+      "sprint": 77,
+      "downhill": 87,
+      "stamina": 92,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "daniel_skerl",
+    "name": "Daniel Skerl",
+    "birthYear": 2003,
+    "team": "bahrain_victorious",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 71,
+      "hills": 82,
+      "flat": 83,
+      "timeTrial": 91,
+      "cobbles": 80,
+      "sprint": 77,
+      "downhill": 86,
+      "stamina": 88,
+      "recovery": 80
+    }
+  },
+  {
+    "id": "oliver_stockwell",
+    "name": "Oliver Stockwell",
+    "birthYear": 2002,
+    "team": "bahrain_victorious",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "Classics",
+    "stats": {
+      "mountains": 73,
+      "hills": 87,
+      "flat": 89,
+      "timeTrial": 84,
+      "cobbles": 94,
+      "sprint": 85,
+      "downhill": 91,
+      "stamina": 88,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "attila_valter",
+    "name": "Attila Valter",
+    "birthYear": 1998,
+    "team": "bahrain_victorious",
+    "country": "HUN",
+    "nationality": "Hungary",
+    "role": "Classics",
+    "stats": {
+      "mountains": 74,
+      "hills": 83,
+      "flat": 90,
+      "timeTrial": 84,
+      "cobbles": 98,
+      "sprint": 85,
+      "downhill": 89,
+      "stamina": 93,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "max_van_der_meulen",
+    "name": "Max van der Meulen",
+    "birthYear": 2004,
+    "team": "bahrain_victorious",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 80,
+      "hills": 90,
+      "flat": 87,
+      "timeTrial": 82,
+      "cobbles": 86,
+      "sprint": 85,
+      "downhill": 87,
+      "stamina": 84,
+      "recovery": 89
+    }
+  },
+  {
+    "id": "edoardo_zambanini",
+    "name": "Edoardo Zambanini",
+    "birthYear": 2001,
+    "team": "bahrain_victorious",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Climber",
+    "stats": {
+      "mountains": 92,
+      "hills": 89,
+      "flat": 74,
+      "timeTrial": 79,
+      "cobbles": 72,
+      "sprint": 75,
+      "downhill": 80,
+      "stamina": 88,
+      "recovery": 88
+    }
+  },
+  {
     "id": "ben_o_connor",
     "name": "Ben O'Connor",
     "birthYear": 1995,
@@ -2397,6 +6657,406 @@
       "downhill": 86,
       "stamina": 91,
       "recovery": 84
+    }
+  },
+  {
+    "id": "oliver_bleddyn",
+    "name": "Oliver Bleddyn",
+    "birthYear": 2002,
+    "team": "team_jayco_alula",
+    "country": "AUS",
+    "nationality": "Australia",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 77,
+      "hills": 79,
+      "flat": 95,
+      "timeTrial": 82,
+      "cobbles": 80,
+      "sprint": 96,
+      "downhill": 83,
+      "stamina": 90,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "amaury_capiot",
+    "name": "Amaury Capiot",
+    "birthYear": 1993,
+    "team": "team_jayco_alula",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Climber",
+    "stats": {
+      "mountains": 91,
+      "hills": 91,
+      "flat": 71,
+      "timeTrial": 80,
+      "cobbles": 71,
+      "sprint": 72,
+      "downhill": 80,
+      "stamina": 90,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "filippo_conca",
+    "name": "Filippo Conca",
+    "birthYear": 1998,
+    "team": "team_jayco_alula",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 95,
+      "hills": 95,
+      "flat": 82,
+      "timeTrial": 90,
+      "cobbles": 84,
+      "sprint": 81,
+      "downhill": 98,
+      "stamina": 96,
+      "recovery": 97
+    }
+  },
+  {
+    "id": "dries_de_bondt",
+    "name": "Dries De Bondt",
+    "birthYear": 1991,
+    "team": "team_jayco_alula",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Classics",
+    "stats": {
+      "mountains": 74,
+      "hills": 88,
+      "flat": 90,
+      "timeTrial": 84,
+      "cobbles": 98,
+      "sprint": 85,
+      "downhill": 90,
+      "stamina": 87,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "dries_de_pooter",
+    "name": "Dries De Pooter",
+    "birthYear": 2002,
+    "team": "team_jayco_alula",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 88,
+      "hills": 84,
+      "flat": 88,
+      "timeTrial": 87,
+      "cobbles": 80,
+      "sprint": 81,
+      "downhill": 85,
+      "stamina": 91,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "davide_de_pretto",
+    "name": "Davide De Pretto",
+    "birthYear": 2002,
+    "team": "team_jayco_alula",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 99,
+      "hills": 92,
+      "flat": 81,
+      "timeTrial": 91,
+      "cobbles": 82,
+      "sprint": 77,
+      "downhill": 95,
+      "stamina": 97,
+      "recovery": 97
+    }
+  },
+  {
+    "id": "robert_donaldson",
+    "name": "Robert Donaldson",
+    "birthYear": 2002,
+    "team": "team_jayco_alula",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 84,
+      "hills": 90,
+      "flat": 83,
+      "timeTrial": 81,
+      "cobbles": 83,
+      "sprint": 86,
+      "downhill": 82,
+      "stamina": 84,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "paul_double",
+    "name": "Paul Double",
+    "birthYear": 1996,
+    "team": "team_jayco_alula",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 76,
+      "hills": 96,
+      "flat": 79,
+      "timeTrial": 83,
+      "cobbles": 86,
+      "sprint": 86,
+      "downhill": 84,
+      "stamina": 84,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "anders_foldager",
+    "name": "Anders Foldager",
+    "birthYear": 2001,
+    "team": "team_jayco_alula",
+    "country": "DEN",
+    "nationality": "Denmark",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 77,
+      "hills": 85,
+      "flat": 97,
+      "timeTrial": 84,
+      "cobbles": 81,
+      "sprint": 96,
+      "downhill": 89,
+      "stamina": 86,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "patrick_gamper",
+    "name": "Patrick Gamper",
+    "birthYear": 1997,
+    "team": "team_jayco_alula",
+    "country": "AUT",
+    "nationality": "Austria",
+    "role": "Climber",
+    "stats": {
+      "mountains": 96,
+      "hills": 90,
+      "flat": 75,
+      "timeTrial": 74,
+      "cobbles": 69,
+      "sprint": 73,
+      "downhill": 82,
+      "stamina": 96,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "alan_hatherly",
+    "name": "Alan Hatherly",
+    "birthYear": 1996,
+    "team": "team_jayco_alula",
+    "country": "RSA",
+    "nationality": "South Africa",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 94,
+      "hills": 91,
+      "flat": 85,
+      "timeTrial": 98,
+      "cobbles": 83,
+      "sprint": 80,
+      "downhill": 98,
+      "stamina": 99,
+      "recovery": 91
+    }
+  },
+  {
+    "id": "asbj_rn_hellemose",
+    "name": "Asbjørn Hellemose",
+    "birthYear": 1999,
+    "team": "team_jayco_alula",
+    "country": "DEN",
+    "nationality": "Denmark",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 73,
+      "hills": 80,
+      "flat": 87,
+      "timeTrial": 94,
+      "cobbles": 84,
+      "sprint": 81,
+      "downhill": 89,
+      "stamina": 95,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "christopher_juul_jensen",
+    "name": "Christopher Juul-Jensen",
+    "birthYear": 1989,
+    "team": "team_jayco_alula",
+    "country": "DEN",
+    "nationality": "Denmark",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 98,
+      "hills": 99,
+      "flat": 81,
+      "timeTrial": 92,
+      "cobbles": 84,
+      "sprint": 80,
+      "downhill": 94,
+      "stamina": 99,
+      "recovery": 94
+    }
+  },
+  {
+    "id": "jelte_krijnsen",
+    "name": "Jelte Krijnsen",
+    "birthYear": 2001,
+    "team": "team_jayco_alula",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 73,
+      "hills": 83,
+      "flat": 87,
+      "timeTrial": 91,
+      "cobbles": 78,
+      "sprint": 79,
+      "downhill": 85,
+      "stamina": 89,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "hamish_mckenzie",
+    "name": "Hamish McKenzie",
+    "birthYear": 2004,
+    "team": "team_jayco_alula",
+    "country": "AUS",
+    "nationality": "Australia",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 83,
+      "hills": 85,
+      "flat": 87,
+      "timeTrial": 81,
+      "cobbles": 81,
+      "sprint": 80,
+      "downhill": 90,
+      "stamina": 89,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "luka_mezgec",
+    "name": "Luka Mezgec",
+    "birthYear": 1988,
+    "team": "team_jayco_alula",
+    "country": "SLO",
+    "nationality": "Slovenia",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 77,
+      "hills": 86,
+      "flat": 99,
+      "timeTrial": 84,
+      "cobbles": 85,
+      "sprint": 99,
+      "downhill": 90,
+      "stamina": 84,
+      "recovery": 89
+    }
+  },
+  {
+    "id": "finlay_pickering",
+    "name": "Finlay Pickering",
+    "birthYear": 2003,
+    "team": "team_jayco_alula",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 82,
+      "hills": 97,
+      "flat": 85,
+      "timeTrial": 81,
+      "cobbles": 89,
+      "sprint": 89,
+      "downhill": 82,
+      "stamina": 85,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "rudy_porter",
+    "name": "Rudy Porter",
+    "birthYear": 2000,
+    "team": "team_jayco_alula",
+    "country": "AUS",
+    "nationality": "Australia",
+    "role": "Climber",
+    "stats": {
+      "mountains": 96,
+      "hills": 88,
+      "flat": 70,
+      "timeTrial": 81,
+      "cobbles": 68,
+      "sprint": 69,
+      "downhill": 81,
+      "stamina": 88,
+      "recovery": 89
+    }
+  },
+  {
+    "id": "jasha_sutterlin",
+    "name": "Jasha Sütterlin",
+    "birthYear": 1992,
+    "team": "team_jayco_alula",
+    "country": "GER",
+    "nationality": "Germany",
+    "role": "Classics",
+    "stats": {
+      "mountains": 72,
+      "hills": 87,
+      "flat": 86,
+      "timeTrial": 79,
+      "cobbles": 92,
+      "sprint": 88,
+      "downhill": 89,
+      "stamina": 87,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "andrea_vendrame",
+    "name": "Andrea Vendrame",
+    "birthYear": 1994,
+    "team": "team_jayco_alula",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 73,
+      "hills": 80,
+      "flat": 99,
+      "timeTrial": 84,
+      "cobbles": 82,
+      "sprint": 99,
+      "downhill": 88,
+      "stamina": 86,
+      "recovery": 89
     }
   },
   {
@@ -2600,6 +7260,386 @@
     }
   },
   {
+    "id": "bert_bolle",
+    "name": "Bert Bolle",
+    "birthYear": 2004,
+    "team": "team_picnic_postnl",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 76,
+      "hills": 77,
+      "flat": 84,
+      "timeTrial": 90,
+      "cobbles": 78,
+      "sprint": 80,
+      "downhill": 82,
+      "stamina": 90,
+      "recovery": 80
+    }
+  },
+  {
+    "id": "dillon_corkery",
+    "name": "Dillon Corkery",
+    "birthYear": 1999,
+    "team": "team_picnic_postnl",
+    "country": "IRL",
+    "nationality": "Ireland",
+    "role": "Classics",
+    "stats": {
+      "mountains": 66,
+      "hills": 88,
+      "flat": 85,
+      "timeTrial": 84,
+      "cobbles": 92,
+      "sprint": 89,
+      "downhill": 94,
+      "stamina": 93,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "timo_de_jong",
+    "name": "Timo de Jong",
+    "birthYear": 1999,
+    "team": "team_picnic_postnl",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 80,
+      "hills": 88,
+      "flat": 82,
+      "timeTrial": 81,
+      "cobbles": 82,
+      "sprint": 80,
+      "downhill": 90,
+      "stamina": 85,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "matthew_dinham",
+    "name": "Matthew Dinham",
+    "birthYear": 2000,
+    "team": "team_picnic_postnl",
+    "country": "AUS",
+    "nationality": "Australia",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 86,
+      "hills": 84,
+      "flat": 85,
+      "timeTrial": 84,
+      "cobbles": 86,
+      "sprint": 86,
+      "downhill": 88,
+      "stamina": 88,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "nils_eekhoff",
+    "name": "Nils Eekhoff",
+    "birthYear": 1998,
+    "team": "team_picnic_postnl",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Classics",
+    "stats": {
+      "mountains": 72,
+      "hills": 81,
+      "flat": 82,
+      "timeTrial": 84,
+      "cobbles": 98,
+      "sprint": 86,
+      "downhill": 91,
+      "stamina": 92,
+      "recovery": 80
+    }
+  },
+  {
+    "id": "alexy_faure_prost",
+    "name": "Alexy Faure Prost",
+    "birthYear": 2004,
+    "team": "team_picnic_postnl",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 99,
+      "hills": 96,
+      "flat": 85,
+      "timeTrial": 90,
+      "cobbles": 77,
+      "sprint": 75,
+      "downhill": 91,
+      "stamina": 99,
+      "recovery": 94
+    }
+  },
+  {
+    "id": "sean_flynn",
+    "name": "Sean Flynn",
+    "birthYear": 2000,
+    "team": "team_picnic_postnl",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 76,
+      "hills": 80,
+      "flat": 89,
+      "timeTrial": 91,
+      "cobbles": 78,
+      "sprint": 74,
+      "downhill": 85,
+      "stamina": 88,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "mattia_gaffuri",
+    "name": "Mattia Gaffuri",
+    "birthYear": 1999,
+    "team": "team_picnic_postnl",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 77,
+      "hills": 86,
+      "flat": 94,
+      "timeTrial": 82,
+      "cobbles": 86,
+      "sprint": 97,
+      "downhill": 85,
+      "stamina": 84,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "roy_hoogendoorn",
+    "name": "Roy Hoogendoorn",
+    "birthYear": 2001,
+    "team": "team_picnic_postnl",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 80,
+      "hills": 86,
+      "flat": 84,
+      "timeTrial": 87,
+      "cobbles": 79,
+      "sprint": 80,
+      "downhill": 86,
+      "stamina": 87,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "james_knox",
+    "name": "James Knox",
+    "birthYear": 1995,
+    "team": "team_picnic_postnl",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 72,
+      "hills": 78,
+      "flat": 84,
+      "timeTrial": 96,
+      "cobbles": 81,
+      "sprint": 77,
+      "downhill": 89,
+      "stamina": 90,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "bjoern_koerdt",
+    "name": "Bjoern Koerdt",
+    "birthYear": 2004,
+    "team": "team_picnic_postnl",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 78,
+      "hills": 95,
+      "flat": 85,
+      "timeTrial": 83,
+      "cobbles": 87,
+      "sprint": 84,
+      "downhill": 82,
+      "stamina": 90,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "gijs_leemreize",
+    "name": "Gijs Leemreize",
+    "birthYear": 1999,
+    "team": "team_picnic_postnl",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Classics",
+    "stats": {
+      "mountains": 66,
+      "hills": 85,
+      "flat": 82,
+      "timeTrial": 83,
+      "cobbles": 95,
+      "sprint": 84,
+      "downhill": 91,
+      "stamina": 89,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "juan_guillermo_martinez",
+    "name": "Juan Guillermo Martínez",
+    "birthYear": 2004,
+    "team": "team_picnic_postnl",
+    "country": "COL",
+    "nationality": "Colombia",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 71,
+      "hills": 82,
+      "flat": 89,
+      "timeTrial": 93,
+      "cobbles": 77,
+      "sprint": 82,
+      "downhill": 90,
+      "stamina": 94,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "tim_naberman",
+    "name": "Tim Naberman",
+    "birthYear": 1999,
+    "team": "team_picnic_postnl",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 71,
+      "hills": 82,
+      "flat": 86,
+      "timeTrial": 96,
+      "cobbles": 81,
+      "sprint": 80,
+      "downhill": 84,
+      "stamina": 94,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "oliver_peace",
+    "name": "Oliver Peace",
+    "birthYear": 2005,
+    "team": "team_picnic_postnl",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "Classics",
+    "stats": {
+      "mountains": 73,
+      "hills": 88,
+      "flat": 90,
+      "timeTrial": 83,
+      "cobbles": 91,
+      "sprint": 92,
+      "downhill": 88,
+      "stamina": 88,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "max_poole",
+    "name": "Max Poole",
+    "birthYear": 2003,
+    "team": "team_picnic_postnl",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 73,
+      "hills": 84,
+      "flat": 84,
+      "timeTrial": 96,
+      "cobbles": 76,
+      "sprint": 78,
+      "downhill": 86,
+      "stamina": 92,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "henri_francois_renard_haquin",
+    "name": "Henri-François Renard-Haquin",
+    "birthYear": 2002,
+    "team": "team_picnic_postnl",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 88,
+      "hills": 83,
+      "flat": 84,
+      "timeTrial": 83,
+      "cobbles": 86,
+      "sprint": 79,
+      "downhill": 82,
+      "stamina": 87,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "casper_van_uden",
+    "name": "Casper van Uden",
+    "birthYear": 2001,
+    "team": "team_picnic_postnl",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 85,
+      "hills": 90,
+      "flat": 88,
+      "timeTrial": 87,
+      "cobbles": 80,
+      "sprint": 84,
+      "downhill": 85,
+      "stamina": 85,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "bram_welten",
+    "name": "Bram Welten",
+    "birthYear": 1997,
+    "team": "team_picnic_postnl",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 84,
+      "hills": 91,
+      "flat": 82,
+      "timeTrial": 81,
+      "cobbles": 84,
+      "sprint": 86,
+      "downhill": 85,
+      "stamina": 89,
+      "recovery": 86
+    }
+  },
+  {
     "id": "arnaud_de_lie",
     "name": "Arnaud De Lie",
     "birthYear": 2002,
@@ -2796,6 +7836,426 @@
       "sprint": 88,
       "downhill": 88,
       "stamina": 87,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "toon_aerts",
+    "name": "Toon Aerts",
+    "birthYear": 1993,
+    "team": "lotto_intermarche",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 84,
+      "hills": 98,
+      "flat": 86,
+      "timeTrial": 78,
+      "cobbles": 90,
+      "sprint": 84,
+      "downhill": 87,
+      "stamina": 86,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "cedric_beullens",
+    "name": "Cedric Beullens",
+    "birthYear": 1997,
+    "team": "lotto_intermarche",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 86,
+      "hills": 87,
+      "flat": 86,
+      "timeTrial": 86,
+      "cobbles": 82,
+      "sprint": 80,
+      "downhill": 86,
+      "stamina": 86,
+      "recovery": 90
+    }
+  },
+  {
+    "id": "vito_braet",
+    "name": "Vito Braet",
+    "birthYear": 2000,
+    "team": "lotto_intermarche",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Climber",
+    "stats": {
+      "mountains": 93,
+      "hills": 93,
+      "flat": 74,
+      "timeTrial": 78,
+      "cobbles": 73,
+      "sprint": 73,
+      "downhill": 87,
+      "stamina": 90,
+      "recovery": 90
+    }
+  },
+  {
+    "id": "steffen_de_schuyteneer",
+    "name": "Steffen De Schuyteneer",
+    "birthYear": 2005,
+    "team": "lotto_intermarche",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 72,
+      "hills": 80,
+      "flat": 87,
+      "timeTrial": 92,
+      "cobbles": 82,
+      "sprint": 75,
+      "downhill": 82,
+      "stamina": 91,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "matthew_fox",
+    "name": "Matthew Fox",
+    "birthYear": 2002,
+    "team": "lotto_intermarche",
+    "country": "AUS",
+    "nationality": "Australia",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 97,
+      "hills": 95,
+      "flat": 81,
+      "timeTrial": 91,
+      "cobbles": 84,
+      "sprint": 81,
+      "downhill": 93,
+      "stamina": 99,
+      "recovery": 96
+    }
+  },
+  {
+    "id": "joshua_giddings",
+    "name": "Joshua Giddings",
+    "birthYear": 2003,
+    "team": "lotto_intermarche",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 79,
+      "hills": 93,
+      "flat": 78,
+      "timeTrial": 85,
+      "cobbles": 86,
+      "sprint": 83,
+      "downhill": 86,
+      "stamina": 84,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "sebastien_grignard",
+    "name": "Sébastien Grignard",
+    "birthYear": 1999,
+    "team": "lotto_intermarche",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Classics",
+    "stats": {
+      "mountains": 69,
+      "hills": 84,
+      "flat": 84,
+      "timeTrial": 81,
+      "cobbles": 91,
+      "sprint": 87,
+      "downhill": 92,
+      "stamina": 92,
+      "recovery": 80
+    }
+  },
+  {
+    "id": "matys_grisel",
+    "name": "Matys Grisel",
+    "birthYear": 2005,
+    "team": "lotto_intermarche",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 97,
+      "hills": 95,
+      "flat": 84,
+      "timeTrial": 97,
+      "cobbles": 83,
+      "sprint": 76,
+      "downhill": 94,
+      "stamina": 97,
+      "recovery": 96
+    }
+  },
+  {
+    "id": "simone_gualdi",
+    "name": "Simone Gualdi",
+    "birthYear": 2005,
+    "team": "lotto_intermarche",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 72,
+      "hills": 82,
+      "flat": 95,
+      "timeTrial": 79,
+      "cobbles": 88,
+      "sprint": 95,
+      "downhill": 82,
+      "stamina": 88,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "mathieu_kockelmann",
+    "name": "Mathieu Kockelmann",
+    "birthYear": 2004,
+    "team": "lotto_intermarche",
+    "country": "LUX",
+    "nationality": "Luxembourg",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 80,
+      "hills": 90,
+      "flat": 85,
+      "timeTrial": 81,
+      "cobbles": 86,
+      "sprint": 88,
+      "downhill": 84,
+      "stamina": 90,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "milan_menten",
+    "name": "Milan Menten",
+    "birthYear": 1996,
+    "team": "lotto_intermarche",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 79,
+      "hills": 80,
+      "flat": 97,
+      "timeTrial": 76,
+      "cobbles": 85,
+      "sprint": 99,
+      "downhill": 85,
+      "stamina": 89,
+      "recovery": 92
+    }
+  },
+  {
+    "id": "robin_orins",
+    "name": "Robin Orins",
+    "birthYear": 2002,
+    "team": "lotto_intermarche",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Climber",
+    "stats": {
+      "mountains": 89,
+      "hills": 93,
+      "flat": 75,
+      "timeTrial": 78,
+      "cobbles": 70,
+      "sprint": 72,
+      "downhill": 85,
+      "stamina": 90,
+      "recovery": 90
+    }
+  },
+  {
+    "id": "felix_rn_kristoff",
+    "name": "Felix Ørn-Kristoff",
+    "birthYear": 2006,
+    "team": "lotto_intermarche",
+    "country": "NOR",
+    "nationality": "Norway",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 86,
+      "hills": 87,
+      "flat": 85,
+      "timeTrial": 88,
+      "cobbles": 84,
+      "sprint": 85,
+      "downhill": 84,
+      "stamina": 91,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "maxence_place",
+    "name": "Maxence Place",
+    "birthYear": 2004,
+    "team": "lotto_intermarche",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 73,
+      "hills": 81,
+      "flat": 82,
+      "timeTrial": 91,
+      "cobbles": 82,
+      "sprint": 82,
+      "downhill": 86,
+      "stamina": 92,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "lorenzo_rota",
+    "name": "Lorenzo Rota",
+    "birthYear": 1995,
+    "team": "lotto_intermarche",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 79,
+      "hills": 94,
+      "flat": 81,
+      "timeTrial": 81,
+      "cobbles": 86,
+      "sprint": 88,
+      "downhill": 88,
+      "stamina": 84,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "jonas_rutsch",
+    "name": "Jonas Rutsch",
+    "birthYear": 1998,
+    "team": "lotto_intermarche",
+    "country": "GER",
+    "nationality": "Germany",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 85,
+      "hills": 84,
+      "flat": 85,
+      "timeTrial": 81,
+      "cobbles": 80,
+      "sprint": 82,
+      "downhill": 83,
+      "stamina": 91,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "lionel_taminiaux",
+    "name": "Lionel Taminiaux",
+    "birthYear": 1996,
+    "team": "lotto_intermarche",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 83,
+      "hills": 89,
+      "flat": 87,
+      "timeTrial": 86,
+      "cobbles": 84,
+      "sprint": 82,
+      "downhill": 87,
+      "stamina": 89,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "reuben_thompson",
+    "name": "Reuben Thompson",
+    "birthYear": 2001,
+    "team": "lotto_intermarche",
+    "country": "NZL",
+    "nationality": "New Zealand",
+    "role": "Climber",
+    "stats": {
+      "mountains": 93,
+      "hills": 86,
+      "flat": 72,
+      "timeTrial": 81,
+      "cobbles": 72,
+      "sprint": 72,
+      "downhill": 85,
+      "stamina": 96,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "luca_van_boven",
+    "name": "Luca Van Boven",
+    "birthYear": 2000,
+    "team": "lotto_intermarche",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 76,
+      "hills": 93,
+      "flat": 80,
+      "timeTrial": 78,
+      "cobbles": 86,
+      "sprint": 86,
+      "downhill": 83,
+      "stamina": 85,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "taco_van_der_hoorn",
+    "name": "Taco van der Hoorn",
+    "birthYear": 1993,
+    "team": "lotto_intermarche",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 81,
+      "hills": 91,
+      "flat": 83,
+      "timeTrial": 81,
+      "cobbles": 92,
+      "sprint": 89,
+      "downhill": 88,
+      "stamina": 83,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "roel_van_sintmaartensdijk",
+    "name": "Roel van Sintmaartensdijk",
+    "birthYear": 2001,
+    "team": "lotto_intermarche",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 75,
+      "hills": 81,
+      "flat": 83,
+      "timeTrial": 93,
+      "cobbles": 82,
+      "sprint": 82,
+      "downhill": 89,
+      "stamina": 95,
       "recovery": 83
     }
   },
@@ -3000,6 +8460,446 @@
     }
   },
   {
+    "id": "carl_frederik_bevort",
+    "name": "Carl-Frederik Bévort",
+    "birthYear": 2003,
+    "team": "uno_x_mobility",
+    "country": "DEN",
+    "nationality": "Denmark",
+    "role": "Climber",
+    "stats": {
+      "mountains": 96,
+      "hills": 88,
+      "flat": 70,
+      "timeTrial": 79,
+      "cobbles": 66,
+      "sprint": 72,
+      "downhill": 82,
+      "stamina": 88,
+      "recovery": 90
+    }
+  },
+  {
+    "id": "erlend_blikra",
+    "name": "Erlend Blikra",
+    "birthYear": 1997,
+    "team": "uno_x_mobility",
+    "country": "NOR",
+    "nationality": "Norway",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 70,
+      "hills": 84,
+      "flat": 88,
+      "timeTrial": 94,
+      "cobbles": 78,
+      "sprint": 82,
+      "downhill": 87,
+      "stamina": 96,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "william_blume_levy",
+    "name": "William Blume Levy",
+    "birthYear": 2001,
+    "team": "uno_x_mobility",
+    "country": "DEN",
+    "nationality": "Denmark",
+    "role": "Climber",
+    "stats": {
+      "mountains": 94,
+      "hills": 87,
+      "flat": 75,
+      "timeTrial": 79,
+      "cobbles": 72,
+      "sprint": 72,
+      "downhill": 88,
+      "stamina": 94,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "martin_urianstad_bugge",
+    "name": "Martin Urianstad Bugge",
+    "birthYear": 1999,
+    "team": "uno_x_mobility",
+    "country": "NOR",
+    "nationality": "Norway",
+    "role": "Classics",
+    "stats": {
+      "mountains": 68,
+      "hills": 81,
+      "flat": 84,
+      "timeTrial": 80,
+      "cobbles": 94,
+      "sprint": 90,
+      "downhill": 92,
+      "stamina": 87,
+      "recovery": 81
+    }
+  },
+  {
+    "id": "simon_dalby",
+    "name": "Simon Dalby",
+    "birthYear": 2003,
+    "team": "uno_x_mobility",
+    "country": "DEN",
+    "nationality": "Denmark",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 72,
+      "hills": 79,
+      "flat": 95,
+      "timeTrial": 77,
+      "cobbles": 80,
+      "sprint": 97,
+      "downhill": 84,
+      "stamina": 85,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "fredrik_dversnes",
+    "name": "Fredrik Dversnes",
+    "birthYear": 1997,
+    "team": "uno_x_mobility",
+    "country": "NOR",
+    "nationality": "Norway",
+    "role": "Climber",
+    "stats": {
+      "mountains": 94,
+      "hills": 88,
+      "flat": 72,
+      "timeTrial": 74,
+      "cobbles": 68,
+      "sprint": 71,
+      "downhill": 85,
+      "stamina": 88,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "stian_fredheim",
+    "name": "Stian Fredheim",
+    "birthYear": 2003,
+    "team": "uno_x_mobility",
+    "country": "NOR",
+    "nationality": "Norway",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 94,
+      "hills": 92,
+      "flat": 79,
+      "timeTrial": 92,
+      "cobbles": 81,
+      "sprint": 75,
+      "downhill": 96,
+      "stamina": 95,
+      "recovery": 97
+    }
+  },
+  {
+    "id": "adne_holter",
+    "name": "Ådne Holter",
+    "birthYear": 2000,
+    "team": "uno_x_mobility",
+    "country": "NOR",
+    "nationality": "Norway",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 96,
+      "hills": 98,
+      "flat": 85,
+      "timeTrial": 93,
+      "cobbles": 79,
+      "sprint": 82,
+      "downhill": 96,
+      "stamina": 96,
+      "recovery": 94
+    }
+  },
+  {
+    "id": "jonas_iversby_hvideberg",
+    "name": "Jonas Iversby Hvideberg",
+    "birthYear": 1999,
+    "team": "uno_x_mobility",
+    "country": "NOR",
+    "nationality": "Norway",
+    "role": "Climber",
+    "stats": {
+      "mountains": 96,
+      "hills": 90,
+      "flat": 70,
+      "timeTrial": 74,
+      "cobbles": 73,
+      "sprint": 75,
+      "downhill": 83,
+      "stamina": 91,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "storm_ingebrigtsen",
+    "name": "Storm Ingebrigtsen",
+    "birthYear": 2005,
+    "team": "uno_x_mobility",
+    "country": "NOR",
+    "nationality": "Norway",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 96,
+      "hills": 96,
+      "flat": 83,
+      "timeTrial": 97,
+      "cobbles": 82,
+      "sprint": 79,
+      "downhill": 90,
+      "stamina": 99,
+      "recovery": 91
+    }
+  },
+  {
+    "id": "andreas_kron",
+    "name": "Andreas Kron",
+    "birthYear": 1998,
+    "team": "uno_x_mobility",
+    "country": "DEN",
+    "nationality": "Denmark",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 79,
+      "hills": 81,
+      "flat": 99,
+      "timeTrial": 78,
+      "cobbles": 81,
+      "sprint": 96,
+      "downhill": 84,
+      "stamina": 91,
+      "recovery": 89
+    }
+  },
+  {
+    "id": "johannes_kulset",
+    "name": "Johannes Kulset",
+    "birthYear": 2004,
+    "team": "uno_x_mobility",
+    "country": "NOR",
+    "nationality": "Norway",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 78,
+      "hills": 78,
+      "flat": 94,
+      "timeTrial": 83,
+      "cobbles": 82,
+      "sprint": 99,
+      "downhill": 85,
+      "stamina": 88,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "alexander_kamp",
+    "name": "Alexander Kamp",
+    "birthYear": 1993,
+    "team": "uno_x_mobility",
+    "country": "DEN",
+    "nationality": "Denmark",
+    "role": "Climber",
+    "stats": {
+      "mountains": 91,
+      "hills": 87,
+      "flat": 70,
+      "timeTrial": 79,
+      "cobbles": 72,
+      "sprint": 71,
+      "downhill": 83,
+      "stamina": 92,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "andreas_leknessund",
+    "name": "Andreas Leknessund",
+    "birthYear": 1999,
+    "team": "uno_x_mobility",
+    "country": "NOR",
+    "nationality": "Norway",
+    "role": "Climber",
+    "stats": {
+      "mountains": 90,
+      "hills": 86,
+      "flat": 70,
+      "timeTrial": 80,
+      "cobbles": 66,
+      "sprint": 75,
+      "downhill": 81,
+      "stamina": 88,
+      "recovery": 90
+    }
+  },
+  {
+    "id": "sakarias_koller_l_land",
+    "name": "Sakarias Koller Løland",
+    "birthYear": 2001,
+    "team": "uno_x_mobility",
+    "country": "NOR",
+    "nationality": "Norway",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 98,
+      "hills": 93,
+      "flat": 78,
+      "timeTrial": 95,
+      "cobbles": 80,
+      "sprint": 80,
+      "downhill": 91,
+      "stamina": 98,
+      "recovery": 91
+    }
+  },
+  {
+    "id": "henrik_pedersen",
+    "name": "Henrik Pedersen",
+    "birthYear": 2004,
+    "team": "uno_x_mobility",
+    "country": "DEN",
+    "nationality": "Denmark",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 99,
+      "hills": 96,
+      "flat": 86,
+      "timeTrial": 96,
+      "cobbles": 81,
+      "sprint": 74,
+      "downhill": 96,
+      "stamina": 99,
+      "recovery": 96
+    }
+  },
+  {
+    "id": "erik_resell",
+    "name": "Erik Resell",
+    "birthYear": 1996,
+    "team": "uno_x_mobility",
+    "country": "NOR",
+    "nationality": "Norway",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 79,
+      "hills": 82,
+      "flat": 95,
+      "timeTrial": 80,
+      "cobbles": 85,
+      "sprint": 95,
+      "downhill": 90,
+      "stamina": 90,
+      "recovery": 91
+    }
+  },
+  {
+    "id": "rasmus_tiller",
+    "name": "Rasmus Tiller",
+    "birthYear": 1996,
+    "team": "uno_x_mobility",
+    "country": "NOR",
+    "nationality": "Norway",
+    "role": "Classics",
+    "stats": {
+      "mountains": 68,
+      "hills": 86,
+      "flat": 85,
+      "timeTrial": 82,
+      "cobbles": 96,
+      "sprint": 87,
+      "downhill": 88,
+      "stamina": 87,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "martin_tj_tta",
+    "name": "Martin Tjøtta",
+    "birthYear": 2001,
+    "team": "uno_x_mobility",
+    "country": "NOR",
+    "nationality": "Norway",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 86,
+      "hills": 85,
+      "flat": 85,
+      "timeTrial": 83,
+      "cobbles": 78,
+      "sprint": 84,
+      "downhill": 83,
+      "stamina": 84,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "tobias_svarre",
+    "name": "Tobias Svarre",
+    "birthYear": 2004,
+    "team": "uno_x_mobility",
+    "country": "DEN",
+    "nationality": "Denmark",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 99,
+      "hills": 97,
+      "flat": 81,
+      "timeTrial": 96,
+      "cobbles": 81,
+      "sprint": 82,
+      "downhill": 92,
+      "stamina": 99,
+      "recovery": 91
+    }
+  },
+  {
+    "id": "toralf_rydningen_martinsen",
+    "name": "Toralf Rydningen Martinsen",
+    "birthYear": 2002,
+    "team": "uno_x_mobility",
+    "country": "NOR",
+    "nationality": "Norway",
+    "role": "Classics",
+    "stats": {
+      "mountains": 71,
+      "hills": 81,
+      "flat": 88,
+      "timeTrial": 81,
+      "cobbles": 94,
+      "sprint": 92,
+      "downhill": 94,
+      "stamina": 87,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "hakon_eiksund_ksnes",
+    "name": "Håkon Eiksund Øksnes",
+    "birthYear": 2007,
+    "team": "uno_x_mobility",
+    "country": "NOR",
+    "nationality": "Norway",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 84,
+      "hills": 85,
+      "flat": 89,
+      "timeTrial": 83,
+      "cobbles": 85,
+      "sprint": 82,
+      "downhill": 87,
+      "stamina": 84,
+      "recovery": 83
+    }
+  },
+  {
     "id": "sergio_higuita",
     "name": "Sergio Higuita",
     "birthYear": 1997,
@@ -3184,7 +9084,7 @@
     "name": "Guillermo Thomas Silva",
     "birthYear": 2001,
     "team": "xds_astana_team",
-    "country": "URU",
+    "country": "URY",
     "nationality": "Uruguay",
     "role": "All-rounder",
     "stats": {
@@ -3197,6 +9097,426 @@
       "downhill": 86,
       "stamina": 88,
       "recovery": 84
+    }
+  },
+  {
+    "id": "alberto_bettiol",
+    "name": "Alberto Bettiol",
+    "birthYear": 1993,
+    "team": "xds_astana_team",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 83,
+      "hills": 90,
+      "flat": 82,
+      "timeTrial": 80,
+      "cobbles": 84,
+      "sprint": 87,
+      "downhill": 83,
+      "stamina": 87,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "clement_champoussin",
+    "name": "Clément Champoussin",
+    "birthYear": 1998,
+    "team": "xds_astana_team",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 73,
+      "hills": 86,
+      "flat": 99,
+      "timeTrial": 80,
+      "cobbles": 87,
+      "sprint": 99,
+      "downhill": 85,
+      "stamina": 84,
+      "recovery": 90
+    }
+  },
+  {
+    "id": "nicola_conci",
+    "name": "Nicola Conci",
+    "birthYear": 1997,
+    "team": "xds_astana_team",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Classics",
+    "stats": {
+      "mountains": 72,
+      "hills": 86,
+      "flat": 83,
+      "timeTrial": 77,
+      "cobbles": 97,
+      "sprint": 84,
+      "downhill": 92,
+      "stamina": 91,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "yevgeniy_fedorov",
+    "name": "Yevgeniy Fedorov",
+    "birthYear": 2000,
+    "team": "xds_astana_team",
+    "country": "KAZ",
+    "nationality": "Kazakhstan",
+    "role": "Climber",
+    "stats": {
+      "mountains": 93,
+      "hills": 90,
+      "flat": 75,
+      "timeTrial": 78,
+      "cobbles": 67,
+      "sprint": 70,
+      "downhill": 83,
+      "stamina": 89,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "lorenzo_fortunato",
+    "name": "Lorenzo Fortunato",
+    "birthYear": 1996,
+    "team": "xds_astana_team",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 68,
+      "hills": 79,
+      "flat": 90,
+      "timeTrial": 95,
+      "cobbles": 84,
+      "sprint": 76,
+      "downhill": 85,
+      "stamina": 91,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "lev_gonov",
+    "name": "Lev Gonov",
+    "birthYear": 2000,
+    "team": "xds_astana_team",
+    "country": "RUS",
+    "nationality": "Russia",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 74,
+      "hills": 79,
+      "flat": 87,
+      "timeTrial": 94,
+      "cobbles": 80,
+      "sprint": 80,
+      "downhill": 85,
+      "stamina": 93,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "anton_kuzmin",
+    "name": "Anton Kuzmin",
+    "birthYear": 1996,
+    "team": "xds_astana_team",
+    "country": "KAZ",
+    "nationality": "Kazakhstan",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 98,
+      "hills": 93,
+      "flat": 85,
+      "timeTrial": 90,
+      "cobbles": 83,
+      "sprint": 77,
+      "downhill": 92,
+      "stamina": 99,
+      "recovery": 99
+    }
+  },
+  {
+    "id": "arjen_livyns",
+    "name": "Arjen Livyns",
+    "birthYear": 1994,
+    "team": "xds_astana_team",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 96,
+      "hills": 95,
+      "flat": 85,
+      "timeTrial": 96,
+      "cobbles": 80,
+      "sprint": 80,
+      "downhill": 98,
+      "stamina": 97,
+      "recovery": 99
+    }
+  },
+  {
+    "id": "harold_martin_lopez",
+    "name": "Harold Martín López",
+    "birthYear": 2000,
+    "team": "xds_astana_team",
+    "country": "ECU",
+    "nationality": "Ecuador",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 83,
+      "hills": 97,
+      "flat": 79,
+      "timeTrial": 81,
+      "cobbles": 86,
+      "sprint": 89,
+      "downhill": 82,
+      "stamina": 86,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "matteo_malucelli",
+    "name": "Matteo Malucelli",
+    "birthYear": 1993,
+    "team": "xds_astana_team",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 73,
+      "hills": 82,
+      "flat": 95,
+      "timeTrial": 81,
+      "cobbles": 88,
+      "sprint": 99,
+      "downhill": 83,
+      "stamina": 88,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "henok_mulubrhan",
+    "name": "Henok Mulubrhan",
+    "birthYear": 1999,
+    "team": "xds_astana_team",
+    "country": "ERI",
+    "nationality": "Eritrea",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 72,
+      "hills": 80,
+      "flat": 99,
+      "timeTrial": 83,
+      "cobbles": 85,
+      "sprint": 97,
+      "downhill": 83,
+      "stamina": 92,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "cristian_rodriguez",
+    "name": "Cristián Rodríguez",
+    "birthYear": 1995,
+    "team": "xds_astana_team",
+    "country": "ESP",
+    "nationality": "Spain",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 76,
+      "hills": 91,
+      "flat": 82,
+      "timeTrial": 82,
+      "cobbles": 90,
+      "sprint": 90,
+      "downhill": 83,
+      "stamina": 89,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "alessandro_romele",
+    "name": "Alessandro Romele",
+    "birthYear": 2003,
+    "team": "xds_astana_team",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 74,
+      "hills": 80,
+      "flat": 82,
+      "timeTrial": 93,
+      "cobbles": 76,
+      "sprint": 82,
+      "downhill": 89,
+      "stamina": 89,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "marco_schrettl",
+    "name": "Marco Schrettl",
+    "birthYear": 2003,
+    "team": "xds_astana_team",
+    "country": "AUT",
+    "nationality": "Austria",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 76,
+      "hills": 90,
+      "flat": 82,
+      "timeTrial": 82,
+      "cobbles": 85,
+      "sprint": 86,
+      "downhill": 84,
+      "stamina": 83,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "su_haoyu",
+    "name": "Su Haoyu",
+    "birthYear": 2000,
+    "team": "xds_astana_team",
+    "country": "CHN",
+    "nationality": "China",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 76,
+      "hills": 77,
+      "flat": 88,
+      "timeTrial": 91,
+      "cobbles": 79,
+      "sprint": 81,
+      "downhill": 82,
+      "stamina": 94,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "gleb_syritsa",
+    "name": "Gleb Syritsa",
+    "birthYear": 2000,
+    "team": "xds_astana_team",
+    "country": "RUS",
+    "nationality": "Russia",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 68,
+      "hills": 76,
+      "flat": 83,
+      "timeTrial": 96,
+      "cobbles": 79,
+      "sprint": 79,
+      "downhill": 84,
+      "stamina": 96,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "davide_toneatti",
+    "name": "Davide Toneatti",
+    "birthYear": 2001,
+    "team": "xds_astana_team",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 84,
+      "hills": 85,
+      "flat": 84,
+      "timeTrial": 82,
+      "cobbles": 86,
+      "sprint": 85,
+      "downhill": 83,
+      "stamina": 92,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "diego_ulissi",
+    "name": "Diego Ulissi",
+    "birthYear": 1989,
+    "team": "xds_astana_team",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 80,
+      "hills": 84,
+      "flat": 82,
+      "timeTrial": 84,
+      "cobbles": 86,
+      "sprint": 84,
+      "downhill": 88,
+      "stamina": 90,
+      "recovery": 89
+    }
+  },
+  {
+    "id": "darren_van_bekkum",
+    "name": "Darren van Bekkum",
+    "birthYear": 2002,
+    "team": "xds_astana_team",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 88,
+      "hills": 87,
+      "flat": 82,
+      "timeTrial": 80,
+      "cobbles": 85,
+      "sprint": 81,
+      "downhill": 89,
+      "stamina": 85,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "victor_langellotti",
+    "name": "Victor Langellotti",
+    "birthYear": 1995,
+    "team": "xds_astana_team",
+    "country": "MON",
+    "nationality": "Monaco",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 97,
+      "hills": 95,
+      "flat": 84,
+      "timeTrial": 96,
+      "cobbles": 84,
+      "sprint": 74,
+      "downhill": 92,
+      "stamina": 99,
+      "recovery": 96
+    }
+  },
+  {
+    "id": "nikiforos_arvanitou",
+    "name": "Nikiforos Arvanitou",
+    "birthYear": 2003,
+    "team": "xds_astana_team",
+    "country": "GRE",
+    "nationality": "Greece",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 83,
+      "hills": 93,
+      "flat": 83,
+      "timeTrial": 85,
+      "cobbles": 90,
+      "sprint": 84,
+      "downhill": 89,
+      "stamina": 90,
+      "recovery": 87
     }
   },
   {
@@ -3400,6 +9720,426 @@
     }
   },
   {
+    "id": "joseph_blackmore",
+    "name": "Joseph Blackmore",
+    "birthYear": 2003,
+    "team": "nsn_cycling_team",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "Climber",
+    "stats": {
+      "mountains": 93,
+      "hills": 90,
+      "flat": 75,
+      "timeTrial": 80,
+      "cobbles": 69,
+      "sprint": 74,
+      "downhill": 80,
+      "stamina": 89,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "guillaume_boivin",
+    "name": "Guillaume Boivin",
+    "birthYear": 1989,
+    "team": "nsn_cycling_team",
+    "country": "CAN",
+    "nationality": "Canada",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 88,
+      "hills": 84,
+      "flat": 83,
+      "timeTrial": 87,
+      "cobbles": 79,
+      "sprint": 86,
+      "downhill": 83,
+      "stamina": 86,
+      "recovery": 90
+    }
+  },
+  {
+    "id": "simon_clarke",
+    "name": "Simon Clarke",
+    "birthYear": 1986,
+    "team": "nsn_cycling_team",
+    "country": "AUS",
+    "nationality": "Australia",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 81,
+      "hills": 91,
+      "flat": 82,
+      "timeTrial": 84,
+      "cobbles": 88,
+      "sprint": 88,
+      "downhill": 85,
+      "stamina": 84,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "pier_andre_cote",
+    "name": "Pier-André Côté",
+    "birthYear": 1997,
+    "team": "nsn_cycling_team",
+    "country": "CAN",
+    "nationality": "Canada",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 81,
+      "hills": 92,
+      "flat": 84,
+      "timeTrial": 80,
+      "cobbles": 92,
+      "sprint": 82,
+      "downhill": 90,
+      "stamina": 84,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "itamar_einhorn",
+    "name": "Itamar Einhorn",
+    "birthYear": 1997,
+    "team": "nsn_cycling_team",
+    "country": "ISR",
+    "nationality": "Israel",
+    "role": "Classics",
+    "stats": {
+      "mountains": 71,
+      "hills": 81,
+      "flat": 85,
+      "timeTrial": 84,
+      "cobbles": 93,
+      "sprint": 89,
+      "downhill": 86,
+      "stamina": 94,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "brady_gilmore",
+    "name": "Brady Gilmore",
+    "birthYear": 2001,
+    "team": "nsn_cycling_team",
+    "country": "AUS",
+    "nationality": "Australia",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 78,
+      "hills": 79,
+      "flat": 99,
+      "timeTrial": 79,
+      "cobbles": 82,
+      "sprint": 99,
+      "downhill": 89,
+      "stamina": 90,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "hugo_hofstetter",
+    "name": "Hugo Hofstetter",
+    "birthYear": 1994,
+    "team": "nsn_cycling_team",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 84,
+      "hills": 88,
+      "flat": 89,
+      "timeTrial": 80,
+      "cobbles": 80,
+      "sprint": 79,
+      "downhill": 84,
+      "stamina": 85,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "oded_kogut",
+    "name": "Oded Kogut",
+    "birthYear": 2001,
+    "team": "nsn_cycling_team",
+    "country": "ISR",
+    "nationality": "Israel",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 99,
+      "hills": 93,
+      "flat": 84,
+      "timeTrial": 98,
+      "cobbles": 81,
+      "sprint": 81,
+      "downhill": 96,
+      "stamina": 96,
+      "recovery": 97
+    }
+  },
+  {
+    "id": "moritz_kretschy",
+    "name": "Moritz Kretschy",
+    "birthYear": 2002,
+    "team": "nsn_cycling_team",
+    "country": "GER",
+    "nationality": "Germany",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 74,
+      "hills": 77,
+      "flat": 84,
+      "timeTrial": 94,
+      "cobbles": 76,
+      "sprint": 75,
+      "downhill": 89,
+      "stamina": 92,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "pau_marti",
+    "name": "Pau Martí",
+    "birthYear": 2004,
+    "team": "nsn_cycling_team",
+    "country": "ESP",
+    "nationality": "Spain",
+    "role": "Climber",
+    "stats": {
+      "mountains": 89,
+      "hills": 86,
+      "flat": 74,
+      "timeTrial": 75,
+      "cobbles": 73,
+      "sprint": 73,
+      "downhill": 87,
+      "stamina": 92,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "ryan_mullen",
+    "name": "Ryan Mullen",
+    "birthYear": 1994,
+    "team": "nsn_cycling_team",
+    "country": "IRL",
+    "nationality": "Ireland",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 97,
+      "hills": 94,
+      "flat": 86,
+      "timeTrial": 95,
+      "cobbles": 83,
+      "sprint": 77,
+      "downhill": 91,
+      "stamina": 99,
+      "recovery": 97
+    }
+  },
+  {
+    "id": "alessandro_pinarello",
+    "name": "Alessandro Pinarello",
+    "birthYear": 2003,
+    "team": "nsn_cycling_team",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 75,
+      "hills": 86,
+      "flat": 95,
+      "timeTrial": 81,
+      "cobbles": 82,
+      "sprint": 97,
+      "downhill": 85,
+      "stamina": 92,
+      "recovery": 90
+    }
+  },
+  {
+    "id": "nadav_raisberg",
+    "name": "Nadav Raisberg",
+    "birthYear": 2001,
+    "team": "nsn_cycling_team",
+    "country": "ISR",
+    "nationality": "Israel",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 71,
+      "hills": 78,
+      "flat": 90,
+      "timeTrial": 97,
+      "cobbles": 84,
+      "sprint": 75,
+      "downhill": 83,
+      "stamina": 93,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "nick_schultz",
+    "name": "Nick Schultz",
+    "birthYear": 1994,
+    "team": "nsn_cycling_team",
+    "country": "AUS",
+    "nationality": "Australia",
+    "role": "Classics",
+    "stats": {
+      "mountains": 66,
+      "hills": 83,
+      "flat": 86,
+      "timeTrial": 78,
+      "cobbles": 98,
+      "sprint": 88,
+      "downhill": 90,
+      "stamina": 87,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "riley_sheehan",
+    "name": "Riley Sheehan",
+    "birthYear": 2000,
+    "team": "nsn_cycling_team",
+    "country": "USA",
+    "nationality": "United States",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 99,
+      "hills": 93,
+      "flat": 84,
+      "timeTrial": 93,
+      "cobbles": 83,
+      "sprint": 74,
+      "downhill": 97,
+      "stamina": 97,
+      "recovery": 92
+    }
+  },
+  {
+    "id": "dion_smith",
+    "name": "Dion Smith",
+    "birthYear": 1993,
+    "team": "nsn_cycling_team",
+    "country": "NZL",
+    "nationality": "New Zealand",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 78,
+      "hills": 86,
+      "flat": 95,
+      "timeTrial": 77,
+      "cobbles": 81,
+      "sprint": 99,
+      "downhill": 88,
+      "stamina": 84,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "corbin_strong",
+    "name": "Corbin Strong",
+    "birthYear": 2000,
+    "team": "nsn_cycling_team",
+    "country": "NZL",
+    "nationality": "New Zealand",
+    "role": "Classics",
+    "stats": {
+      "mountains": 71,
+      "hills": 86,
+      "flat": 87,
+      "timeTrial": 77,
+      "cobbles": 97,
+      "sprint": 89,
+      "downhill": 86,
+      "stamina": 90,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "rotem_tene",
+    "name": "Rotem Tene",
+    "birthYear": 2001,
+    "team": "nsn_cycling_team",
+    "country": "ISR",
+    "nationality": "Israel",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 83,
+      "hills": 94,
+      "flat": 84,
+      "timeTrial": 83,
+      "cobbles": 84,
+      "sprint": 90,
+      "downhill": 84,
+      "stamina": 90,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "floris_van_tricht",
+    "name": "Floris Van Tricht",
+    "birthYear": 2001,
+    "team": "nsn_cycling_team",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 95,
+      "hills": 95,
+      "flat": 79,
+      "timeTrial": 93,
+      "cobbles": 83,
+      "sprint": 75,
+      "downhill": 96,
+      "stamina": 97,
+      "recovery": 91
+    }
+  },
+  {
+    "id": "ethan_vernon",
+    "name": "Ethan Vernon",
+    "birthYear": 2000,
+    "team": "nsn_cycling_team",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 75,
+      "hills": 78,
+      "flat": 99,
+      "timeTrial": 83,
+      "cobbles": 86,
+      "sprint": 98,
+      "downhill": 85,
+      "stamina": 85,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "stephen_williams",
+    "name": "Stephen Williams",
+    "birthYear": 1996,
+    "team": "nsn_cycling_team",
+    "country": "GBR",
+    "nationality": "United Kingdom",
+    "role": "Classics",
+    "stats": {
+      "mountains": 72,
+      "hills": 82,
+      "flat": 89,
+      "timeTrial": 82,
+      "cobbles": 90,
+      "sprint": 91,
+      "downhill": 94,
+      "stamina": 89,
+      "recovery": 80
+    }
+  },
+  {
     "id": "mathieu_van_der_poel",
     "name": "Mathieu van der Poel",
     "birthYear": 1995,
@@ -3597,6 +10337,406 @@
       "downhill": 92,
       "stamina": 92,
       "recovery": 89
+    }
+  },
+  {
+    "id": "maurice_ballerstedt",
+    "name": "Maurice Ballerstedt",
+    "birthYear": 2001,
+    "team": "alpecin_premier_tech",
+    "country": "GER",
+    "nationality": "Germany",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 68,
+      "hills": 78,
+      "flat": 89,
+      "timeTrial": 96,
+      "cobbles": 76,
+      "sprint": 82,
+      "downhill": 89,
+      "stamina": 93,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "tobias_bayer",
+    "name": "Tobias Bayer",
+    "birthYear": 1999,
+    "team": "alpecin_premier_tech",
+    "country": "AUT",
+    "nationality": "Austria",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 76,
+      "hills": 81,
+      "flat": 99,
+      "timeTrial": 83,
+      "cobbles": 84,
+      "sprint": 96,
+      "downhill": 88,
+      "stamina": 86,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "lennert_belmans",
+    "name": "Lennert Belmans",
+    "birthYear": 2002,
+    "team": "alpecin_premier_tech",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 71,
+      "hills": 81,
+      "flat": 82,
+      "timeTrial": 97,
+      "cobbles": 78,
+      "sprint": 77,
+      "downhill": 88,
+      "stamina": 91,
+      "recovery": 87
+    }
+  },
+  {
+    "id": "francesco_busatto",
+    "name": "Francesco Busatto",
+    "birthYear": 2002,
+    "team": "alpecin_premier_tech",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 81,
+      "hills": 88,
+      "flat": 82,
+      "timeTrial": 88,
+      "cobbles": 84,
+      "sprint": 78,
+      "downhill": 86,
+      "stamina": 91,
+      "recovery": 90
+    }
+  },
+  {
+    "id": "lindsay_de_vylder",
+    "name": "Lindsay De Vylder",
+    "birthYear": 1995,
+    "team": "alpecin_premier_tech",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Climber",
+    "stats": {
+      "mountains": 93,
+      "hills": 93,
+      "flat": 70,
+      "timeTrial": 80,
+      "cobbles": 72,
+      "sprint": 72,
+      "downhill": 85,
+      "stamina": 93,
+      "recovery": 89
+    }
+  },
+  {
+    "id": "simon_dehairs",
+    "name": "Simon Dehairs",
+    "birthYear": 2001,
+    "team": "alpecin_premier_tech",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 70,
+      "hills": 79,
+      "flat": 82,
+      "timeTrial": 96,
+      "cobbles": 76,
+      "sprint": 77,
+      "downhill": 88,
+      "stamina": 95,
+      "recovery": 86
+    }
+  },
+  {
+    "id": "tibor_del_grosso",
+    "name": "Tibor Del Grosso",
+    "birthYear": 2003,
+    "team": "alpecin_premier_tech",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 73,
+      "hills": 78,
+      "flat": 88,
+      "timeTrial": 96,
+      "cobbles": 81,
+      "sprint": 75,
+      "downhill": 85,
+      "stamina": 96,
+      "recovery": 80
+    }
+  },
+  {
+    "id": "aaron_dockx",
+    "name": "Aaron Dockx",
+    "birthYear": 2004,
+    "team": "alpecin_premier_tech",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Classics",
+    "stats": {
+      "mountains": 72,
+      "hills": 86,
+      "flat": 83,
+      "timeTrial": 84,
+      "cobbles": 97,
+      "sprint": 89,
+      "downhill": 90,
+      "stamina": 91,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "jonas_geens",
+    "name": "Jonas Geens",
+    "birthYear": 1999,
+    "team": "alpecin_premier_tech",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 76,
+      "hills": 92,
+      "flat": 83,
+      "timeTrial": 84,
+      "cobbles": 86,
+      "sprint": 90,
+      "downhill": 86,
+      "stamina": 88,
+      "recovery": 80
+    }
+  },
+  {
+    "id": "gal_glivar",
+    "name": "Gal Glivar",
+    "birthYear": 2002,
+    "team": "alpecin_premier_tech",
+    "country": "SLO",
+    "nationality": "Slovenia",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 76,
+      "hills": 97,
+      "flat": 86,
+      "timeTrial": 78,
+      "cobbles": 90,
+      "sprint": 88,
+      "downhill": 85,
+      "stamina": 82,
+      "recovery": 83
+    }
+  },
+  {
+    "id": "michael_gogl",
+    "name": "Michael Gogl",
+    "birthYear": 1993,
+    "team": "alpecin_premier_tech",
+    "country": "AUT",
+    "nationality": "Austria",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 80,
+      "hills": 84,
+      "flat": 95,
+      "timeTrial": 81,
+      "cobbles": 82,
+      "sprint": 95,
+      "downhill": 84,
+      "stamina": 90,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "hugo_houle",
+    "name": "Hugo Houle",
+    "birthYear": 1990,
+    "team": "alpecin_premier_tech",
+    "country": "CAN",
+    "nationality": "Canada",
+    "role": "Puncheur",
+    "stats": {
+      "mountains": 77,
+      "hills": 90,
+      "flat": 83,
+      "timeTrial": 78,
+      "cobbles": 84,
+      "sprint": 84,
+      "downhill": 82,
+      "stamina": 85,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "jensen_plowright",
+    "name": "Jensen Plowright",
+    "birthYear": 2000,
+    "team": "alpecin_premier_tech",
+    "country": "AUS",
+    "nationality": "Australia",
+    "role": "Rouleur/TT",
+    "stats": {
+      "mountains": 70,
+      "hills": 77,
+      "flat": 82,
+      "timeTrial": 90,
+      "cobbles": 84,
+      "sprint": 75,
+      "downhill": 89,
+      "stamina": 88,
+      "recovery": 85
+    }
+  },
+  {
+    "id": "johan_price_pejtersen",
+    "name": "Johan Price-Pejtersen",
+    "birthYear": 1999,
+    "team": "alpecin_premier_tech",
+    "country": "DEN",
+    "nationality": "Denmark",
+    "role": "All-rounder",
+    "stats": {
+      "mountains": 82,
+      "hills": 86,
+      "flat": 82,
+      "timeTrial": 86,
+      "cobbles": 78,
+      "sprint": 80,
+      "downhill": 89,
+      "stamina": 88,
+      "recovery": 82
+    }
+  },
+  {
+    "id": "senna_remijn",
+    "name": "Senna Remijn",
+    "birthYear": 2006,
+    "team": "alpecin_premier_tech",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Classics",
+    "stats": {
+      "mountains": 68,
+      "hills": 81,
+      "flat": 83,
+      "timeTrial": 79,
+      "cobbles": 91,
+      "sprint": 85,
+      "downhill": 90,
+      "stamina": 89,
+      "recovery": 80
+    }
+  },
+  {
+    "id": "oscar_riesebeek",
+    "name": "Oscar Riesebeek",
+    "birthYear": 1992,
+    "team": "alpecin_premier_tech",
+    "country": "NED",
+    "nationality": "Netherlands",
+    "role": "Sprinter",
+    "stats": {
+      "mountains": 72,
+      "hills": 79,
+      "flat": 99,
+      "timeTrial": 80,
+      "cobbles": 83,
+      "sprint": 96,
+      "downhill": 90,
+      "stamina": 91,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "florian_senechal",
+    "name": "Florian Sénéchal",
+    "birthYear": 1993,
+    "team": "alpecin_premier_tech",
+    "country": "FRA",
+    "nationality": "France",
+    "role": "GC Rider",
+    "stats": {
+      "mountains": 99,
+      "hills": 91,
+      "flat": 83,
+      "timeTrial": 98,
+      "cobbles": 83,
+      "sprint": 81,
+      "downhill": 97,
+      "stamina": 97,
+      "recovery": 92
+    }
+  },
+  {
+    "id": "sente_sentjens",
+    "name": "Sente Sentjens",
+    "birthYear": 2005,
+    "team": "alpecin_premier_tech",
+    "country": "BEL",
+    "nationality": "Belgium",
+    "role": "Classics",
+    "stats": {
+      "mountains": 70,
+      "hills": 86,
+      "flat": 89,
+      "timeTrial": 81,
+      "cobbles": 98,
+      "sprint": 88,
+      "downhill": 93,
+      "stamina": 92,
+      "recovery": 84
+    }
+  },
+  {
+    "id": "henri_uhlig",
+    "name": "Henri Uhlig",
+    "birthYear": 2001,
+    "team": "alpecin_premier_tech",
+    "country": "GER",
+    "nationality": "Germany",
+    "role": "Climber",
+    "stats": {
+      "mountains": 89,
+      "hills": 87,
+      "flat": 76,
+      "timeTrial": 74,
+      "cobbles": 73,
+      "sprint": 71,
+      "downhill": 88,
+      "stamina": 92,
+      "recovery": 88
+    }
+  },
+  {
+    "id": "luca_vergallito",
+    "name": "Luca Vergallito",
+    "birthYear": 1997,
+    "team": "alpecin_premier_tech",
+    "country": "ITA",
+    "nationality": "Italy",
+    "role": "Climber",
+    "stats": {
+      "mountains": 95,
+      "hills": 85,
+      "flat": 78,
+      "timeTrial": 74,
+      "cobbles": 72,
+      "sprint": 76,
+      "downhill": 82,
+      "stamina": 88,
+      "recovery": 90
     }
   },
   {
