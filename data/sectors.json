@@ -1,0 +1,372 @@
+{
+  "paris_roubaix": [
+    {
+      "startKm": 95.8,
+      "endKm": 98.0,
+      "surface": "cobbles",
+      "sector": "Troisvilles à Inchy",
+      "stars": 3
+    },
+    {
+      "startKm": 102.3,
+      "endKm": 104.1,
+      "surface": "cobbles",
+      "sector": "Viesly à Quiévy",
+      "stars": 3
+    },
+    {
+      "startKm": 104.9,
+      "endKm": 108.6,
+      "surface": "cobbles",
+      "sector": "Quiévy à Fontaine au Tertre",
+      "stars": 4
+    },
+    {
+      "startKm": 111.1,
+      "endKm": 114.1,
+      "surface": "cobbles",
+      "sector": "Viesly à Briastre",
+      "stars": 3
+    },
+    {
+      "startKm": 114.9,
+      "endKm": 115.7,
+      "surface": "cobbles",
+      "sector": "Briastre",
+      "stars": 3
+    },
+    {
+      "startKm": 123.7,
+      "endKm": 124.5,
+      "surface": "cobbles",
+      "sector": "Solesmes à Haussy",
+      "stars": 2
+    },
+    {
+      "startKm": 130.5,
+      "endKm": 131.7,
+      "surface": "cobbles",
+      "sector": "Saulzoir à Verchain-Maugré",
+      "stars": 2
+    },
+    {
+      "startKm": 134.9,
+      "endKm": 136.5,
+      "surface": "cobbles",
+      "sector": "Verchain-Maugré à Quérénaing",
+      "stars": 3
+    },
+    {
+      "startKm": 137.5,
+      "endKm": 140.0,
+      "surface": "cobbles",
+      "sector": "Quérénaing à Maing",
+      "stars": 3
+    },
+    {
+      "startKm": 140.7,
+      "endKm": 142.3,
+      "surface": "cobbles",
+      "sector": "Maing à Monchaux-sur-Écaillon",
+      "stars": 3
+    },
+    {
+      "startKm": 153.6,
+      "endKm": 156.1,
+      "surface": "cobbles",
+      "sector": "Haveluy à Wallers",
+      "stars": 4
+    },
+    {
+      "startKm": 163.0,
+      "endKm": 165.3,
+      "surface": "cobbles",
+      "sector": "Trouée d'Arenberg",
+      "stars": 5
+    },
+    {
+      "startKm": 169.1,
+      "endKm": 170.7,
+      "surface": "cobbles",
+      "sector": "Wallers à Hélesmes",
+      "stars": 3
+    },
+    {
+      "startKm": 175.9,
+      "endKm": 179.6,
+      "surface": "cobbles",
+      "sector": "Hornaing à Wandignies",
+      "stars": 4
+    },
+    {
+      "startKm": 183.3,
+      "endKm": 185.7,
+      "surface": "cobbles",
+      "sector": "Warlaing à Brillon",
+      "stars": 3
+    },
+    {
+      "startKm": 186.8,
+      "endKm": 189.2,
+      "surface": "cobbles",
+      "sector": "Tilloy à Sars-et-Rosières",
+      "stars": 4
+    },
+    {
+      "startKm": 193.2,
+      "endKm": 194.6,
+      "surface": "cobbles",
+      "sector": "Beuvry-la-Forêt à Orchies",
+      "stars": 3
+    },
+    {
+      "startKm": 198.2,
+      "endKm": 199.9,
+      "surface": "cobbles",
+      "sector": "Orchies",
+      "stars": 3
+    },
+    {
+      "startKm": 204.3,
+      "endKm": 207.0,
+      "surface": "cobbles",
+      "sector": "Auchy-lez-Orchies à Bersée",
+      "stars": 4
+    },
+    {
+      "startKm": 209.7,
+      "endKm": 212.7,
+      "surface": "cobbles",
+      "sector": "Mons-en-Pévèle",
+      "stars": 5
+    },
+    {
+      "startKm": 215.7,
+      "endKm": 216.4,
+      "surface": "cobbles",
+      "sector": "Mérignies à Avelin",
+      "stars": 2
+    },
+    {
+      "startKm": 219.1,
+      "endKm": 220.5,
+      "surface": "cobbles",
+      "sector": "Pont-Thibault à Ennevelin",
+      "stars": 3
+    },
+    {
+      "startKm": 224.5,
+      "endKm": 224.7,
+      "surface": "cobbles",
+      "sector": "Templeuve (L'Épinette)",
+      "stars": 1
+    },
+    {
+      "startKm": 225.1,
+      "endKm": 225.6,
+      "surface": "cobbles",
+      "sector": "Templeuve (Moulin de Vertain)",
+      "stars": 2
+    },
+    {
+      "startKm": 231.5,
+      "endKm": 232.8,
+      "surface": "cobbles",
+      "sector": "Cysoing à Bourghelles",
+      "stars": 3
+    },
+    {
+      "startKm": 234.0,
+      "endKm": 235.1,
+      "surface": "cobbles",
+      "sector": "Bourghelles à Wannehain",
+      "stars": 3
+    },
+    {
+      "startKm": 238.4,
+      "endKm": 240.2,
+      "surface": "cobbles",
+      "sector": "Camphin-en-Pévèle",
+      "stars": 4
+    },
+    {
+      "startKm": 241.2,
+      "endKm": 243.3,
+      "surface": "cobbles",
+      "sector": "Carrefour de l'Arbre",
+      "stars": 5
+    },
+    {
+      "startKm": 243.5,
+      "endKm": 244.6,
+      "surface": "cobbles",
+      "sector": "Gruson",
+      "stars": 2
+    },
+    {
+      "startKm": 250.2,
+      "endKm": 251.6,
+      "surface": "cobbles",
+      "sector": "Willems à Hem",
+      "stars": 2
+    },
+    {
+      "startKm": 256.9,
+      "endKm": 257.2,
+      "surface": "cobbles",
+      "sector": "Roubaix (Espace Charles Crupelandt)",
+      "stars": 1
+    }
+  ],
+  "race_strade_bianche": [
+    {
+      "startKm": 10.5,
+      "endKm": 12.9,
+      "surface": "gravel",
+      "sector": "Vidritta",
+      "stars": 1
+    },
+    {
+      "startKm": 16.5,
+      "endKm": 20.0,
+      "surface": "gravel",
+      "sector": "Bagnaia",
+      "stars": 3
+    },
+    {
+      "startKm": 26.1,
+      "endKm": 30.5,
+      "surface": "gravel",
+      "sector": "Radi",
+      "stars": 2
+    },
+    {
+      "startKm": 41.7,
+      "endKm": 42.1,
+      "surface": "gravel",
+      "sector": "Cantiere Torrente Stile",
+      "stars": 1
+    },
+    {
+      "startKm": 64.8,
+      "endKm": 76.7,
+      "surface": "gravel",
+      "sector": "Lucignano d'Asso",
+      "stars": 4
+    },
+    {
+      "startKm": 77.7,
+      "endKm": 85.7,
+      "surface": "gravel",
+      "sector": "Pieve a Salti",
+      "stars": 4
+    },
+    {
+      "startKm": 100.7,
+      "endKm": 110.1,
+      "surface": "gravel",
+      "sector": "San Martino in Grania",
+      "stars": 5
+    },
+    {
+      "startKm": 119.1,
+      "endKm": 130.6,
+      "surface": "gravel",
+      "sector": "Monte Sante Marie",
+      "stars": 5
+    },
+    {
+      "startKm": 149.4,
+      "endKm": 150.0,
+      "surface": "gravel",
+      "sector": "Monteaperti",
+      "stars": 2
+    },
+    {
+      "startKm": 153.8,
+      "endKm": 156.2,
+      "surface": "gravel",
+      "sector": "Colle Pinzuto",
+      "stars": 4
+    },
+    {
+      "startKm": 160.1,
+      "endKm": 161.2,
+      "surface": "gravel",
+      "sector": "Le Tolfe",
+      "stars": 4
+    },
+    {
+      "startKm": 163.4,
+      "endKm": 164.1,
+      "surface": "gravel",
+      "sector": "Strada del Castagno",
+      "stars": 3
+    },
+    {
+      "startKm": 177.2,
+      "endKm": 180.5,
+      "surface": "gravel",
+      "sector": "Montechiaro",
+      "stars": 2
+    },
+    {
+      "startKm": 183.9,
+      "endKm": 186.3,
+      "surface": "gravel",
+      "sector": "Colle Pinzuto",
+      "stars": 4
+    },
+    {
+      "startKm": 190.2,
+      "endKm": 191.3,
+      "surface": "gravel",
+      "sector": "Le Tolfe",
+      "stars": 4
+    }
+  ],
+  "tour_of_flanders": [
+    {
+      "startKm": 102.4,
+      "endKm": 103.53,
+      "surface": "cobbles",
+      "sector": "Lippenhovestraat",
+      "stars": null
+    },
+    {
+      "startKm": 103.9,
+      "endKm": 106.2,
+      "surface": "cobbles",
+      "sector": "Paddestraat",
+      "stars": null
+    },
+    {
+      "startKm": 152.4,
+      "endKm": 153.5,
+      "surface": "cobbles",
+      "sector": "Holleweg",
+      "stars": null
+    },
+    {
+      "startKm": 158.6,
+      "endKm": 161.25,
+      "surface": "cobbles",
+      "sector": "Kerkgate",
+      "stars": null
+    },
+    {
+      "startKm": 161.6,
+      "endKm": 162.4,
+      "surface": "cobbles",
+      "sector": "Jagerij",
+      "stars": null
+    },
+    {
+      "startKm": 229.8,
+      "endKm": 230.2,
+      "surface": "cobbles",
+      "sector": "Mariaborrestraat",
+      "stars": null
+    }
+  ]
+}
