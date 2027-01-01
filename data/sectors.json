@@ -371,25 +371,46 @@
   ],
   "e3_saxo_classic": [
     {
-      "startKm": 61.22,
-      "endKm": 62.72,
+      "startKm": 102.4,
+      "endKm": 103.53,
       "surface": "cobbles",
-      "sector": "Kruisberg",
-      "stars": 3
+      "sector": "Lippenhovestraat",
+      "stars": null
     },
     {
-      "startKm": 110.2,
-      "endKm": 111.7,
+      "startKm": 103.9,
+      "endKm": 106.2,
       "surface": "cobbles",
-      "sector": "Kattenberg",
-      "stars": 4
+      "sector": "Paddestraat",
+      "stars": null
     },
     {
-      "startKm": 159.18,
-      "endKm": 160.18,
+      "startKm": 152.4,
+      "endKm": 153.5,
       "surface": "cobbles",
-      "sector": "Taaienberg",
-      "stars": 3
+      "sector": "Holleweg",
+      "stars": null
+    },
+    {
+      "startKm": 158.6,
+      "endKm": 161.25,
+      "surface": "cobbles",
+      "sector": "Kerkgate",
+      "stars": null
+    },
+    {
+      "startKm": 161.6,
+      "endKm": 162.4,
+      "surface": "cobbles",
+      "sector": "Jagerij",
+      "stars": null
+    },
+    {
+      "startKm": 229.8,
+      "endKm": 230.2,
+      "surface": "cobbles",
+      "sector": "Mariaborrestraat",
+      "stars": null
     }
   ],
   "dwars_door_vlaanderen": [
