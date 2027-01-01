@@ -6,6 +6,7 @@ import json
 import math
 import shutil
 import sys
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 EARTH_RADIUS_KM = 6371.0088
@@ -76,6 +77,70 @@ def read_coordinates(path):
         require(isinstance(coordinate, list) and len(coordinate) >= 3, f"{path}: coordinates need longitude, latitude, and elevation")
         require(all(isinstance(value, (int, float)) and math.isfinite(value) for value in coordinate[:3]), f"{path}: non-numeric coordinate")
     return coordinates
+
+
+def read_gpx_coordinates(path):
+    root = ET.parse(path).getroot()
+    coordinates = []
+    for element in root.iter():
+        if element.tag.rsplit("}", 1)[-1] != "trkpt":
+            continue
+        lon = element.attrib.get("lon")
+        lat = element.attrib.get("lat")
+        require(lon is not None and lat is not None, f"{path}: track point is missing longitude or latitude")
+        try:
+            lon_value, lat_value = float(lon), float(lat)
+        except ValueError:
+            raise ValueError(f"{path}: non-numeric track point coordinate")
+        require(math.isfinite(lon_value) and math.isfinite(lat_value), f"{path}: non-finite track point coordinate")
+        elevation = None
+        for child in element:
+            if child.tag.rsplit("}", 1)[-1] == "ele" and child.text is not None:
+                try:
+                    elevation = float(child.text)
+                except ValueError:
+                    raise ValueError(f"{path}: non-numeric elevation")
+                require(math.isfinite(elevation), f"{path}: non-finite elevation")
+                break
+        coordinates.append([lon_value, lat_value, elevation])
+    require(len(coordinates) >= 2, f"{path}: expected at least two track points")
+    cumulative = [0.0]
+    for a, b in zip(coordinates, coordinates[1:]):
+        cumulative.append(cumulative[-1] + segment_km(a, b))
+    known = [(index, point[2]) for index, point in enumerate(coordinates) if point[2] is not None]
+    require(bool(known), f"{path}: no known elevations to interpolate from")
+    known_indices = [index for index, _ in known]
+    missing_count = 0
+    for index, point in enumerate(coordinates):
+        if point[2] is not None:
+            continue
+        missing_count += 1
+        position = bisect.bisect_left(known_indices, index)
+        previous = position - 1
+        following = position
+        if previous < 0:
+            value = known[0][1]
+        elif following >= len(known):
+            value = known[-1][1]
+        else:
+            left_index, left_elevation = known[previous]
+            right_index, right_elevation = known[following]
+            left_distance = cumulative[left_index]
+            right_distance = cumulative[right_index]
+            if right_distance > left_distance:
+                fraction = (cumulative[index] - left_distance) / (right_distance - left_distance)
+            else:
+                fraction = (index - left_index) / (right_index - left_index)
+            fraction = max(0.0, min(1.0, fraction))
+            value = left_elevation + (right_elevation - left_elevation) * fraction
+        point[2] = clean_number(round(value, 3))
+    return coordinates, missing_count
+
+
+def read_track(path):
+    if path.suffix.lower() == ".gpx":
+        return read_gpx_coordinates(path)
+    return read_coordinates(path), 0
 
 
 def convert_profile(coordinates, old_profile):
@@ -200,7 +265,7 @@ def prepare(repo, entries):
         require(target_profile not in seen_profiles, f"Profile is targeted more than once: {target_profile}")
         seen_profiles.add(target_profile)
         old_profile = json.loads(target_profile.read_text())
-        coordinates = read_coordinates(source)
+        coordinates, imputed_elevations = read_track(source)
         points, marker_count = convert_profile(coordinates, old_profile)
         new_race = copy.deepcopy(race)
         new_race["distance"] = points[-1]["km"]
@@ -212,6 +277,7 @@ def prepare(repo, entries):
             "profile_path": target_profile,
             "points": points,
             "coordinates": coordinates,
+            "imputed_elevations": imputed_elevations,
             "marker_count": marker_count,
         })
     return races_path, races, prepared
@@ -243,7 +309,8 @@ def run(repo, manifest_path, write):
         race = item["race"]
         total_points += len(item["points"])
         destination = f"; move to {item['destination'].relative_to(repo)}" if item["destination"] is not None else ""
-        print(f"{race['id']}: {len(item['points'])} points; distance {race['distance']} -> {item['new_race']['distance']} km; markers={item['marker_count']}{destination}")
+        imputed = f"; imputed_elevations={item['imputed_elevations']}" if item["imputed_elevations"] else ""
+        print(f"{race['id']}: {len(item['points'])} points; distance {race['distance']} -> {item['new_race']['distance']} km; markers={item['marker_count']}{imputed}{destination}")
     print(f"Prepared {len(prepared)} races with {total_points} exact source/output points")
     if write:
         write_outputs(races_path, races, prepared)
@@ -253,14 +320,14 @@ def run(repo, manifest_path, write):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Convert GeoJSON tracks into existing cycling profile JSON files using a race manifest.")
+    parser = argparse.ArgumentParser(description="Convert GeoJSON/GPX tracks into existing cycling profile JSON files using a race manifest.")
     parser.add_argument("manifest", type=Path, help="JSON array of race_id, source, and optional destination_dir entries")
     parser.add_argument("--repo", type=Path, default=Path(__file__).resolve().parents[1], help="Repository root; defaults to the script's repository")
     parser.add_argument("--write", action="store_true", help="Write profiles and race distances; without this flag, only report a dry run")
     args = parser.parse_args()
     try:
         run(args.repo.resolve(), args.manifest.resolve(), args.write)
-    except (OSError, ValueError, json.JSONDecodeError) as error:
+    except (OSError, ValueError, json.JSONDecodeError, ET.ParseError) as error:
         print(f"error: {error}", file=sys.stderr)
         return 1
     return 0
