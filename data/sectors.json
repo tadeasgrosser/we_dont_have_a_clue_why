@@ -368,5 +368,51 @@
       "sector": "Mariaborrestraat",
       "stars": null
     }
+  ],
+  "e3_saxo_classic": [
+    {
+      "startKm": 61.22,
+      "endKm": 62.72,
+      "surface": "cobbles",
+      "sector": "Kruisberg",
+      "stars": 3
+    },
+    {
+      "startKm": 110.2,
+      "endKm": 111.7,
+      "surface": "cobbles",
+      "sector": "Kattenberg",
+      "stars": 4
+    },
+    {
+      "startKm": 159.18,
+      "endKm": 160.18,
+      "surface": "cobbles",
+      "sector": "Taaienberg",
+      "stars": 3
+    }
+  ],
+  "dwars_door_vlaanderen": [
+    {
+      "startKm": 48.98,
+      "endKm": 49.98,
+      "surface": "cobbles",
+      "sector": "Cobbled sector 1",
+      "stars": 2
+    },
+    {
+      "startKm": 97.96,
+      "endKm": 99.46,
+      "surface": "cobbles",
+      "sector": "Cobbled sector 2",
+      "stars": 3
+    },
+    {
+      "startKm": 151.02,
+      "endKm": 152.02,
+      "surface": "cobbles",
+      "sector": "Cobbled sector 3",
+      "stars": 2
+    }
   ]
 }
