@@ -394,25 +394,81 @@
   ],
   "dwars_door_vlaanderen": [
     {
-      "startKm": 48.98,
-      "endKm": 49.98,
+      "startKm": 65.8,
+      "endKm": 66.38,
       "surface": "cobbles",
-      "sector": "Cobbled sector 1",
-      "stars": 2
+      "sector": "Holleweg",
+      "stars": null
     },
     {
-      "startKm": 97.96,
-      "endKm": 99.46,
+      "startKm": 76.0,
+      "endKm": 77.1,
       "surface": "cobbles",
-      "sector": "Cobbled sector 2",
-      "stars": 3
+      "sector": "Berg ten Houte (1)",
+      "stars": null
     },
     {
-      "startKm": 151.02,
-      "endKm": 152.02,
+      "startKm": 103.2,
+      "endKm": 104.26,
       "surface": "cobbles",
-      "sector": "Cobbled sector 3",
-      "stars": 2
+      "sector": "Mariaborrestraat (1)",
+      "stars": null
+    },
+    {
+      "startKm": 113.0,
+      "endKm": 114.1,
+      "surface": "cobbles",
+      "sector": "Berg ten Houte (2)",
+      "stars": null
+    },
+    {
+      "startKm": 140.1,
+      "endKm": 141.16,
+      "surface": "cobbles",
+      "sector": "Mariaborrestraat (2)",
+      "stars": null
+    },
+    {
+      "startKm": 145.5,
+      "endKm": 146.7,
+      "surface": "cobbles",
+      "sector": "Eikenberg",
+      "stars": null
+    },
+    {
+      "startKm": 155.5,
+      "endKm": 156.63,
+      "surface": "cobbles",
+      "sector": "Doorn",
+      "stars": null
+    },
+    {
+      "startKm": 157.7,
+      "endKm": 159.3,
+      "surface": "cobbles",
+      "sector": "Huisepontweg",
+      "stars": null
+    },
+    {
+      "startKm": 162.8,
+      "endKm": 163.2,
+      "surface": "cobbles",
+      "sector": "Nokereberg",
+      "stars": null
+    },
+    {
+      "startKm": 165.5,
+      "endKm": 166.3,
+      "surface": "cobbles",
+      "sector": "Herlegemstraat (1)",
+      "stars": null
+    },
+    {
+      "startKm": 178.3,
+      "endKm": 179.1,
+      "surface": "cobbles",
+      "sector": "Herlegemstraat (2)",
+      "stars": null
     }
   ]
 }
