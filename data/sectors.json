@@ -1,0 +1,800 @@
+{
+  "paris_roubaix": [
+    {
+      "startKm": 95.8,
+      "endKm": 98.0,
+      "surface": "cobbles",
+      "sector": "Troisvilles à Inchy",
+      "stars": 3
+    },
+    {
+      "startKm": 102.3,
+      "endKm": 104.1,
+      "surface": "cobbles",
+      "sector": "Viesly à Quiévy",
+      "stars": 3
+    },
+    {
+      "startKm": 104.9,
+      "endKm": 108.6,
+      "surface": "cobbles",
+      "sector": "Quiévy à Fontaine au Tertre",
+      "stars": 4
+    },
+    {
+      "startKm": 111.1,
+      "endKm": 114.1,
+      "surface": "cobbles",
+      "sector": "Viesly à Briastre",
+      "stars": 3
+    },
+    {
+      "startKm": 114.9,
+      "endKm": 115.7,
+      "surface": "cobbles",
+      "sector": "Briastre",
+      "stars": 3
+    },
+    {
+      "startKm": 123.7,
+      "endKm": 124.5,
+      "surface": "cobbles",
+      "sector": "Solesmes à Haussy",
+      "stars": 2
+    },
+    {
+      "startKm": 130.5,
+      "endKm": 131.7,
+      "surface": "cobbles",
+      "sector": "Saulzoir à Verchain-Maugré",
+      "stars": 2
+    },
+    {
+      "startKm": 134.9,
+      "endKm": 136.5,
+      "surface": "cobbles",
+      "sector": "Verchain-Maugré à Quérénaing",
+      "stars": 3
+    },
+    {
+      "startKm": 137.5,
+      "endKm": 140.0,
+      "surface": "cobbles",
+      "sector": "Quérénaing à Maing",
+      "stars": 3
+    },
+    {
+      "startKm": 140.7,
+      "endKm": 142.3,
+      "surface": "cobbles",
+      "sector": "Maing à Monchaux-sur-Écaillon",
+      "stars": 3
+    },
+    {
+      "startKm": 153.6,
+      "endKm": 156.1,
+      "surface": "cobbles",
+      "sector": "Haveluy à Wallers",
+      "stars": 4
+    },
+    {
+      "startKm": 163.0,
+      "endKm": 165.3,
+      "surface": "cobbles",
+      "sector": "Trouée d'Arenberg",
+      "stars": 5
+    },
+    {
+      "startKm": 169.1,
+      "endKm": 170.7,
+      "surface": "cobbles",
+      "sector": "Wallers à Hélesmes",
+      "stars": 3
+    },
+    {
+      "startKm": 175.9,
+      "endKm": 179.6,
+      "surface": "cobbles",
+      "sector": "Hornaing à Wandignies",
+      "stars": 4
+    },
+    {
+      "startKm": 183.3,
+      "endKm": 185.7,
+      "surface": "cobbles",
+      "sector": "Warlaing à Brillon",
+      "stars": 3
+    },
+    {
+      "startKm": 186.8,
+      "endKm": 189.2,
+      "surface": "cobbles",
+      "sector": "Tilloy à Sars-et-Rosières",
+      "stars": 4
+    },
+    {
+      "startKm": 193.2,
+      "endKm": 194.6,
+      "surface": "cobbles",
+      "sector": "Beuvry-la-Forêt à Orchies",
+      "stars": 3
+    },
+    {
+      "startKm": 198.2,
+      "endKm": 199.9,
+      "surface": "cobbles",
+      "sector": "Orchies",
+      "stars": 3
+    },
+    {
+      "startKm": 204.3,
+      "endKm": 207.0,
+      "surface": "cobbles",
+      "sector": "Auchy-lez-Orchies à Bersée",
+      "stars": 4
+    },
+    {
+      "startKm": 209.7,
+      "endKm": 212.7,
+      "surface": "cobbles",
+      "sector": "Mons-en-Pévèle",
+      "stars": 5
+    },
+    {
+      "startKm": 215.7,
+      "endKm": 216.4,
+      "surface": "cobbles",
+      "sector": "Mérignies à Avelin",
+      "stars": 2
+    },
+    {
+      "startKm": 219.1,
+      "endKm": 220.5,
+      "surface": "cobbles",
+      "sector": "Pont-Thibault à Ennevelin",
+      "stars": 3
+    },
+    {
+      "startKm": 224.5,
+      "endKm": 224.7,
+      "surface": "cobbles",
+      "sector": "Templeuve (L'Épinette)",
+      "stars": 1
+    },
+    {
+      "startKm": 225.1,
+      "endKm": 225.6,
+      "surface": "cobbles",
+      "sector": "Templeuve (Moulin de Vertain)",
+      "stars": 2
+    },
+    {
+      "startKm": 231.5,
+      "endKm": 232.8,
+      "surface": "cobbles",
+      "sector": "Cysoing à Bourghelles",
+      "stars": 3
+    },
+    {
+      "startKm": 234.0,
+      "endKm": 235.1,
+      "surface": "cobbles",
+      "sector": "Bourghelles à Wannehain",
+      "stars": 3
+    },
+    {
+      "startKm": 238.4,
+      "endKm": 240.2,
+      "surface": "cobbles",
+      "sector": "Camphin-en-Pévèle",
+      "stars": 4
+    },
+    {
+      "startKm": 241.2,
+      "endKm": 243.3,
+      "surface": "cobbles",
+      "sector": "Carrefour de l'Arbre",
+      "stars": 5
+    },
+    {
+      "startKm": 243.5,
+      "endKm": 244.6,
+      "surface": "cobbles",
+      "sector": "Gruson",
+      "stars": 2
+    },
+    {
+      "startKm": 250.2,
+      "endKm": 251.6,
+      "surface": "cobbles",
+      "sector": "Willems à Hem",
+      "stars": 2
+    },
+    {
+      "startKm": 256.9,
+      "endKm": 257.2,
+      "surface": "cobbles",
+      "sector": "Roubaix (Espace Charles Crupelandt)",
+      "stars": 1
+    }
+  ],
+  "race_strade_bianche": [
+    {
+      "startKm": 10.5,
+      "endKm": 12.9,
+      "surface": "gravel",
+      "sector": "Vidritta",
+      "stars": 1
+    },
+    {
+      "startKm": 16.5,
+      "endKm": 20.0,
+      "surface": "gravel",
+      "sector": "Bagnaia",
+      "stars": 3
+    },
+    {
+      "startKm": 26.1,
+      "endKm": 30.5,
+      "surface": "gravel",
+      "sector": "Radi",
+      "stars": 2
+    },
+    {
+      "startKm": 41.7,
+      "endKm": 42.1,
+      "surface": "gravel",
+      "sector": "Cantiere Torrente Stile",
+      "stars": 1
+    },
+    {
+      "startKm": 64.8,
+      "endKm": 76.7,
+      "surface": "gravel",
+      "sector": "Lucignano d'Asso",
+      "stars": 4
+    },
+    {
+      "startKm": 77.7,
+      "endKm": 85.7,
+      "surface": "gravel",
+      "sector": "Pieve a Salti",
+      "stars": 4
+    },
+    {
+      "startKm": 100.7,
+      "endKm": 110.1,
+      "surface": "gravel",
+      "sector": "San Martino in Grania",
+      "stars": 5
+    },
+    {
+      "startKm": 119.1,
+      "endKm": 130.6,
+      "surface": "gravel",
+      "sector": "Monte Sante Marie",
+      "stars": 5
+    },
+    {
+      "startKm": 149.4,
+      "endKm": 150.0,
+      "surface": "gravel",
+      "sector": "Monteaperti",
+      "stars": 2
+    },
+    {
+      "startKm": 153.8,
+      "endKm": 156.2,
+      "surface": "gravel",
+      "sector": "Colle Pinzuto",
+      "stars": 4
+    },
+    {
+      "startKm": 160.1,
+      "endKm": 161.2,
+      "surface": "gravel",
+      "sector": "Le Tolfe",
+      "stars": 4
+    },
+    {
+      "startKm": 163.4,
+      "endKm": 164.1,
+      "surface": "gravel",
+      "sector": "Strada del Castagno",
+      "stars": 3
+    },
+    {
+      "startKm": 177.2,
+      "endKm": 180.5,
+      "surface": "gravel",
+      "sector": "Montechiaro",
+      "stars": 2
+    },
+    {
+      "startKm": 183.9,
+      "endKm": 186.3,
+      "surface": "gravel",
+      "sector": "Colle Pinzuto",
+      "stars": 4
+    },
+    {
+      "startKm": 190.2,
+      "endKm": 191.3,
+      "surface": "gravel",
+      "sector": "Le Tolfe",
+      "stars": 4
+    }
+  ],
+  "ronde_van_vlaanderen": [
+    {
+      "startKm": 135.0,
+      "endKm": 137.2,
+      "surface": "cobbles",
+      "sector": "Oude Kwaremont (1st pass)",
+      "stars": 5
+    },
+    {
+      "startKm": 150.9,
+      "endKm": 152.1,
+      "surface": "cobbles",
+      "sector": "Eikenberg",
+      "stars": 3
+    },
+    {
+      "startKm": 167.5,
+      "endKm": 167.963,
+      "surface": "cobbles",
+      "sector": "Molenberg",
+      "stars": 4
+    },
+    {
+      "startKm": 196.6,
+      "endKm": 197.7,
+      "surface": "cobbles",
+      "sector": "Berg Ten Houte (cobbles / asphalt)",
+      "stars": 3
+    },
+    {
+      "startKm": 215.9,
+      "endKm": 218.1,
+      "surface": "cobbles",
+      "sector": "Oude Kwaremont (2nd pass)",
+      "stars": 5
+    },
+    {
+      "startKm": 219.4,
+      "endKm": 219.76,
+      "surface": "cobbles",
+      "sector": "Paterberg (1st pass)",
+      "stars": 5
+    },
+    {
+      "startKm": 225.7,
+      "endKm": 226.3,
+      "surface": "cobbles",
+      "sector": "Koppenberg",
+      "stars": 5
+    },
+    {
+      "startKm": 234.2,
+      "endKm": 234.73,
+      "surface": "cobbles",
+      "sector": "Taaienberg",
+      "stars": 3
+    },
+    {
+      "startKm": 244.5,
+      "endKm": 247.2,
+      "surface": "cobbles",
+      "sector": "Oude Kruisberg / Hotond (cobbles / asphalt)",
+      "stars": 3
+    },
+    {
+      "startKm": 254.3,
+      "endKm": 256.5,
+      "surface": "cobbles",
+      "sector": "Oude Kwaremont (3rd pass)",
+      "stars": 5
+    },
+    {
+      "startKm": 257.8,
+      "endKm": 258.16,
+      "surface": "cobbles",
+      "sector": "Paterberg (2nd pass)",
+      "stars": 5
+    }
+  ],
+  "e3_saxo_classic": [
+    {
+      "startKm": 31.5,
+      "endKm": 32.3,
+      "surface": "cobbles",
+      "sector": "Katteberg",
+      "stars": 3
+    },
+    {
+      "startKm": 107.4,
+      "endKm": 110.1,
+      "surface": "cobbles",
+      "sector": "Oude Kruisberg",
+      "stars": 3
+    },
+    {
+      "startKm": 121.3,
+      "endKm": 123.5,
+      "surface": "cobbles",
+      "sector": "Oude Kwaremont (1st pass)",
+      "stars": 5
+    },
+    {
+      "startKm": 125.7,
+      "endKm": 128.4,
+      "surface": "cobbles",
+      "sector": "Hotondberg (Hotond)",
+      "stars": 3
+    },
+    {
+      "startKm": 137.6,
+      "endKm": 138.13,
+      "surface": "cobbles",
+      "sector": "Taaienberg",
+      "stars": 3
+    },
+    {
+      "startKm": 148.2,
+      "endKm": 149.4,
+      "surface": "cobbles",
+      "sector": "Eikenberg",
+      "stars": 3
+    },
+    {
+      "startKm": 166.2,
+      "endKm": 166.56,
+      "surface": "cobbles",
+      "sector": "Paterberg",
+      "stars": 5
+    },
+    {
+      "startKm": 169.0,
+      "endKm": 171.2,
+      "surface": "cobbles",
+      "sector": "Oude Kwaremont (2nd pass)",
+      "stars": 5
+    }
+  ],
+  "dwars_door_vlaanderen": [
+    {
+      "startKm": 65.8,
+      "endKm": 67.3,
+      "surface": "cobbles",
+      "sector": "Holleweg",
+      "stars": 3
+    },
+    {
+      "startKm": 76.0,
+      "endKm": 77.1,
+      "surface": "cobbles",
+      "sector": "Berg Ten Houte (1st pass, climb)",
+      "stars": 3
+    },
+    {
+      "startKm": 96.7,
+      "endKm": 99.4,
+      "surface": "cobbles",
+      "sector": "Hotond (1st pass, climb)",
+      "stars": 3
+    },
+    {
+      "startKm": 103.2,
+      "endKm": 105.2,
+      "surface": "cobbles",
+      "sector": "Mariaborrestraat (1st pass)",
+      "stars": 1
+    },
+    {
+      "startKm": 113.0,
+      "endKm": 114.1,
+      "surface": "cobbles",
+      "sector": "Berg Ten Houte (2nd pass, climb)",
+      "stars": 3
+    },
+    {
+      "startKm": 133.6,
+      "endKm": 136.3,
+      "surface": "cobbles",
+      "sector": "Hotond (2nd pass, climb)",
+      "stars": 3
+    },
+    {
+      "startKm": 140.1,
+      "endKm": 142.1,
+      "surface": "cobbles",
+      "sector": "Mariaborrestraat (2nd pass)",
+      "stars": 1
+    },
+    {
+      "startKm": 145.5,
+      "endKm": 146.7,
+      "surface": "cobbles",
+      "sector": "Eikenberg (climb)",
+      "stars": 3
+    },
+    {
+      "startKm": 154.5,
+      "endKm": 156.12,
+      "surface": "cobbles",
+      "sector": "Doorn",
+      "stars": 3
+    },
+    {
+      "startKm": 157.7,
+      "endKm": 159.15,
+      "surface": "cobbles",
+      "sector": "Huisepontweg",
+      "stars": 3
+    },
+    {
+      "startKm": 165.5,
+      "endKm": 166.7,
+      "surface": "cobbles",
+      "sector": "Herlegemstraat (1st pass)",
+      "stars": 3
+    },
+    {
+      "startKm": 178.3,
+      "endKm": 179.5,
+      "surface": "cobbles",
+      "sector": "Herlegemstraat (2nd pass)",
+      "stars": 3
+    }
+  ],
+  "omloop_het_nieuwsblad": [
+    {
+      "startKm": 41.8,
+      "endKm": 44.1,
+      "surface": "cobbles",
+      "sector": "Paddestraat",
+      "stars": 3
+    },
+    {
+      "startKm": 58.2,
+      "endKm": 60.2,
+      "surface": "cobbles",
+      "sector": "Haaghoek (1st)",
+      "stars": 3
+    },
+    {
+      "startKm": 112.9,
+      "endKm": 114.7,
+      "surface": "cobbles",
+      "sector": "Lange Munte",
+      "stars": 3
+    },
+    {
+      "startKm": 129.9,
+      "endKm": 131.9,
+      "surface": "cobbles",
+      "sector": "Haaghoek (2nd)",
+      "stars": 3
+    },
+    {
+      "startKm": 147.5,
+      "endKm": 149.0,
+      "surface": "cobbles",
+      "sector": "Holleweg",
+      "stars": 3
+    },
+    {
+      "startKm": 153.8,
+      "endKm": 156.3,
+      "surface": "cobbles",
+      "sector": "Kerkgate",
+      "stars": 3
+    },
+    {
+      "startKm": 156.7,
+      "endKm": 157.5,
+      "surface": "cobbles",
+      "sector": "Jagerij",
+      "stars": 3
+    },
+    {
+      "startKm": 167.1,
+      "endKm": 169.1,
+      "surface": "cobbles",
+      "sector": "Haaghoek (3rd)",
+      "stars": 3
+    }
+  ],
+  "tro_bro_leon": [
+    {
+      "startKm": 31.3,
+      "endKm": 33.3,
+      "surface": "cobbles",
+      "sector": "Ribin de Kervalanoc (N° 29)",
+      "stars": 3
+    },
+    {
+      "startKm": 39.4,
+      "endKm": 40.8,
+      "surface": "cobbles",
+      "sector": "Ribin de Kerhenguer (N° 28)",
+      "stars": 3
+    },
+    {
+      "startKm": 48.5,
+      "endKm": 49.9,
+      "surface": "cobbles",
+      "sector": "Ribin de Tréoulen (N° 27)",
+      "stars": 3
+    },
+    {
+      "startKm": 60.7,
+      "endKm": 61.9,
+      "surface": "cobbles",
+      "sector": "Ribin de Landonoï (N° 26)",
+      "stars": 3
+    },
+    {
+      "startKm": 73.3,
+      "endKm": 75.6,
+      "surface": "cobbles",
+      "sector": "Ribin de Keryel (N° 25)",
+      "stars": 3
+    },
+    {
+      "startKm": 85.2,
+      "endKm": 85.7,
+      "surface": "cobbles",
+      "sector": "Ribin de Goarem-Perzic (N° 24)",
+      "stars": 3
+    },
+    {
+      "startKm": 87.9,
+      "endKm": 90.1,
+      "surface": "cobbles",
+      "sector": "Ribin de Kerscoziou (N° 23)",
+      "stars": 3
+    },
+    {
+      "startKm": 112.5,
+      "endKm": 113.3,
+      "surface": "cobbles",
+      "sector": "Ribin de Mez ar Goff (N° 21)",
+      "stars": 3
+    },
+    {
+      "startKm": 116.7,
+      "endKm": 118.3,
+      "surface": "cobbles",
+      "sector": "Ribin de Messoudal'ch (N° 20)",
+      "stars": 3
+    },
+    {
+      "startKm": 129.2,
+      "endKm": 130.4,
+      "surface": "cobbles",
+      "sector": "Ribin de Ty Pri (N° 19)",
+      "stars": 3
+    },
+    {
+      "startKm": 133.7,
+      "endKm": 135.4,
+      "surface": "cobbles",
+      "sector": "Ribin de Bremeloc (N° 18)",
+      "stars": 3
+    },
+    {
+      "startKm": 138.8,
+      "endKm": 139.9,
+      "surface": "cobbles",
+      "sector": "Ribin de Le Ribl (N° 17)",
+      "stars": 3
+    },
+    {
+      "startKm": 141.4,
+      "endKm": 142.2,
+      "surface": "cobbles",
+      "sector": "Ribin de Le Cosquer (N° 16)",
+      "stars": 3
+    },
+    {
+      "startKm": 144.0,
+      "endKm": 145.3,
+      "surface": "cobbles",
+      "sector": "Ribin de Kerouant (N° 15)",
+      "stars": 3
+    },
+    {
+      "startKm": 149.2,
+      "endKm": 150.4,
+      "surface": "cobbles",
+      "sector": "Ribin de Lanrivanan (N° 13)",
+      "stars": 3
+    },
+    {
+      "startKm": 154.1,
+      "endKm": 154.8,
+      "surface": "cobbles",
+      "sector": "Ribin de Meshuel (N° 12) (repeated)",
+      "stars": 3
+    },
+    {
+      "startKm": 157.6,
+      "endKm": 158.4,
+      "surface": "cobbles",
+      "sector": "Ribin de Kerosven (N° 11) (repeated)",
+      "stars": 3
+    },
+    {
+      "startKm": 161.3,
+      "endKm": 162.9,
+      "surface": "cobbles",
+      "sector": "Ribin de Keradraon (N° 10) (repeated)",
+      "stars": 4
+    },
+    {
+      "startKm": 164.9,
+      "endKm": 165.5,
+      "surface": "cobbles",
+      "sector": "Ribin de Mescoat (N° 9)",
+      "stars": 3
+    },
+    {
+      "startKm": 166.1,
+      "endKm": 166.7,
+      "surface": "cobbles",
+      "sector": "Ribin de Keringall (N° 8)",
+      "stars": 3
+    },
+    {
+      "startKm": 177.1,
+      "endKm": 177.8,
+      "surface": "cobbles",
+      "sector": "Ribin de Correquear Coum (N° 7)",
+      "stars": 3
+    },
+    {
+      "startKm": 179.3,
+      "endKm": 180.0,
+      "surface": "cobbles",
+      "sector": "Ribin de Mescleguer (N° 6)",
+      "stars": 3
+    },
+    {
+      "startKm": 180.5,
+      "endKm": 182.5,
+      "surface": "cobbles",
+      "sector": "Ribin de Kerdraon (N° 5)",
+      "stars": 4
+    },
+    {
+      "startKm": 186.5,
+      "endKm": 187.2,
+      "surface": "cobbles",
+      "sector": "Ribin de Meshuel (N° 4) (repeated)",
+      "stars": 3
+    },
+    {
+      "startKm": 190.0,
+      "endKm": 190.8,
+      "surface": "cobbles",
+      "sector": "Ribin de Kerosven (N° 3) (repeated)",
+      "stars": 3
+    },
+    {
+      "startKm": 193.7,
+      "endKm": 195.3,
+      "surface": "cobbles",
+      "sector": "Ribin de Keradraon (N° 2) (repeated)",
+      "stars": 4
+    },
+    {
+      "startKm": 199.2,
+      "endKm": 199.9,
+      "surface": "cobbles",
+      "sector": "Ribin de Meshuel (N° 1) (repeated)",
+      "stars": 3
+    }
+  ]
+}

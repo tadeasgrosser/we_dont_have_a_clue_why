@@ -1,0 +1,602 @@
+[
+  {
+    "text": "Bad weather cancels the race.",
+    "cash": -200,
+    "fatigue": 0,
+    "pressure": -5
+  },
+  {
+    "text": "A podium finish brings extra prize money.",
+    "cash": 1000,
+    "fatigue": 20,
+    "pressure": 10
+  },
+  {
+    "text": "Illness forces you to skip training.",
+    "cash": -100,
+    "fatigue": 20,
+    "pressure": 10
+  },
+  {
+    "text": "A teammate helps you through a difficult moment.",
+    "cash": 0,
+    "fatigue": -5,
+    "pressure": -5
+  },
+  {
+    "text": "A journalist questions your form.",
+    "cash": 0,
+    "fatigue": 0,
+    "pressure": 10
+  },
+  {
+    "text": "Crosswinds split the peloton.",
+    "cash": 0,
+    "fatigue": 10,
+    "pressure": 5
+  },
+  {
+    "text": "You sell an old bike.",
+    "cash": 400,
+    "fatigue": 0,
+    "pressure": -5
+  },
+  {
+    "text": "A mechanical failure costs time and money.",
+    "cash": -300,
+    "fatigue": 5,
+    "pressure": 5
+  },
+  {
+    "text": "A new equipment sponsor joins the team.",
+    "cash": 1000,
+    "fatigue": 0,
+    "pressure": 5
+  },
+  {
+    "text": "A poor warm-up leaves you tense.",
+    "cash": 0,
+    "fatigue": 5,
+    "pressure": 5
+  },
+  {
+    "text": "The team car breaks down again.",
+    "cash": -200,
+    "fatigue": 5,
+    "pressure": 5
+  },
+  {
+    "text": "A stage victory earns a reward.",
+    "cash": 1500,
+    "fatigue": 25,
+    "pressure": 15
+  },
+  {
+    "text": "The team bus breaks down on the way to the race.",
+    "cash": -300,
+    "fatigue": 10,
+    "pressure": 5
+  },
+  {
+    "text": "You get a flat tire during training.",
+    "cash": -30,
+    "fatigue": 3,
+    "pressure": 0
+  },
+  {
+    "text": "A used bike purchase saves money.",
+    "cash": -300,
+    "fatigue": 0,
+    "pressure": 0
+  },
+  {
+    "text": "Jet lag makes the first days difficult.",
+    "cash": 0,
+    "fatigue": 15,
+    "pressure": 5
+  },
+  {
+    "text": "A good weather forecast lifts your mood.",
+    "cash": 0,
+    "fatigue": 0,
+    "pressure": -5
+  },
+  {
+    "text": "A surprise recovery package arrives.",
+    "cash": 0,
+    "fatigue": -10,
+    "pressure": -5
+  },
+  {
+    "text": "A family emergency distracts you.",
+    "cash": -100,
+    "fatigue": 10,
+    "pressure": 15
+  },
+  {
+    "text": "A fan meeting boosts your spirits.",
+    "cash": 100,
+    "fatigue": 0,
+    "pressure": -5
+  },
+  {
+    "text": "Your bike needs a new drivetrain.",
+    "cash": -150,
+    "fatigue": 0,
+    "pressure": 0
+  },
+  {
+    "text": "Heavy rain soaks your equipment.",
+    "cash": -50,
+    "fatigue": 10,
+    "pressure": 5
+  },
+  {
+    "text": "You buy a new bike for the season.",
+    "cash": -1000,
+    "fatigue": 0,
+    "pressure": -5
+  },
+  {
+    "text": "A quiet week out of the spotlight.",
+    "cash": 0,
+    "fatigue": 0,
+    "pressure": -8
+  },
+  {
+    "text": "A wheel sponsorship covers your equipment costs.",
+    "cash": 500,
+    "fatigue": 0,
+    "pressure": -5
+  },
+  {
+    "text": "The race is neutralized, reducing the effort.",
+    "cash": 0,
+    "fatigue": -5,
+    "pressure": -5
+  },
+  {
+    "text": "A quiet training week goes well.",
+    "cash": 0,
+    "fatigue": -5,
+    "pressure": -5
+  },
+  {
+    "text": "A good team atmosphere lifts everyone.",
+    "cash": 0,
+    "fatigue": -5,
+    "pressure": -5
+  },
+  {
+    "text": "The crowd gives you a boost.",
+    "cash": 0,
+    "fatigue": 0,
+    "pressure": -5
+  },
+  {
+    "text": "A contract extension secures your future.",
+    "cash": 2000,
+    "fatigue": 0,
+    "pressure": -10
+  },
+  {
+    "text": "Pre-race jitters keep you alert.",
+    "cash": 0,
+    "fatigue": 0,
+    "pressure": 10
+  },
+  {
+    "text": "A difficult race result increases pressure.",
+    "cash": 0,
+    "fatigue": 15,
+    "pressure": 20
+  },
+  {
+    "text": "A supplement issue raises questions.",
+    "cash": 0,
+    "fatigue": 0,
+    "pressure": 10
+  },
+  {
+    "text": "Altitude acclimatization goes well.",
+    "cash": 0,
+    "fatigue": -10,
+    "pressure": -5
+  },
+  {
+    "text": "A smooth flight leaves you well rested.",
+    "cash": 0,
+    "fatigue": -5,
+    "pressure": 0
+  },
+  {
+    "text": "The race organizer apologizes for the disruption.",
+    "cash": 0,
+    "fatigue": 0,
+    "pressure": -5
+  },
+  {
+    "text": "A race cancellation brings a refund.",
+    "cash": 200,
+    "fatigue": 0,
+    "pressure": -5
+  },
+  {
+    "text": "The team pays a performance bonus.",
+    "cash": 500,
+    "fatigue": 0,
+    "pressure": -5
+  },
+  {
+    "text": "A windy stage tests your resilience.",
+    "cash": 0,
+    "fatigue": 10,
+    "pressure": 0
+  },
+  {
+    "text": "Your main sponsor withdraws support.",
+    "cash": -1000,
+    "fatigue": 0,
+    "pressure": 15
+  },
+  {
+    "text": "Your luggage goes missing.",
+    "cash": -200,
+    "fatigue": 5,
+    "pressure": 10
+  },
+  {
+    "text": "A clean drug test brings relief.",
+    "cash": 0,
+    "fatigue": 0,
+    "pressure": -5
+  },
+  {
+    "text": "A road closure forces a detour.",
+    "cash": 0,
+    "fatigue": 5,
+    "pressure": 5
+  },
+  {
+    "text": "Your bike crashes during a transport delay.",
+    "cash": -500,
+    "fatigue": 25,
+    "pressure": 15
+  },
+  {
+    "text": "You win a stage and earn a bonus.",
+    "cash": 1500,
+    "fatigue": 25,
+    "pressure": 15
+  },
+  {
+    "text": "A drivetrain replacement is required.",
+    "cash": -400,
+    "fatigue": 0,
+    "pressure": 0
+  },
+  {
+    "text": "A tense team meeting adds pressure.",
+    "cash": 0,
+    "fatigue": 0,
+    "pressure": 5
+  },
+  {
+    "text": "A good start puts you in position.",
+    "cash": 0,
+    "fatigue": 0,
+    "pressure": -5
+  },
+  {
+    "text": "You buy a new set of wheels.",
+    "cash": -800,
+    "fatigue": 0,
+    "pressure": -5
+  },
+  {
+    "text": "An unexpected expense appears.",
+    "cash": -250,
+    "fatigue": 0,
+    "pressure": 5
+  },
+  {
+    "text": "A contract bonus is paid.",
+    "cash": 2000,
+    "fatigue": 0,
+    "pressure": -10
+  },
+  {
+    "text": "An injury scare keeps you out of training.",
+    "cash": -300,
+    "fatigue": 30,
+    "pressure": 20
+  },
+  {
+    "text": "A podium bonus arrives from the team.",
+    "cash": 1000,
+    "fatigue": 20,
+    "pressure": 10
+  },
+  {
+    "text": "A media interview goes smoothly.",
+    "cash": 0,
+    "fatigue": 0,
+    "pressure": 5
+  },
+  {
+    "text": "A bad start leaves you chasing.",
+    "cash": 0,
+    "fatigue": 0,
+    "pressure": 10
+  },
+  {
+    "text": "A tailwind helps you conserve energy.",
+    "cash": 0,
+    "fatigue": -5,
+    "pressure": 0
+  },
+  {
+    "text": "Race prize money tops up your budget.",
+    "cash": 1000,
+    "fatigue": 20,
+    "pressure": 10
+  },
+  {
+    "text": "A late start disrupts your routine.",
+    "cash": 0,
+    "fatigue": 5,
+    "pressure": 5
+  },
+  {
+    "text": "A bike wash keeps everything running smoothly.",
+    "cash": -50,
+    "fatigue": 0,
+    "pressure": 0
+  },
+  {
+    "text": "Race day nerves are high.",
+    "cash": 0,
+    "fatigue": 0,
+    "pressure": 15
+  },
+  {
+    "text": "A good night's sleep restores your energy.",
+    "cash": 0,
+    "fatigue": -15,
+    "pressure": 0
+  },
+  {
+    "text": "A long travel day leaves you tired.",
+    "cash": -100,
+    "fatigue": 10,
+    "pressure": 0
+  },
+  {
+    "text": "The hotel is noisy and hard to sleep in.",
+    "cash": 0,
+    "fatigue": 5,
+    "pressure": 5
+  },
+  {
+    "text": "A physiotherapy session relieves tight muscles.",
+    "cash": -100,
+    "fatigue": -20,
+    "pressure": 0
+  },
+  {
+    "text": "Rain and crosswinds make racing difficult.",
+    "cash": 0,
+    "fatigue": 15,
+    "pressure": 10
+  },
+  {
+    "text": "The race organizer adds a completion bonus.",
+    "cash": 300,
+    "fatigue": 0,
+    "pressure": 5
+  },
+  {
+    "text": "A rival's attack raises the pressure.",
+    "cash": 0,
+    "fatigue": 0,
+    "pressure": 10
+  },
+  {
+    "text": "A bad weather forecast adds pressure.",
+    "cash": 0,
+    "fatigue": 0,
+    "pressure": 5
+  },
+  {
+    "text": "A cold snap makes warming up tough.",
+    "cash": 0,
+    "fatigue": 10,
+    "pressure": 0
+  },
+  {
+    "text": "A heatwave drains your energy.",
+    "cash": 0,
+    "fatigue": 20,
+    "pressure": 10
+  },
+  {
+    "text": "The team hotel is not what was booked.",
+    "cash": 0,
+    "fatigue": 5,
+    "pressure": 5
+  },
+  {
+    "text": "A podcast interview brings in extra cash.",
+    "cash": 300,
+    "fatigue": 0,
+    "pressure": 5
+  },
+  {
+    "text": "The team car gets a puncture.",
+    "cash": -100,
+    "fatigue": 5,
+    "pressure": 0
+  },
+  {
+    "text": "An unexpected sponsor meeting takes place.",
+    "cash": 0,
+    "fatigue": 0,
+    "pressure": 5
+  },
+  {
+    "text": "An unexpected sponsor bonus arrives.",
+    "cash": 200,
+    "fatigue": 0,
+    "pressure": 3
+  },
+  {
+    "text": "Great week of sleep. Legs feel fresh.",
+    "cash": 0,
+    "fatigue": -10,
+    "pressure": 0
+  },
+  {
+    "text": "Positive press coverage lifts your confidence.",
+    "cash": 0,
+    "fatigue": 0,
+    "pressure": -5
+  },
+  {
+    "text": "A massage gun speeds up recovery.",
+    "cash": -50,
+    "fatigue": -10,
+    "pressure": 0
+  },
+  {
+    "text": "A comfortable hotel helps you recover.",
+    "cash": 0,
+    "fatigue": -5,
+    "pressure": -5
+  },
+  {
+    "text": "A crash ends your race early.",
+    "cash": -500,
+    "fatigue": 25,
+    "pressure": 15
+  },
+  {
+    "text": "A recovery week leaves your legs fresh.",
+    "cash": 0,
+    "fatigue": -25,
+    "pressure": -10
+  },
+  {
+    "text": "Food poisoning ruins a travel day.",
+    "cash": -150,
+    "fatigue": 25,
+    "pressure": 15
+  },
+  {
+    "text": "A local sponsor slips you a bonus.",
+    "cash": 200,
+    "fatigue": 0,
+    "pressure": 3
+  },
+  {
+    "text": "Your flight is delayed before the race.",
+    "cash": 0,
+    "fatigue": 10,
+    "pressure": 10
+  },
+  {
+    "text": "A journalist criticizes your climbing.",
+    "cash": 0,
+    "fatigue": 0,
+    "pressure": 10
+  },
+  {
+    "text": "Recovery sleep restores your legs.",
+    "cash": 0,
+    "fatigue": -15,
+    "pressure": 0
+  },
+  {
+    "text": "A confident warm-up settles your nerves.",
+    "cash": 0,
+    "fatigue": -5,
+    "pressure": -5
+  },
+  {
+    "text": "You get a cramp during the final climb.",
+    "cash": 0,
+    "fatigue": 10,
+    "pressure": 5
+  },
+  {
+    "text": "A drug test adds pressure.",
+    "cash": 0,
+    "fatigue": 0,
+    "pressure": 10
+  },
+  {
+    "text": "A sponsor pullout creates uncertainty.",
+    "cash": -1000,
+    "fatigue": 0,
+    "pressure": 15
+  },
+  {
+    "text": "A new nutrition plan supports recovery.",
+    "cash": -100,
+    "fatigue": -5,
+    "pressure": 0
+  },
+  {
+    "text": "A hydration shortage slows you down.",
+    "cash": 0,
+    "fatigue": 15,
+    "pressure": 5
+  },
+  {
+    "text": "A physiotherapy appointment helps you train.",
+    "cash": -100,
+    "fatigue": -20,
+    "pressure": 0
+  },
+  {
+    "text": "A quick wheel change saves the day.",
+    "cash": -200,
+    "fatigue": 2,
+    "pressure": 0
+  },
+  {
+    "text": "You pick up a minor knock.",
+    "cash": 0,
+    "fatigue": 10,
+    "pressure": 5
+  },
+  {
+    "text": "A solid race result brings a small prize.",
+    "cash": 500,
+    "fatigue": 15,
+    "pressure": 5
+  },
+  {
+    "text": "A mechanical problem before the start adds stress.",
+    "cash": -100,
+    "fatigue": 0,
+    "pressure": 10
+  },
+  {
+    "text": "A flat tire before the start costs time.",
+    "cash": -50,
+    "fatigue": 0,
+    "pressure": 10
+  },
+  {
+    "text": "A headwind makes the stage harder.",
+    "cash": 0,
+    "fatigue": 10,
+    "pressure": 0
+  },
+  {
+    "text": "Altitude sickness slows your acclimatization.",
+    "cash": -200,
+    "fatigue": 25,
+    "pressure": 15
+  }
+]
