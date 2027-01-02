@@ -381,25 +381,33 @@
     "km": 31.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Kervalanoc (N° 29)",
+    "stars": 3
   },
   {
     "km": 32.0,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Kervalanoc (N° 29)",
+    "stars": 3
   },
   {
     "km": 32.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Kervalanoc (N° 29)",
+    "stars": 3
   },
   {
     "km": 33.0,
     "elevation": 26,
     "gradient": 1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Kervalanoc (N° 29)",
+    "stars": 3
   },
   {
     "km": 33.5,
@@ -477,19 +485,25 @@
     "km": 39.5,
     "elevation": 53,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Kerhenguer (N° 28)",
+    "stars": 3
   },
   {
     "km": 40.0,
     "elevation": 47,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Kerhenguer (N° 28)",
+    "stars": 3
   },
   {
     "km": 40.5,
     "elevation": 41,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Kerhenguer (N° 28)",
+    "stars": 3
   },
   {
     "km": 41.0,
@@ -585,19 +599,25 @@
     "km": 48.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Tréoulen (N° 27)",
+    "stars": 3
   },
   {
     "km": 49.0,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Tréoulen (N° 27)",
+    "stars": 3
   },
   {
     "km": 49.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Tréoulen (N° 27)",
+    "stars": 3
   },
   {
     "km": 50.0,
@@ -735,13 +755,17 @@
     "km": 61.0,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Landonoï (N° 26)",
+    "stars": 3
   },
   {
     "km": 61.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Landonoï (N° 26)",
+    "stars": 3
   },
   {
     "km": 62.0,
@@ -837,9 +861,7 @@
     "km": 69.39,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "cobbles",
-    "sector": "Tro-Bro Léon",
-    "stars": 3
+    "surface": "road"
   },
   {
     "km": 69.5,
@@ -893,31 +915,41 @@
     "km": 73.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Keryel (N° 25)",
+    "stars": 3
   },
   {
     "km": 74.0,
     "elevation": 26,
     "gradient": 1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Keryel (N° 25)",
+    "stars": 3
   },
   {
     "km": 74.5,
     "elevation": 33,
     "gradient": 1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Keryel (N° 25)",
+    "stars": 3
   },
   {
     "km": 75.0,
     "elevation": 39,
     "gradient": 1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Keryel (N° 25)",
+    "stars": 3
   },
   {
     "km": 75.5,
     "elevation": 45,
     "gradient": 1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Keryel (N° 25)",
+    "stars": 3
   },
   {
     "km": 76.0,
@@ -1037,7 +1069,9 @@
     "km": 85.5,
     "elevation": 22,
     "gradient": -0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Goarem-Perzic (N° 24)",
+    "stars": 3
   },
   {
     "km": 86.0,
@@ -1067,31 +1101,41 @@
     "km": 88.0,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Kerscoziou (N° 23)",
+    "stars": 3
   },
   {
     "km": 88.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Kerscoziou (N° 23)",
+    "stars": 3
   },
   {
     "km": 89.0,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Kerscoziou (N° 23)",
+    "stars": 3
   },
   {
     "km": 89.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Kerscoziou (N° 23)",
+    "stars": 3
   },
   {
     "km": 90.0,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Kerscoziou (N° 23)",
+    "stars": 3
   },
   {
     "km": 90.5,
@@ -1361,13 +1405,17 @@
     "km": 112.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Mez ar Goff (N° 21)",
+    "stars": 3
   },
   {
     "km": 113.0,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Mez ar Goff (N° 21)",
+    "stars": 3
   },
   {
     "km": 113.5,
@@ -1415,19 +1463,25 @@
     "km": 117.0,
     "elevation": 43,
     "gradient": 1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Messoudal'ch (N° 20)",
+    "stars": 3
   },
   {
     "km": 117.5,
     "elevation": 47,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Messoudal'ch (N° 20)",
+    "stars": 3
   },
   {
     "km": 118.0,
     "elevation": 51,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Messoudal'ch (N° 20)",
+    "stars": 3
   },
   {
     "km": 118.5,
@@ -1565,13 +1619,17 @@
     "km": 129.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Ty Pri (N° 19)",
+    "stars": 3
   },
   {
     "km": 130.0,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Ty Pri (N° 19)",
+    "stars": 3
   },
   {
     "km": 130.5,
@@ -1619,19 +1677,25 @@
     "km": 134.0,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Bremeloc (N° 18)",
+    "stars": 3
   },
   {
     "km": 134.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Bremeloc (N° 18)",
+    "stars": 3
   },
   {
     "km": 135.0,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Bremeloc (N° 18)",
+    "stars": 3
   },
   {
     "km": 135.5,
@@ -1679,21 +1743,23 @@
     "km": 138.78,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "cobbles",
-    "sector": "Bretagne cobbles",
-    "stars": 2
+    "surface": "road"
   },
   {
     "km": 139.0,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Le Ribl (N° 17)",
+    "stars": 3
   },
   {
     "km": 139.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Le Ribl (N° 17)",
+    "stars": 3
   },
   {
     "km": 140.0,
@@ -1717,13 +1783,17 @@
     "km": 141.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Le Cosquer (N° 16)",
+    "stars": 3
   },
   {
     "km": 142.0,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Le Cosquer (N° 16)",
+    "stars": 3
   },
   {
     "km": 142.5,
@@ -1747,19 +1817,25 @@
     "km": 144.0,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Kerouant (N° 15)",
+    "stars": 3
   },
   {
     "km": 144.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Kerouant (N° 15)",
+    "stars": 3
   },
   {
     "km": 145.0,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Kerouant (N° 15)",
+    "stars": 3
   },
   {
     "km": 145.5,
@@ -1813,13 +1889,17 @@
     "km": 149.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Lanrivanan (N° 13)",
+    "stars": 3
   },
   {
     "km": 150.0,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Lanrivanan (N° 13)",
+    "stars": 3
   },
   {
     "km": 150.5,
@@ -1873,7 +1953,9 @@
     "km": 154.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Meshuel (N° 12) (repeated)",
+    "stars": 3
   },
   {
     "km": 155.0,
@@ -1915,7 +1997,9 @@
     "km": 158.0,
     "elevation": 32,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Kerosven (N° 11) (repeated)",
+    "stars": 3
   },
   {
     "km": 158.5,
@@ -1957,19 +2041,25 @@
     "km": 161.5,
     "elevation": 65,
     "gradient": 1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Keradraon (N° 10) (repeated)",
+    "stars": 4
   },
   {
     "km": 162.0,
     "elevation": 71,
     "gradient": 1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Keradraon (N° 10) (repeated)",
+    "stars": 4
   },
   {
     "km": 162.5,
     "elevation": 78,
     "gradient": 1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Keradraon (N° 10) (repeated)",
+    "stars": 4
   },
   {
     "km": 163.0,
@@ -1999,13 +2089,17 @@
     "km": 165.0,
     "elevation": 59,
     "gradient": -1.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Mescoat (N° 9)",
+    "stars": 3
   },
   {
     "km": 165.5,
     "elevation": 50,
     "gradient": -1.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Mescoat (N° 9)",
+    "stars": 3
   },
   {
     "km": 166.0,
@@ -2017,7 +2111,9 @@
     "km": 166.5,
     "elevation": 34,
     "gradient": -1.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Keringall (N° 8)",
+    "stars": 3
   },
   {
     "km": 167.0,
@@ -2149,7 +2245,9 @@
     "km": 177.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Correquear Coum (N° 7)",
+    "stars": 3
   },
   {
     "km": 178.0,
@@ -2173,43 +2271,57 @@
     "km": 179.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Mescleguer (N° 6)",
+    "stars": 3
   },
   {
     "km": 180.0,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Mescleguer (N° 6)",
+    "stars": 3
   },
   {
     "km": 180.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Kerdraon (N° 5)",
+    "stars": 4
   },
   {
     "km": 181.0,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Kerdraon (N° 5)",
+    "stars": 4
   },
   {
     "km": 181.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Kerdraon (N° 5)",
+    "stars": 4
   },
   {
     "km": 182.0,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Kerdraon (N° 5)",
+    "stars": 4
   },
   {
     "km": 182.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Kerdraon (N° 5)",
+    "stars": 4
   },
   {
     "km": 183.0,
@@ -2257,13 +2369,17 @@
     "km": 186.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Meshuel (N° 4) (repeated)",
+    "stars": 3
   },
   {
     "km": 187.0,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Meshuel (N° 4) (repeated)",
+    "stars": 3
   },
   {
     "km": 187.5,
@@ -2299,13 +2415,17 @@
     "km": 190.0,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Kerosven (N° 3) (repeated)",
+    "stars": 3
   },
   {
     "km": 190.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Kerosven (N° 3) (repeated)",
+    "stars": 3
   },
   {
     "km": 191.0,
@@ -2347,19 +2467,25 @@
     "km": 194.0,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Keradraon (N° 2) (repeated)",
+    "stars": 4
   },
   {
     "km": 194.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Keradraon (N° 2) (repeated)",
+    "stars": 4
   },
   {
     "km": 195.0,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Keradraon (N° 2) (repeated)",
+    "stars": 4
   },
   {
     "km": 195.5,
@@ -2413,7 +2539,9 @@
     "km": 199.5,
     "elevation": 20,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Ribin de Meshuel (N° 1) (repeated)",
+    "stars": 3
   },
   {
     "km": 200.0,

@@ -10707,661 +10707,881 @@
     "km": 41.807,
     "elevation": 42,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 41.809,
     "elevation": 42,
     "gradient": 0.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 41.812,
     "elevation": 42,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 41.839,
     "elevation": 42,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 41.872,
     "elevation": 41,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 41.895,
     "elevation": 41,
     "gradient": 0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 41.91,
     "elevation": 41,
     "gradient": 0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 41.918,
     "elevation": 41,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 41.918,
     "elevation": 41,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 41.938,
     "elevation": 41,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 41.941,
     "elevation": 42,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 41.998,
     "elevation": 42,
     "gradient": 0.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.016,
     "elevation": 42,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.041,
     "elevation": 43,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.083,
     "elevation": 43,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.089,
     "elevation": 44,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.126,
     "elevation": 44,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.154,
     "elevation": 44,
     "gradient": 0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.165,
     "elevation": 45,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.213,
     "elevation": 45,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.262,
     "elevation": 45,
     "gradient": -0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.3,
     "elevation": 46,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.312,
     "elevation": 46,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.321,
     "elevation": 46,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.332,
     "elevation": 46,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.345,
     "elevation": 46,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.352,
     "elevation": 45,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.363,
     "elevation": 45,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.389,
     "elevation": 45,
     "gradient": -0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.411,
     "elevation": 44,
     "gradient": -0.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.444,
     "elevation": 44,
     "gradient": -1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.46,
     "elevation": 43,
     "gradient": -1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.481,
     "elevation": 42,
     "gradient": -1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.506,
     "elevation": 42,
     "gradient": -1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.531,
     "elevation": 41,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.585,
     "elevation": 41,
     "gradient": -1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.708,
     "elevation": 40,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.708,
     "elevation": 40,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.748,
     "elevation": 40,
     "gradient": -1.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.831,
     "elevation": 39,
     "gradient": -1.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.849,
     "elevation": 38,
     "gradient": -1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.864,
     "elevation": 38,
     "gradient": -1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 42.967,
     "elevation": 37,
     "gradient": -1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.011,
     "elevation": 36,
     "gradient": -1.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.044,
     "elevation": 35,
     "gradient": -1.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.071,
     "elevation": 35,
     "gradient": -1.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.1,
     "elevation": 34,
     "gradient": -1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.124,
     "elevation": 34,
     "gradient": -1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.135,
     "elevation": 33,
     "gradient": -1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.151,
     "elevation": 33,
     "gradient": -1.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.181,
     "elevation": 33,
     "gradient": -1.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.21,
     "elevation": 33,
     "gradient": -0.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.226,
     "elevation": 33,
     "gradient": -0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.241,
     "elevation": 32,
     "gradient": -0.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.256,
     "elevation": 32,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.274,
     "elevation": 32,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.289,
     "elevation": 32,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.304,
     "elevation": 32,
     "gradient": 0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.329,
     "elevation": 31,
     "gradient": 0.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.355,
     "elevation": 31,
     "gradient": 1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.364,
     "elevation": 31,
     "gradient": 1.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.381,
     "elevation": 31,
     "gradient": 1.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.394,
     "elevation": 31,
     "gradient": 1.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.429,
     "elevation": 32,
     "gradient": 1.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.441,
     "elevation": 32,
     "gradient": 1.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.471,
     "elevation": 33,
     "gradient": 2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.483,
     "elevation": 34,
     "gradient": 2.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.491,
     "elevation": 35,
     "gradient": 2.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.5,
     "elevation": 36,
     "gradient": 2.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.517,
     "elevation": 36,
     "gradient": 2.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.534,
     "elevation": 37,
     "gradient": 2.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.538,
     "elevation": 38,
     "gradient": 2.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.538,
     "elevation": 38,
     "gradient": 2.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.574,
     "elevation": 39,
     "gradient": 2.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.598,
     "elevation": 40,
     "gradient": 2.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.633,
     "elevation": 41,
     "gradient": 2.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.661,
     "elevation": 42,
     "gradient": 2.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.703,
     "elevation": 43,
     "gradient": 2.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.73,
     "elevation": 43,
     "gradient": 1.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.741,
     "elevation": 44,
     "gradient": 1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.765,
     "elevation": 44,
     "gradient": 1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.775,
     "elevation": 44,
     "gradient": 1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.814,
     "elevation": 45,
     "gradient": 0.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.857,
     "elevation": 45,
     "gradient": -0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.877,
     "elevation": 45,
     "gradient": -0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.896,
     "elevation": 44,
     "gradient": -1.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.91,
     "elevation": 44,
     "gradient": -1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.923,
     "elevation": 44,
     "gradient": -1.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.936,
     "elevation": 44,
     "gradient": -1.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.947,
     "elevation": 43,
     "gradient": -1.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.954,
     "elevation": 43,
     "gradient": -2.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.964,
     "elevation": 43,
     "gradient": -2.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.974,
     "elevation": 43,
     "gradient": -2.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.982,
     "elevation": 43,
     "gradient": -2.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.99,
     "elevation": 42,
     "gradient": -2.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.993,
     "elevation": 42,
     "gradient": -2.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 43.996,
     "elevation": 42,
     "gradient": -2.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 44.0,
     "elevation": 42,
     "gradient": -2.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 44.008,
     "elevation": 42,
     "gradient": -2.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 44.017,
     "elevation": 42,
     "gradient": -2.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 44.021,
     "elevation": 42,
     "gradient": -2.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 44.028,
     "elevation": 41,
     "gradient": -2.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 44.034,
     "elevation": 41,
     "gradient": -2.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 44.036,
     "elevation": 41,
     "gradient": -2.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 44.045,
     "elevation": 41,
     "gradient": -2.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 44.054,
     "elevation": 40,
     "gradient": -2.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 44.07,
     "elevation": 40,
     "gradient": -3.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 44.079,
     "elevation": 39,
     "gradient": -3.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 44.083,
     "elevation": 39,
     "gradient": -3.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 44.091,
     "elevation": 38,
     "gradient": -3.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Paddestraat",
+    "stars": 3
   },
   {
     "km": 44.101,
@@ -14373,373 +14593,497 @@
     "km": 58.209,
     "elevation": 77,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.228,
     "elevation": 77,
     "gradient": 0.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.252,
     "elevation": 78,
     "gradient": 0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.268,
     "elevation": 78,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.291,
     "elevation": 78,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.324,
     "elevation": 79,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.335,
     "elevation": 79,
     "gradient": -0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.364,
     "elevation": 78,
     "gradient": -1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.426,
     "elevation": 76,
     "gradient": -1.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.45,
     "elevation": 75,
     "gradient": -2.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.474,
     "elevation": 73,
     "gradient": -2.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.508,
     "elevation": 72,
     "gradient": -3.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.521,
     "elevation": 70,
     "gradient": -3.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.698,
     "elevation": 66,
     "gradient": -2.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.725,
     "elevation": 63,
     "gradient": -1.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.725,
     "elevation": 61,
     "gradient": -1.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.748,
     "elevation": 60,
     "gradient": -1.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.768,
     "elevation": 60,
     "gradient": -1.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.79,
     "elevation": 60,
     "gradient": -0.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.811,
     "elevation": 60,
     "gradient": -0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.842,
     "elevation": 61,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.916,
     "elevation": 62,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.942,
     "elevation": 63,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.958,
     "elevation": 64,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.978,
     "elevation": 64,
     "gradient": 1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.983,
     "elevation": 64,
     "gradient": 1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 58.994,
     "elevation": 65,
     "gradient": 1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.008,
     "elevation": 65,
     "gradient": 1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.022,
     "elevation": 65,
     "gradient": 0.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.031,
     "elevation": 65,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.043,
     "elevation": 65,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.056,
     "elevation": 65,
     "gradient": 0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.178,
     "elevation": 66,
     "gradient": -0.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.191,
     "elevation": 66,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.199,
     "elevation": 66,
     "gradient": -0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.211,
     "elevation": 66,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.26,
     "elevation": 65,
     "gradient": -0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.267,
     "elevation": 65,
     "gradient": -0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.28,
     "elevation": 64,
     "gradient": -0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.289,
     "elevation": 64,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.352,
     "elevation": 63,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.4,
     "elevation": 62,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.415,
     "elevation": 61,
     "gradient": -0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.431,
     "elevation": 61,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.519,
     "elevation": 61,
     "gradient": -0.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.534,
     "elevation": 62,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.543,
     "elevation": 62,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.551,
     "elevation": 62,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.636,
     "elevation": 63,
     "gradient": 0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.65,
     "elevation": 63,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.682,
     "elevation": 64,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.735,
     "elevation": 64,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.745,
     "elevation": 64,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.756,
     "elevation": 64,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.772,
     "elevation": 63,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.805,
     "elevation": 63,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.856,
     "elevation": 63,
     "gradient": 0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.88,
     "elevation": 63,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.895,
     "elevation": 63,
     "gradient": -0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.908,
     "elevation": 63,
     "gradient": -0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 59.992,
     "elevation": 63,
     "gradient": -0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 60.119,
     "elevation": 63,
     "gradient": -0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (1st)",
+    "stars": 3
   },
   {
     "km": 60.208,
@@ -26625,205 +26969,273 @@
     "km": 112.933,
     "elevation": 45,
     "gradient": 1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 112.965,
     "elevation": 45,
     "gradient": 1.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 112.993,
     "elevation": 46,
     "gradient": 1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.002,
     "elevation": 47,
     "gradient": 1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.01,
     "elevation": 47,
     "gradient": 1.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.021,
     "elevation": 47,
     "gradient": 1.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.034,
     "elevation": 47,
     "gradient": 1.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.046,
     "elevation": 48,
     "gradient": 1.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.057,
     "elevation": 48,
     "gradient": 1.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.068,
     "elevation": 48,
     "gradient": 1.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.097,
     "elevation": 48,
     "gradient": 1.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.118,
     "elevation": 48,
     "gradient": 1.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.157,
     "elevation": 49,
     "gradient": 1.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.188,
     "elevation": 49,
     "gradient": 1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.233,
     "elevation": 50,
     "gradient": 1.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.288,
     "elevation": 50,
     "gradient": 1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.336,
     "elevation": 51,
     "gradient": 1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.393,
     "elevation": 51,
     "gradient": 1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.438,
     "elevation": 52,
     "gradient": 1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.478,
     "elevation": 53,
     "gradient": 1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.528,
     "elevation": 53,
     "gradient": 1.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.56,
     "elevation": 54,
     "gradient": 1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.589,
     "elevation": 55,
     "gradient": 0.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.624,
     "elevation": 55,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.647,
     "elevation": 56,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.67,
     "elevation": 56,
     "gradient": 0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.721,
     "elevation": 56,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 113.898,
     "elevation": 55,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 114.077,
     "elevation": 55,
     "gradient": -0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 114.432,
     "elevation": 55,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 114.487,
     "elevation": 56,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 114.544,
     "elevation": 56,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 114.659,
     "elevation": 56,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 114.67,
     "elevation": 57,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Lange Munte",
+    "stars": 3
   },
   {
     "km": 114.704,
@@ -29781,403 +30193,537 @@
     "km": 129.968,
     "elevation": 72,
     "gradient": 1.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 129.988,
     "elevation": 74,
     "gradient": 1.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.013,
     "elevation": 74,
     "gradient": 1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.027,
     "elevation": 75,
     "gradient": 1.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.05,
     "elevation": 76,
     "gradient": 1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.068,
     "elevation": 76,
     "gradient": 0.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.085,
     "elevation": 77,
     "gradient": 0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.104,
     "elevation": 77,
     "gradient": 0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.128,
     "elevation": 77,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.144,
     "elevation": 78,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.167,
     "elevation": 78,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.2,
     "elevation": 79,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.211,
     "elevation": 79,
     "gradient": -0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.24,
     "elevation": 78,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.302,
     "elevation": 77,
     "gradient": -1.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.326,
     "elevation": 75,
     "gradient": -3.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.35,
     "elevation": 74,
     "gradient": -3.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.384,
     "elevation": 72,
     "gradient": -3.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.397,
     "elevation": 70,
     "gradient": -3.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.568,
     "elevation": 66,
     "gradient": -2.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.568,
     "elevation": 63,
     "gradient": -2.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.574,
     "elevation": 61,
     "gradient": -2.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.624,
     "elevation": 60,
     "gradient": -1.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.644,
     "elevation": 60,
     "gradient": -1.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.666,
     "elevation": 60,
     "gradient": -0.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.687,
     "elevation": 60,
     "gradient": -0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.718,
     "elevation": 61,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.792,
     "elevation": 62,
     "gradient": -0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.818,
     "elevation": 63,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.834,
     "elevation": 64,
     "gradient": 1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.854,
     "elevation": 64,
     "gradient": 1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.859,
     "elevation": 64,
     "gradient": 1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.87,
     "elevation": 65,
     "gradient": 1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.884,
     "elevation": 65,
     "gradient": 1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.898,
     "elevation": 65,
     "gradient": 0.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.907,
     "elevation": 65,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.919,
     "elevation": 65,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 130.932,
     "elevation": 65,
     "gradient": 0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.054,
     "elevation": 66,
     "gradient": -0.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.067,
     "elevation": 66,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.075,
     "elevation": 66,
     "gradient": -0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.087,
     "elevation": 66,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.136,
     "elevation": 65,
     "gradient": -0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.143,
     "elevation": 65,
     "gradient": -0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.156,
     "elevation": 64,
     "gradient": -0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.165,
     "elevation": 64,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.228,
     "elevation": 63,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.276,
     "elevation": 62,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.291,
     "elevation": 61,
     "gradient": -0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.307,
     "elevation": 61,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.395,
     "elevation": 61,
     "gradient": -0.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.41,
     "elevation": 62,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.419,
     "elevation": 62,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.427,
     "elevation": 62,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.512,
     "elevation": 63,
     "gradient": 0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.526,
     "elevation": 63,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.558,
     "elevation": 64,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.611,
     "elevation": 64,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.621,
     "elevation": 64,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.632,
     "elevation": 64,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.648,
     "elevation": 63,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.681,
     "elevation": 63,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.732,
     "elevation": 63,
     "gradient": 0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.756,
     "elevation": 63,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.771,
     "elevation": 63,
     "gradient": -0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.784,
     "elevation": 63,
     "gradient": -0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.868,
     "elevation": 63,
     "gradient": -0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (2nd)",
+    "stars": 3
   },
   {
     "km": 131.995,
@@ -34941,199 +35487,265 @@
     "km": 147.509,
     "elevation": 91,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 147.543,
     "elevation": 92,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 147.579,
     "elevation": 92,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 147.754,
     "elevation": 91,
     "gradient": -0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 147.795,
     "elevation": 90,
     "gradient": -1.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 147.835,
     "elevation": 89,
     "gradient": -1.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 147.841,
     "elevation": 89,
     "gradient": -1.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 147.902,
     "elevation": 88,
     "gradient": -1.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.008,
     "elevation": 87,
     "gradient": -1.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.114,
     "elevation": 86,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.152,
     "elevation": 85,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.178,
     "elevation": 84,
     "gradient": -1.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.223,
     "elevation": 84,
     "gradient": -1.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.409,
     "elevation": 82,
     "gradient": -1.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.409,
     "elevation": 82,
     "gradient": -1.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.433,
     "elevation": 81,
     "gradient": -1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.437,
     "elevation": 80,
     "gradient": -1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.473,
     "elevation": 80,
     "gradient": -1.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.497,
     "elevation": 79,
     "gradient": -1.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.502,
     "elevation": 79,
     "gradient": -1.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.51,
     "elevation": 79,
     "gradient": -1.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.516,
     "elevation": 79,
     "gradient": -1.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.527,
     "elevation": 78,
     "gradient": -1.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.59,
     "elevation": 78,
     "gradient": -1.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.702,
     "elevation": 77,
     "gradient": -1.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.736,
     "elevation": 76,
     "gradient": -1.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.76,
     "elevation": 76,
     "gradient": -1.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.787,
     "elevation": 75,
     "gradient": -1.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.812,
     "elevation": 74,
     "gradient": -2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.854,
     "elevation": 74,
     "gradient": -2.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.87,
     "elevation": 73,
     "gradient": -2.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.983,
     "elevation": 72,
     "gradient": -3.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 148.986,
     "elevation": 71,
     "gradient": -3.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 149.002,
@@ -36519,595 +37131,793 @@
     "km": 153.826,
     "elevation": 26,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 153.839,
     "elevation": 26,
     "gradient": -0.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 153.851,
     "elevation": 26,
     "gradient": -0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 153.864,
     "elevation": 25,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 153.867,
     "elevation": 25,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 153.867,
     "elevation": 25,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 153.886,
     "elevation": 25,
     "gradient": 0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 153.898,
     "elevation": 25,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 153.91,
     "elevation": 26,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 153.918,
     "elevation": 26,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 153.93,
     "elevation": 26,
     "gradient": 0.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 153.946,
     "elevation": 26,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 153.957,
     "elevation": 26,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 153.963,
     "elevation": 26,
     "gradient": 0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 153.968,
     "elevation": 26,
     "gradient": 0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 153.975,
     "elevation": 26,
     "gradient": 0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 153.992,
     "elevation": 26,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.008,
     "elevation": 27,
     "gradient": 0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.023,
     "elevation": 27,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.031,
     "elevation": 27,
     "gradient": 0.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.039,
     "elevation": 27,
     "gradient": 0.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.055,
     "elevation": 28,
     "gradient": 1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.064,
     "elevation": 28,
     "gradient": 1.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.087,
     "elevation": 28,
     "gradient": 1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.097,
     "elevation": 29,
     "gradient": 1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.119,
     "elevation": 29,
     "gradient": 1.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.143,
     "elevation": 30,
     "gradient": 1.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.355,
     "elevation": 32,
     "gradient": 3.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.432,
     "elevation": 35,
     "gradient": 3.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.452,
     "elevation": 37,
     "gradient": 3.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.47,
     "elevation": 38,
     "gradient": 3.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.497,
     "elevation": 40,
     "gradient": 3.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.55,
     "elevation": 42,
     "gradient": 3.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.579,
     "elevation": 43,
     "gradient": 3.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.595,
     "elevation": 45,
     "gradient": 3.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.636,
     "elevation": 46,
     "gradient": 4.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.678,
     "elevation": 47,
     "gradient": 4.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.678,
     "elevation": 48,
     "gradient": 4.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.707,
     "elevation": 49,
     "gradient": 3.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.831,
     "elevation": 51,
     "gradient": 3.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.882,
     "elevation": 53,
     "gradient": 3.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.905,
     "elevation": 54,
     "gradient": 3.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.95,
     "elevation": 56,
     "gradient": 2.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.962,
     "elevation": 57,
     "gradient": 2.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 154.979,
     "elevation": 58,
     "gradient": 2.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.012,
     "elevation": 59,
     "gradient": 3.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.039,
     "elevation": 60,
     "gradient": 3.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.091,
     "elevation": 61,
     "gradient": 3.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.108,
     "elevation": 62,
     "gradient": 3.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.205,
     "elevation": 63,
     "gradient": 2.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.226,
     "elevation": 64,
     "gradient": 2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.276,
     "elevation": 65,
     "gradient": 1.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.288,
     "elevation": 66,
     "gradient": 1.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.288,
     "elevation": 67,
     "gradient": 1.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.327,
     "elevation": 67,
     "gradient": 0.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.338,
     "elevation": 67,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.349,
     "elevation": 67,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.371,
     "elevation": 68,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.375,
     "elevation": 68,
     "gradient": 0.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.391,
     "elevation": 68,
     "gradient": 0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.405,
     "elevation": 68,
     "gradient": -0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.409,
     "elevation": 68,
     "gradient": -0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.442,
     "elevation": 68,
     "gradient": -0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.451,
     "elevation": 68,
     "gradient": -0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.457,
     "elevation": 68,
     "gradient": -0.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.46,
     "elevation": 68,
     "gradient": -0.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.484,
     "elevation": 68,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.516,
     "elevation": 68,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.553,
     "elevation": 67,
     "gradient": -1.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.584,
     "elevation": 65,
     "gradient": -0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.62,
     "elevation": 64,
     "gradient": -0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.657,
     "elevation": 62,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.681,
     "elevation": 60,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.703,
     "elevation": 59,
     "gradient": 1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.716,
     "elevation": 58,
     "gradient": 1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.73,
     "elevation": 58,
     "gradient": 1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.744,
     "elevation": 58,
     "gradient": 1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.793,
     "elevation": 60,
     "gradient": 1.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.809,
     "elevation": 62,
     "gradient": 1.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.818,
     "elevation": 63,
     "gradient": 2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.828,
     "elevation": 64,
     "gradient": 2.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.836,
     "elevation": 65,
     "gradient": 2.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.867,
     "elevation": 67,
     "gradient": 2.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.891,
     "elevation": 69,
     "gradient": 2.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.891,
     "elevation": 70,
     "gradient": 2.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.896,
     "elevation": 71,
     "gradient": 2.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.906,
     "elevation": 72,
     "gradient": 2.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.928,
     "elevation": 72,
     "gradient": 3.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.942,
     "elevation": 73,
     "gradient": 3.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.947,
     "elevation": 73,
     "gradient": 3.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.953,
     "elevation": 74,
     "gradient": 3.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.958,
     "elevation": 74,
     "gradient": 3.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.966,
     "elevation": 74,
     "gradient": 3.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 155.974,
     "elevation": 75,
     "gradient": 4.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 156.035,
     "elevation": 75,
     "gradient": 3.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 156.048,
     "elevation": 76,
     "gradient": 3.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 156.061,
     "elevation": 76,
     "gradient": 3.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 156.191,
     "elevation": 77,
     "gradient": 1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 156.23,
     "elevation": 78,
     "gradient": 1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Kerkgate",
+    "stars": 3
   },
   {
     "km": 156.301,
@@ -37203,259 +38013,345 @@
     "km": 156.714,
     "elevation": 77,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 156.714,
     "elevation": 76,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 156.728,
     "elevation": 76,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 156.79,
     "elevation": 75,
     "gradient": -0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 156.801,
     "elevation": 74,
     "gradient": -0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 156.812,
     "elevation": 74,
     "gradient": -0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 156.823,
     "elevation": 74,
     "gradient": -0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 156.852,
     "elevation": 73,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 156.863,
     "elevation": 73,
     "gradient": -0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 156.872,
     "elevation": 73,
     "gradient": -0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 156.884,
     "elevation": 73,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 156.894,
     "elevation": 73,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 156.906,
     "elevation": 73,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 156.915,
     "elevation": 73,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 156.925,
     "elevation": 73,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 156.932,
     "elevation": 73,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 156.941,
     "elevation": 74,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 156.95,
     "elevation": 74,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 156.974,
     "elevation": 74,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 156.983,
     "elevation": 74,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 156.992,
     "elevation": 74,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 157.0,
     "elevation": 74,
     "gradient": -0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 157.006,
     "elevation": 75,
     "gradient": -0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 157.015,
     "elevation": 75,
     "gradient": -0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 157.023,
     "elevation": 75,
     "gradient": -0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 157.038,
     "elevation": 75,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 157.054,
     "elevation": 75,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 157.067,
     "elevation": 75,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 157.074,
     "elevation": 75,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 157.094,
     "elevation": 75,
     "gradient": 0.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 157.112,
     "elevation": 75,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 157.137,
     "elevation": 75,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 157.174,
     "elevation": 75,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 157.21,
     "elevation": 75,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 157.22,
     "elevation": 75,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 157.23,
     "elevation": 75,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 157.249,
     "elevation": 75,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 157.334,
     "elevation": 75,
     "gradient": 0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 157.356,
     "elevation": 75,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 157.369,
     "elevation": 75,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 157.436,
     "elevation": 75,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 157.455,
     "elevation": 75,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 157.476,
     "elevation": 75,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Jagerij",
+    "stars": 3
   },
   {
     "km": 157.632,
@@ -39723,403 +40619,537 @@
     "km": 167.134,
     "elevation": 72,
     "gradient": 1.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.154,
     "elevation": 74,
     "gradient": 1.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.179,
     "elevation": 74,
     "gradient": 1.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.193,
     "elevation": 75,
     "gradient": 1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.216,
     "elevation": 76,
     "gradient": 1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.235,
     "elevation": 76,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.252,
     "elevation": 77,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.27,
     "elevation": 77,
     "gradient": 0.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.294,
     "elevation": 77,
     "gradient": 0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.31,
     "elevation": 78,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.333,
     "elevation": 78,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.366,
     "elevation": 79,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.377,
     "elevation": 79,
     "gradient": -0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.406,
     "elevation": 78,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.468,
     "elevation": 76,
     "gradient": -1.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.492,
     "elevation": 75,
     "gradient": -2.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.516,
     "elevation": 73,
     "gradient": -2.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.55,
     "elevation": 72,
     "gradient": -3.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.564,
     "elevation": 70,
     "gradient": -3.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.74,
     "elevation": 66,
     "gradient": -2.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.79,
     "elevation": 63,
     "gradient": -1.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.81,
     "elevation": 62,
     "gradient": -1.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.832,
     "elevation": 61,
     "gradient": -0.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.832,
     "elevation": 61,
     "gradient": -0.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.832,
     "elevation": 60,
     "gradient": -0.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.853,
     "elevation": 61,
     "gradient": -0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.884,
     "elevation": 61,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.959,
     "elevation": 62,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 167.984,
     "elevation": 63,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.0,
     "elevation": 64,
     "gradient": 0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.02,
     "elevation": 64,
     "gradient": 0.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.026,
     "elevation": 64,
     "gradient": 0.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.037,
     "elevation": 65,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.051,
     "elevation": 65,
     "gradient": 0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.064,
     "elevation": 65,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.073,
     "elevation": 65,
     "gradient": 0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.085,
     "elevation": 65,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.098,
     "elevation": 65,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.22,
     "elevation": 66,
     "gradient": -0.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.234,
     "elevation": 66,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.241,
     "elevation": 66,
     "gradient": -0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.253,
     "elevation": 66,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.302,
     "elevation": 65,
     "gradient": -0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.31,
     "elevation": 65,
     "gradient": -0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.322,
     "elevation": 64,
     "gradient": -0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.331,
     "elevation": 64,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.394,
     "elevation": 63,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.442,
     "elevation": 62,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.457,
     "elevation": 61,
     "gradient": -0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.473,
     "elevation": 61,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.561,
     "elevation": 61,
     "gradient": -0.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.576,
     "elevation": 62,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.585,
     "elevation": 62,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.593,
     "elevation": 62,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.679,
     "elevation": 63,
     "gradient": 0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.692,
     "elevation": 63,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.725,
     "elevation": 64,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.777,
     "elevation": 64,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.787,
     "elevation": 64,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.798,
     "elevation": 64,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.814,
     "elevation": 63,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.848,
     "elevation": 63,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.899,
     "elevation": 63,
     "gradient": 0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.922,
     "elevation": 63,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.937,
     "elevation": 63,
     "gradient": -0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 168.951,
     "elevation": 63,
     "gradient": -0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 169.034,
     "elevation": 63,
     "gradient": -0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Haaghoek (3rd)",
+    "stars": 3
   },
   {
     "km": 169.161,

@@ -327,169 +327,474 @@
   ],
   "tour_of_flanders": [
     {
-      "startKm": 102.4,
-      "endKm": 103.53,
+      "startKm": 135.0,
+      "endKm": 137.2,
       "surface": "cobbles",
-      "sector": "Lippenhovestraat",
-      "stars": null
+      "sector": "Oude Kwaremont (1st pass)",
+      "stars": 5
     },
     {
-      "startKm": 103.9,
-      "endKm": 106.2,
+      "startKm": 150.9,
+      "endKm": 152.1,
       "surface": "cobbles",
-      "sector": "Paddestraat",
-      "stars": null
+      "sector": "Eikenberg",
+      "stars": 3
     },
     {
-      "startKm": 152.4,
-      "endKm": 153.5,
+      "startKm": 167.5,
+      "endKm": 167.963,
       "surface": "cobbles",
-      "sector": "Holleweg",
-      "stars": null
+      "sector": "Molenberg",
+      "stars": 4
     },
     {
-      "startKm": 158.6,
-      "endKm": 161.25,
+      "startKm": 196.6,
+      "endKm": 197.7,
       "surface": "cobbles",
-      "sector": "Kerkgate",
-      "stars": null
+      "sector": "Berg Ten Houte (cobbles / asphalt)",
+      "stars": 3
     },
     {
-      "startKm": 161.6,
-      "endKm": 162.4,
+      "startKm": 215.9,
+      "endKm": 218.1,
       "surface": "cobbles",
-      "sector": "Jagerij",
-      "stars": null
+      "sector": "Oude Kwaremont (2nd pass)",
+      "stars": 5
     },
     {
-      "startKm": 229.8,
-      "endKm": 230.2,
+      "startKm": 219.4,
+      "endKm": 219.76,
       "surface": "cobbles",
-      "sector": "Mariaborrestraat",
-      "stars": null
+      "sector": "Paterberg (1st pass)",
+      "stars": 5
+    },
+    {
+      "startKm": 225.7,
+      "endKm": 226.3,
+      "surface": "cobbles",
+      "sector": "Koppenberg",
+      "stars": 5
+    },
+    {
+      "startKm": 234.2,
+      "endKm": 234.73,
+      "surface": "cobbles",
+      "sector": "Taaienberg",
+      "stars": 3
+    },
+    {
+      "startKm": 244.5,
+      "endKm": 247.2,
+      "surface": "cobbles",
+      "sector": "Oude Kruisberg / Hotond (cobbles / asphalt)",
+      "stars": 3
+    },
+    {
+      "startKm": 254.3,
+      "endKm": 256.5,
+      "surface": "cobbles",
+      "sector": "Oude Kwaremont (3rd pass)",
+      "stars": 5
+    },
+    {
+      "startKm": 257.8,
+      "endKm": 258.16,
+      "surface": "cobbles",
+      "sector": "Paterberg (2nd pass)",
+      "stars": 5
     }
   ],
   "e3_saxo_classic": [
     {
-      "startKm": 102.4,
-      "endKm": 103.53,
+      "startKm": 31.5,
+      "endKm": 32.3,
       "surface": "cobbles",
-      "sector": "Lippenhovestraat",
-      "stars": null
+      "sector": "Katteberg",
+      "stars": 3
     },
     {
-      "startKm": 103.9,
-      "endKm": 106.2,
+      "startKm": 107.4,
+      "endKm": 110.1,
       "surface": "cobbles",
-      "sector": "Paddestraat",
-      "stars": null
+      "sector": "Oude Kruisberg",
+      "stars": 3
     },
     {
-      "startKm": 152.4,
-      "endKm": 153.5,
+      "startKm": 121.3,
+      "endKm": 123.5,
       "surface": "cobbles",
-      "sector": "Holleweg",
-      "stars": null
+      "sector": "Oude Kwaremont (1st pass)",
+      "stars": 5
     },
     {
-      "startKm": 158.6,
-      "endKm": 161.25,
+      "startKm": 125.7,
+      "endKm": 128.4,
       "surface": "cobbles",
-      "sector": "Kerkgate",
-      "stars": null
+      "sector": "Hotondberg (Hotond)",
+      "stars": 3
     },
     {
-      "startKm": 161.6,
-      "endKm": 162.4,
+      "startKm": 137.6,
+      "endKm": 138.13,
       "surface": "cobbles",
-      "sector": "Jagerij",
-      "stars": null
+      "sector": "Taaienberg",
+      "stars": 3
     },
     {
-      "startKm": 229.8,
-      "endKm": 230.2,
+      "startKm": 148.2,
+      "endKm": 149.4,
       "surface": "cobbles",
-      "sector": "Mariaborrestraat",
-      "stars": null
+      "sector": "Eikenberg",
+      "stars": 3
+    },
+    {
+      "startKm": 166.2,
+      "endKm": 166.56,
+      "surface": "cobbles",
+      "sector": "Paterberg",
+      "stars": 5
+    },
+    {
+      "startKm": 169.0,
+      "endKm": 171.2,
+      "surface": "cobbles",
+      "sector": "Oude Kwaremont (2nd pass)",
+      "stars": 5
     }
   ],
   "dwars_door_vlaanderen": [
     {
       "startKm": 65.8,
-      "endKm": 66.38,
+      "endKm": 67.3,
       "surface": "cobbles",
       "sector": "Holleweg",
-      "stars": null
+      "stars": 3
     },
     {
       "startKm": 76.0,
       "endKm": 77.1,
       "surface": "cobbles",
-      "sector": "Berg ten Houte (1)",
-      "stars": null
+      "sector": "Berg Ten Houte (1st pass, climb)",
+      "stars": 3
+    },
+    {
+      "startKm": 96.7,
+      "endKm": 99.4,
+      "surface": "cobbles",
+      "sector": "Hotond (1st pass, climb)",
+      "stars": 3
     },
     {
       "startKm": 103.2,
-      "endKm": 104.26,
+      "endKm": 105.2,
       "surface": "cobbles",
-      "sector": "Mariaborrestraat (1)",
-      "stars": null
+      "sector": "Mariaborrestraat (1st pass)",
+      "stars": 1
     },
     {
       "startKm": 113.0,
       "endKm": 114.1,
       "surface": "cobbles",
-      "sector": "Berg ten Houte (2)",
-      "stars": null
+      "sector": "Berg Ten Houte (2nd pass, climb)",
+      "stars": 3
+    },
+    {
+      "startKm": 133.6,
+      "endKm": 136.3,
+      "surface": "cobbles",
+      "sector": "Hotond (2nd pass, climb)",
+      "stars": 3
     },
     {
       "startKm": 140.1,
-      "endKm": 141.16,
+      "endKm": 142.1,
       "surface": "cobbles",
-      "sector": "Mariaborrestraat (2)",
-      "stars": null
+      "sector": "Mariaborrestraat (2nd pass)",
+      "stars": 1
     },
     {
       "startKm": 145.5,
       "endKm": 146.7,
       "surface": "cobbles",
-      "sector": "Eikenberg",
-      "stars": null
+      "sector": "Eikenberg (climb)",
+      "stars": 3
     },
     {
-      "startKm": 155.5,
-      "endKm": 156.63,
+      "startKm": 154.5,
+      "endKm": 156.12,
       "surface": "cobbles",
       "sector": "Doorn",
-      "stars": null
+      "stars": 3
     },
     {
       "startKm": 157.7,
-      "endKm": 159.3,
+      "endKm": 159.15,
       "surface": "cobbles",
       "sector": "Huisepontweg",
-      "stars": null
-    },
-    {
-      "startKm": 162.8,
-      "endKm": 163.2,
-      "surface": "cobbles",
-      "sector": "Nokereberg",
-      "stars": null
+      "stars": 3
     },
     {
       "startKm": 165.5,
-      "endKm": 166.3,
+      "endKm": 166.7,
       "surface": "cobbles",
-      "sector": "Herlegemstraat (1)",
-      "stars": null
+      "sector": "Herlegemstraat (1st pass)",
+      "stars": 3
     },
     {
       "startKm": 178.3,
-      "endKm": 179.1,
+      "endKm": 179.5,
       "surface": "cobbles",
-      "sector": "Herlegemstraat (2)",
-      "stars": null
+      "sector": "Herlegemstraat (2nd pass)",
+      "stars": 3
+    }
+  ],
+  "omloop_het_nieuwsblad": [
+    {
+      "startKm": 41.8,
+      "endKm": 44.1,
+      "surface": "cobbles",
+      "sector": "Paddestraat",
+      "stars": 3
+    },
+    {
+      "startKm": 58.2,
+      "endKm": 60.2,
+      "surface": "cobbles",
+      "sector": "Haaghoek (1st)",
+      "stars": 3
+    },
+    {
+      "startKm": 112.9,
+      "endKm": 114.7,
+      "surface": "cobbles",
+      "sector": "Lange Munte",
+      "stars": 3
+    },
+    {
+      "startKm": 129.9,
+      "endKm": 131.9,
+      "surface": "cobbles",
+      "sector": "Haaghoek (2nd)",
+      "stars": 3
+    },
+    {
+      "startKm": 147.5,
+      "endKm": 149.0,
+      "surface": "cobbles",
+      "sector": "Holleweg",
+      "stars": 3
+    },
+    {
+      "startKm": 153.8,
+      "endKm": 156.3,
+      "surface": "cobbles",
+      "sector": "Kerkgate",
+      "stars": 3
+    },
+    {
+      "startKm": 156.7,
+      "endKm": 157.5,
+      "surface": "cobbles",
+      "sector": "Jagerij",
+      "stars": 3
+    },
+    {
+      "startKm": 167.1,
+      "endKm": 169.1,
+      "surface": "cobbles",
+      "sector": "Haaghoek (3rd)",
+      "stars": 3
+    }
+  ],
+  "tro_bro_leon": [
+    {
+      "startKm": 31.3,
+      "endKm": 33.3,
+      "surface": "cobbles",
+      "sector": "Ribin de Kervalanoc (N° 29)",
+      "stars": 3
+    },
+    {
+      "startKm": 39.4,
+      "endKm": 40.8,
+      "surface": "cobbles",
+      "sector": "Ribin de Kerhenguer (N° 28)",
+      "stars": 3
+    },
+    {
+      "startKm": 48.5,
+      "endKm": 49.9,
+      "surface": "cobbles",
+      "sector": "Ribin de Tréoulen (N° 27)",
+      "stars": 3
+    },
+    {
+      "startKm": 60.7,
+      "endKm": 61.9,
+      "surface": "cobbles",
+      "sector": "Ribin de Landonoï (N° 26)",
+      "stars": 3
+    },
+    {
+      "startKm": 73.3,
+      "endKm": 75.6,
+      "surface": "cobbles",
+      "sector": "Ribin de Keryel (N° 25)",
+      "stars": 3
+    },
+    {
+      "startKm": 85.2,
+      "endKm": 85.7,
+      "surface": "cobbles",
+      "sector": "Ribin de Goarem-Perzic (N° 24)",
+      "stars": 3
+    },
+    {
+      "startKm": 87.9,
+      "endKm": 90.1,
+      "surface": "cobbles",
+      "sector": "Ribin de Kerscoziou (N° 23)",
+      "stars": 3
+    },
+    {
+      "startKm": 112.5,
+      "endKm": 113.3,
+      "surface": "cobbles",
+      "sector": "Ribin de Mez ar Goff (N° 21)",
+      "stars": 3
+    },
+    {
+      "startKm": 116.7,
+      "endKm": 118.3,
+      "surface": "cobbles",
+      "sector": "Ribin de Messoudal'ch (N° 20)",
+      "stars": 3
+    },
+    {
+      "startKm": 129.2,
+      "endKm": 130.4,
+      "surface": "cobbles",
+      "sector": "Ribin de Ty Pri (N° 19)",
+      "stars": 3
+    },
+    {
+      "startKm": 133.7,
+      "endKm": 135.4,
+      "surface": "cobbles",
+      "sector": "Ribin de Bremeloc (N° 18)",
+      "stars": 3
+    },
+    {
+      "startKm": 138.8,
+      "endKm": 139.9,
+      "surface": "cobbles",
+      "sector": "Ribin de Le Ribl (N° 17)",
+      "stars": 3
+    },
+    {
+      "startKm": 141.4,
+      "endKm": 142.2,
+      "surface": "cobbles",
+      "sector": "Ribin de Le Cosquer (N° 16)",
+      "stars": 3
+    },
+    {
+      "startKm": 144.0,
+      "endKm": 145.3,
+      "surface": "cobbles",
+      "sector": "Ribin de Kerouant (N° 15)",
+      "stars": 3
+    },
+    {
+      "startKm": 149.2,
+      "endKm": 150.4,
+      "surface": "cobbles",
+      "sector": "Ribin de Lanrivanan (N° 13)",
+      "stars": 3
+    },
+    {
+      "startKm": 154.1,
+      "endKm": 154.8,
+      "surface": "cobbles",
+      "sector": "Ribin de Meshuel (N° 12) (repeated)",
+      "stars": 3
+    },
+    {
+      "startKm": 157.6,
+      "endKm": 158.4,
+      "surface": "cobbles",
+      "sector": "Ribin de Kerosven (N° 11) (repeated)",
+      "stars": 3
+    },
+    {
+      "startKm": 161.3,
+      "endKm": 162.9,
+      "surface": "cobbles",
+      "sector": "Ribin de Keradraon (N° 10) (repeated)",
+      "stars": 4
+    },
+    {
+      "startKm": 164.9,
+      "endKm": 165.5,
+      "surface": "cobbles",
+      "sector": "Ribin de Mescoat (N° 9)",
+      "stars": 3
+    },
+    {
+      "startKm": 166.1,
+      "endKm": 166.7,
+      "surface": "cobbles",
+      "sector": "Ribin de Keringall (N° 8)",
+      "stars": 3
+    },
+    {
+      "startKm": 177.1,
+      "endKm": 177.8,
+      "surface": "cobbles",
+      "sector": "Ribin de Correquear Coum (N° 7)",
+      "stars": 3
+    },
+    {
+      "startKm": 179.3,
+      "endKm": 180.0,
+      "surface": "cobbles",
+      "sector": "Ribin de Mescleguer (N° 6)",
+      "stars": 3
+    },
+    {
+      "startKm": 180.5,
+      "endKm": 182.5,
+      "surface": "cobbles",
+      "sector": "Ribin de Kerdraon (N° 5)",
+      "stars": 4
+    },
+    {
+      "startKm": 186.5,
+      "endKm": 187.2,
+      "surface": "cobbles",
+      "sector": "Ribin de Meshuel (N° 4) (repeated)",
+      "stars": 3
+    },
+    {
+      "startKm": 190.0,
+      "endKm": 190.8,
+      "surface": "cobbles",
+      "sector": "Ribin de Kerosven (N° 3) (repeated)",
+      "stars": 3
+    },
+    {
+      "startKm": 193.7,
+      "endKm": 195.3,
+      "surface": "cobbles",
+      "sector": "Ribin de Keradraon (N° 2) (repeated)",
+      "stars": 4
+    },
+    {
+      "startKm": 199.2,
+      "endKm": 199.9,
+      "surface": "cobbles",
+      "sector": "Ribin de Meshuel (N° 1) (repeated)",
+      "stars": 3
     }
   ]
 }

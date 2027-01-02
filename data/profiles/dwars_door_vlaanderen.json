@@ -12472,277 +12472,360 @@
     "elevation": 80,
     "gradient": 1.1,
     "surface": "cobbles",
-    "sector": "Holleweg"
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.04,
     "elevation": 81,
     "gradient": 0.9,
     "surface": "cobbles",
-    "sector": "Holleweg"
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.067,
     "elevation": 82,
     "gradient": 1.0,
     "surface": "cobbles",
-    "sector": "Holleweg"
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.105,
     "elevation": 82,
     "gradient": 1.2,
     "surface": "cobbles",
-    "sector": "Holleweg"
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.21,
     "elevation": 83,
     "gradient": 1.8,
     "surface": "cobbles",
-    "sector": "Holleweg"
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.317,
     "elevation": 84,
     "gradient": 1.2,
     "surface": "cobbles",
-    "sector": "Holleweg"
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.377,
     "elevation": 86,
     "gradient": 0.8,
     "surface": "cobbles",
-    "sector": "Holleweg"
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.383,
     "elevation": 87,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.408,
     "elevation": 87,
     "gradient": 0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.429,
     "elevation": 88,
     "gradient": 0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.433,
     "elevation": 89,
     "gradient": 0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.446,
     "elevation": 89,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.45,
     "elevation": 89,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.471,
     "elevation": 89,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.511,
     "elevation": 88,
     "gradient": 0.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.574,
     "elevation": 88,
     "gradient": 0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.6,
     "elevation": 87,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.643,
     "elevation": 86,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.659,
     "elevation": 86,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.672,
     "elevation": 85,
     "gradient": -0.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.686,
     "elevation": 85,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.708,
     "elevation": 85,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.746,
     "elevation": 85,
     "gradient": -0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.772,
     "elevation": 85,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.8,
     "elevation": 85,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.815,
     "elevation": 85,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.829,
     "elevation": 85,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.864,
     "elevation": 85,
     "gradient": -0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.888,
     "elevation": 85,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.914,
     "elevation": 86,
     "gradient": 0.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.94,
     "elevation": 86,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.967,
     "elevation": 86,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 66.994,
     "elevation": 86,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 67.036,
     "elevation": 86,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 67.063,
     "elevation": 86,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 67.084,
     "elevation": 86,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 67.106,
     "elevation": 86,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 67.131,
     "elevation": 87,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 67.146,
     "elevation": 87,
     "gradient": 0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 67.173,
     "elevation": 87,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 67.197,
     "elevation": 87,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 67.215,
     "elevation": 88,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 67.234,
     "elevation": 88,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 67.25,
     "elevation": 88,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 67.284,
     "elevation": 88,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Holleweg",
+    "stars": 3
   },
   {
     "km": 67.319,
@@ -15269,175 +15352,200 @@
     "elevation": 107,
     "gradient": 3.2,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 76.033,
     "elevation": 108,
     "gradient": 3.0,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 76.057,
     "elevation": 109,
     "gradient": 2.8,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 76.061,
     "elevation": 110,
     "gradient": 2.7,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 76.093,
     "elevation": 111,
     "gradient": 2.5,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 76.104,
     "elevation": 112,
     "gradient": 2.5,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 76.163,
     "elevation": 113,
     "gradient": 1.9,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 76.251,
     "elevation": 114,
     "gradient": 1.4,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 76.261,
     "elevation": 115,
     "gradient": 1.3,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 76.303,
     "elevation": 115,
     "gradient": 0.8,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 76.404,
     "elevation": 115,
     "gradient": -0.4,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 76.507,
     "elevation": 114,
     "gradient": -1.1,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 76.507,
     "elevation": 114,
     "gradient": -1.1,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 76.518,
     "elevation": 114,
     "gradient": -1.2,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 76.537,
     "elevation": 113,
     "gradient": -1.2,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 76.562,
     "elevation": 113,
     "gradient": -1.2,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 76.572,
     "elevation": 113,
     "gradient": -1.2,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 76.58,
     "elevation": 112,
     "gradient": -1.2,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 76.584,
     "elevation": 112,
     "gradient": -1.2,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 76.593,
     "elevation": 112,
     "gradient": -1.2,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 76.607,
     "elevation": 111,
     "gradient": -1.2,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 76.631,
     "elevation": 111,
     "gradient": -1.2,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 76.758,
     "elevation": 109,
     "gradient": -1.1,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 76.966,
     "elevation": 109,
     "gradient": -1.0,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 77.092,
     "elevation": 107,
     "gradient": -1.3,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (1)"
+    "sector": "Berg Ten Houte (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 77.207,
@@ -21185,493 +21293,657 @@
     "km": 96.702,
     "elevation": 147,
     "gradient": -6.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 96.712,
     "elevation": 145,
     "gradient": -6.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 96.723,
     "elevation": 144,
     "gradient": -6.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 96.733,
     "elevation": 143,
     "gradient": -6.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 96.743,
     "elevation": 141,
     "gradient": -6.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 96.745,
     "elevation": 140,
     "gradient": -6.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 96.745,
     "elevation": 140,
     "gradient": -6.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 96.761,
     "elevation": 139,
     "gradient": -6.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 96.805,
     "elevation": 137,
     "gradient": -6.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 96.815,
     "elevation": 135,
     "gradient": -6.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 96.843,
     "elevation": 132,
     "gradient": -6.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 96.861,
     "elevation": 130,
     "gradient": -6.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 96.874,
     "elevation": 128,
     "gradient": -6.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 96.882,
     "elevation": 127,
     "gradient": -6.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 96.904,
     "elevation": 126,
     "gradient": -6.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 96.927,
     "elevation": 125,
     "gradient": -5.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 96.948,
     "elevation": 124,
     "gradient": -5.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.175,
     "elevation": 121,
     "gradient": -2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.24,
     "elevation": 119,
     "gradient": -1.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.267,
     "elevation": 118,
     "gradient": -1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.294,
     "elevation": 117,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.34,
     "elevation": 116,
     "gradient": -0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.389,
     "elevation": 115,
     "gradient": -0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.406,
     "elevation": 115,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.481,
     "elevation": 115,
     "gradient": 0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.512,
     "elevation": 116,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.531,
     "elevation": 116,
     "gradient": 0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.552,
     "elevation": 117,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.574,
     "elevation": 118,
     "gradient": 0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.596,
     "elevation": 118,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.614,
     "elevation": 119,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.635,
     "elevation": 119,
     "gradient": 0.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.661,
     "elevation": 119,
     "gradient": 0.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.675,
     "elevation": 119,
     "gradient": 0.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.679,
     "elevation": 120,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.692,
     "elevation": 120,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.704,
     "elevation": 120,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.717,
     "elevation": 120,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.72,
     "elevation": 120,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.766,
     "elevation": 120,
     "gradient": 0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.804,
     "elevation": 120,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.818,
     "elevation": 120,
     "gradient": 0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 97.966,
     "elevation": 119,
     "gradient": -0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.181,
     "elevation": 117,
     "gradient": -2.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.229,
     "elevation": 116,
     "gradient": -2.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.245,
     "elevation": 114,
     "gradient": -2.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.27,
     "elevation": 113,
     "gradient": -2.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.309,
     "elevation": 112,
     "gradient": -2.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.348,
     "elevation": 111,
     "gradient": -2.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.412,
     "elevation": 109,
     "gradient": -2.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.431,
     "elevation": 108,
     "gradient": -2.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.448,
     "elevation": 108,
     "gradient": -2.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.469,
     "elevation": 107,
     "gradient": -2.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.597,
     "elevation": 107,
     "gradient": -1.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.615,
     "elevation": 107,
     "gradient": -2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.637,
     "elevation": 107,
     "gradient": -2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.653,
     "elevation": 106,
     "gradient": -2.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.68,
     "elevation": 106,
     "gradient": -1.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.706,
     "elevation": 105,
     "gradient": -2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.739,
     "elevation": 104,
     "gradient": -2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.783,
     "elevation": 103,
     "gradient": -2.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.831,
     "elevation": 102,
     "gradient": -2.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.853,
     "elevation": 101,
     "gradient": -2.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.876,
     "elevation": 100,
     "gradient": -2.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.903,
     "elevation": 99,
     "gradient": -2.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.926,
     "elevation": 99,
     "gradient": -2.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.939,
     "elevation": 98,
     "gradient": -2.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.946,
     "elevation": 98,
     "gradient": -2.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.969,
     "elevation": 97,
     "gradient": -2.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 98.987,
     "elevation": 97,
     "gradient": -2.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 99.01,
     "elevation": 96,
     "gradient": -2.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 99.031,
     "elevation": 96,
     "gradient": -2.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 99.108,
     "elevation": 95,
     "gradient": -2.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 99.173,
     "elevation": 93,
     "gradient": -1.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 99.206,
     "elevation": 92,
     "gradient": -1.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 99.239,
     "elevation": 91,
     "gradient": -1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 99.265,
     "elevation": 91,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 99.292,
     "elevation": 90,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 99.319,
     "elevation": 90,
     "gradient": -1.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 99.331,
     "elevation": 90,
     "gradient": -1.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 99.351,
     "elevation": 90,
     "gradient": -1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 99.387,
     "elevation": 90,
     "gradient": -0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (1st pass, climb)",
+    "stars": 3
   },
   {
     "km": 99.415,
@@ -22008,550 +22280,680 @@
     "elevation": 36,
     "gradient": -1.5,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.428,
     "elevation": 34,
     "gradient": -1.2,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.447,
     "elevation": 33,
     "gradient": -1.1,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.447,
     "elevation": 32,
     "gradient": -1.1,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.53,
     "elevation": 32,
     "gradient": 0.4,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.539,
     "elevation": 32,
     "gradient": 0.6,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.583,
     "elevation": 33,
     "gradient": 1.0,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.699,
     "elevation": 34,
     "gradient": 1.5,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.721,
     "elevation": 36,
     "gradient": 1.4,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.747,
     "elevation": 38,
     "gradient": 1.2,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.773,
     "elevation": 39,
     "gradient": 1.3,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.779,
     "elevation": 40,
     "gradient": 1.4,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.796,
     "elevation": 41,
     "gradient": 1.5,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.8,
     "elevation": 41,
     "gradient": 1.5,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.81,
     "elevation": 42,
     "gradient": 1.5,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.814,
     "elevation": 42,
     "gradient": 1.5,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.845,
     "elevation": 42,
     "gradient": 2.0,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.869,
     "elevation": 41,
     "gradient": 2.3,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.886,
     "elevation": 41,
     "gradient": 2.3,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.894,
     "elevation": 41,
     "gradient": 2.4,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.903,
     "elevation": 40,
     "gradient": 2.4,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.911,
     "elevation": 40,
     "gradient": 2.5,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.926,
     "elevation": 40,
     "gradient": 3.3,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.957,
     "elevation": 39,
     "gradient": 3.5,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.966,
     "elevation": 39,
     "gradient": 3.4,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.975,
     "elevation": 39,
     "gradient": 3.3,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 103.988,
     "elevation": 38,
     "gradient": 3.1,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.002,
     "elevation": 38,
     "gradient": 3.0,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.059,
     "elevation": 40,
     "gradient": 2.0,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.079,
     "elevation": 41,
     "gradient": 1.9,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.088,
     "elevation": 42,
     "gradient": 1.8,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.101,
     "elevation": 44,
     "gradient": 1.7,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.16,
     "elevation": 46,
     "gradient": 1.5,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.165,
     "elevation": 48,
     "gradient": 1.4,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.175,
     "elevation": 50,
     "gradient": 1.3,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.182,
     "elevation": 51,
     "gradient": 1.2,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.206,
     "elevation": 52,
     "gradient": 1.4,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.23,
     "elevation": 53,
     "gradient": 1.2,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.243,
     "elevation": 53,
     "gradient": 1.3,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.256,
     "elevation": 53,
     "gradient": 1.2,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (1)"
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.277,
     "elevation": 53,
     "gradient": 1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.298,
     "elevation": 52,
     "gradient": 0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.32,
     "elevation": 52,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.342,
     "elevation": 51,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.357,
     "elevation": 50,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.386,
     "elevation": 49,
     "gradient": -1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.401,
     "elevation": 48,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.414,
     "elevation": 47,
     "gradient": -1.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.428,
     "elevation": 46,
     "gradient": -2.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.457,
     "elevation": 46,
     "gradient": -2.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.47,
     "elevation": 45,
     "gradient": -2.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.47,
     "elevation": 45,
     "gradient": -2.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.521,
     "elevation": 44,
     "gradient": -3.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.556,
     "elevation": 43,
     "gradient": -3.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.585,
     "elevation": 42,
     "gradient": -2.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.612,
     "elevation": 41,
     "gradient": -2.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.623,
     "elevation": 41,
     "gradient": -2.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.633,
     "elevation": 40,
     "gradient": -2.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.636,
     "elevation": 40,
     "gradient": -2.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.641,
     "elevation": 40,
     "gradient": -2.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.643,
     "elevation": 40,
     "gradient": -2.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.673,
     "elevation": 39,
     "gradient": -2.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.677,
     "elevation": 39,
     "gradient": -2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.679,
     "elevation": 39,
     "gradient": -2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.682,
     "elevation": 39,
     "gradient": -2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.685,
     "elevation": 39,
     "gradient": -2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.701,
     "elevation": 38,
     "gradient": -2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.714,
     "elevation": 38,
     "gradient": -1.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.721,
     "elevation": 38,
     "gradient": -1.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.729,
     "elevation": 38,
     "gradient": -1.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.74,
     "elevation": 38,
     "gradient": -1.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.764,
     "elevation": 37,
     "gradient": -1.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.842,
     "elevation": 37,
     "gradient": -1.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.855,
     "elevation": 36,
     "gradient": -1.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 104.958,
     "elevation": 36,
     "gradient": -1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 105.027,
     "elevation": 36,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 105.034,
     "elevation": 36,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 105.043,
     "elevation": 36,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 105.054,
     "elevation": 36,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 105.061,
     "elevation": 36,
     "gradient": -1.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 105.124,
     "elevation": 36,
     "gradient": -1.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 105.127,
     "elevation": 35,
     "gradient": -1.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 105.136,
     "elevation": 35,
     "gradient": -1.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 105.168,
     "elevation": 34,
     "gradient": -1.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 105.189,
     "elevation": 34,
     "gradient": -1.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (1st pass)",
+    "stars": 1
   },
   {
     "km": 105.213,
@@ -24820,161 +25222,184 @@
     "elevation": 109,
     "gradient": 2.8,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (2)"
+    "sector": "Berg Ten Houte (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 113.005,
     "elevation": 110,
     "gradient": 2.7,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (2)"
+    "sector": "Berg Ten Houte (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 113.038,
     "elevation": 111,
     "gradient": 2.5,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (2)"
+    "sector": "Berg Ten Houte (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 113.048,
     "elevation": 112,
     "gradient": 2.5,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (2)"
+    "sector": "Berg Ten Houte (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 113.108,
     "elevation": 113,
     "gradient": 1.9,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (2)"
+    "sector": "Berg Ten Houte (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 113.196,
     "elevation": 114,
     "gradient": 1.3,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (2)"
+    "sector": "Berg Ten Houte (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 113.205,
     "elevation": 115,
     "gradient": 1.2,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (2)"
+    "sector": "Berg Ten Houte (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 113.247,
     "elevation": 115,
     "gradient": 0.7,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (2)"
+    "sector": "Berg Ten Houte (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 113.349,
     "elevation": 115,
     "gradient": -0.6,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (2)"
+    "sector": "Berg Ten Houte (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 113.41,
     "elevation": 114,
     "gradient": -0.9,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (2)"
+    "sector": "Berg Ten Houte (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 113.41,
     "elevation": 114,
     "gradient": -0.9,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (2)"
+    "sector": "Berg Ten Houte (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 113.462,
     "elevation": 113,
     "gradient": -1.2,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (2)"
+    "sector": "Berg Ten Houte (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 113.482,
     "elevation": 113,
     "gradient": -1.2,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (2)"
+    "sector": "Berg Ten Houte (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 113.507,
     "elevation": 112,
     "gradient": -1.2,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (2)"
+    "sector": "Berg Ten Houte (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 113.516,
     "elevation": 112,
     "gradient": -1.2,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (2)"
+    "sector": "Berg Ten Houte (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 113.524,
     "elevation": 112,
     "gradient": -1.2,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (2)"
+    "sector": "Berg Ten Houte (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 113.528,
     "elevation": 111,
     "gradient": -1.2,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (2)"
+    "sector": "Berg Ten Houte (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 113.538,
     "elevation": 111,
     "gradient": -1.2,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (2)"
+    "sector": "Berg Ten Houte (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 113.551,
     "elevation": 111,
     "gradient": -1.2,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (2)"
+    "sector": "Berg Ten Houte (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 113.576,
     "elevation": 110,
     "gradient": -1.2,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (2)"
+    "sector": "Berg Ten Houte (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 113.703,
     "elevation": 109,
     "gradient": -1.0,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (2)"
+    "sector": "Berg Ten Houte (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 113.91,
     "elevation": 109,
     "gradient": -0.9,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (2)"
+    "sector": "Berg Ten Houte (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 114.037,
     "elevation": 107,
     "gradient": -1.4,
     "surface": "cobbles",
-    "sector": "Berg ten Houte (2)"
+    "sector": "Berg Ten Houte (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 114.151,
@@ -30704,505 +31129,673 @@
     "km": 133.603,
     "elevation": 151,
     "gradient": -5.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 133.618,
     "elevation": 150,
     "gradient": -6.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 133.632,
     "elevation": 148,
     "gradient": -6.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 133.646,
     "elevation": 147,
     "gradient": -6.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 133.656,
     "elevation": 145,
     "gradient": -6.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 133.667,
     "elevation": 144,
     "gradient": -6.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 133.678,
     "elevation": 143,
     "gradient": -6.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 133.678,
     "elevation": 142,
     "gradient": -6.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 133.678,
     "elevation": 141,
     "gradient": -6.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 133.687,
     "elevation": 140,
     "gradient": -6.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 133.705,
     "elevation": 139,
     "gradient": -6.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 133.749,
     "elevation": 137,
     "gradient": -6.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 133.76,
     "elevation": 135,
     "gradient": -6.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 133.788,
     "elevation": 132,
     "gradient": -6.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 133.806,
     "elevation": 130,
     "gradient": -6.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 133.818,
     "elevation": 128,
     "gradient": -6.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 133.827,
     "elevation": 127,
     "gradient": -6.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 133.849,
     "elevation": 126,
     "gradient": -6.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 133.872,
     "elevation": 125,
     "gradient": -5.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 133.893,
     "elevation": 124,
     "gradient": -5.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.119,
     "elevation": 121,
     "gradient": -2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.185,
     "elevation": 119,
     "gradient": -1.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.211,
     "elevation": 118,
     "gradient": -1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.238,
     "elevation": 117,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.284,
     "elevation": 116,
     "gradient": -0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.334,
     "elevation": 115,
     "gradient": -0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.351,
     "elevation": 115,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.425,
     "elevation": 115,
     "gradient": 0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.457,
     "elevation": 116,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.475,
     "elevation": 116,
     "gradient": 0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.496,
     "elevation": 117,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.518,
     "elevation": 118,
     "gradient": 0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.54,
     "elevation": 118,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.558,
     "elevation": 119,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.579,
     "elevation": 119,
     "gradient": 0.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.606,
     "elevation": 119,
     "gradient": 0.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.619,
     "elevation": 119,
     "gradient": 0.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.624,
     "elevation": 120,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.636,
     "elevation": 120,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.648,
     "elevation": 120,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.661,
     "elevation": 120,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.664,
     "elevation": 120,
     "gradient": 0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.711,
     "elevation": 120,
     "gradient": 0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.749,
     "elevation": 120,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.763,
     "elevation": 120,
     "gradient": 0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 134.91,
     "elevation": 119,
     "gradient": -0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.126,
     "elevation": 117,
     "gradient": -2.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.174,
     "elevation": 116,
     "gradient": -2.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.19,
     "elevation": 114,
     "gradient": -2.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.214,
     "elevation": 113,
     "gradient": -2.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.253,
     "elevation": 112,
     "gradient": -2.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.292,
     "elevation": 111,
     "gradient": -2.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.356,
     "elevation": 109,
     "gradient": -2.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.375,
     "elevation": 108,
     "gradient": -2.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.392,
     "elevation": 108,
     "gradient": -2.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.414,
     "elevation": 107,
     "gradient": -2.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.542,
     "elevation": 107,
     "gradient": -1.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.56,
     "elevation": 107,
     "gradient": -2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.581,
     "elevation": 107,
     "gradient": -2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.598,
     "elevation": 106,
     "gradient": -2.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.625,
     "elevation": 106,
     "gradient": -1.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.651,
     "elevation": 105,
     "gradient": -2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.683,
     "elevation": 104,
     "gradient": -2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.727,
     "elevation": 103,
     "gradient": -2.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.775,
     "elevation": 102,
     "gradient": -2.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.798,
     "elevation": 101,
     "gradient": -2.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.82,
     "elevation": 100,
     "gradient": -2.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.848,
     "elevation": 99,
     "gradient": -2.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.87,
     "elevation": 99,
     "gradient": -2.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.883,
     "elevation": 98,
     "gradient": -2.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.89,
     "elevation": 98,
     "gradient": -2.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.913,
     "elevation": 97,
     "gradient": -2.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.931,
     "elevation": 97,
     "gradient": -2.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.954,
     "elevation": 96,
     "gradient": -2.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 135.975,
     "elevation": 96,
     "gradient": -2.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 136.052,
     "elevation": 95,
     "gradient": -2.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 136.117,
     "elevation": 93,
     "gradient": -1.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 136.151,
     "elevation": 92,
     "gradient": -1.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 136.183,
     "elevation": 91,
     "gradient": -1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 136.21,
     "elevation": 91,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 136.237,
     "elevation": 90,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 136.263,
     "elevation": 90,
     "gradient": -1.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 136.276,
     "elevation": 90,
     "gradient": -1.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 136.296,
     "elevation": 90,
     "gradient": -1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Hotond (2nd pass, climb)",
+    "stars": 3
   },
   {
     "km": 136.331,
@@ -31539,542 +32132,672 @@
     "elevation": 40,
     "gradient": -3.3,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.327,
     "elevation": 36,
     "gradient": -1.5,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.372,
     "elevation": 34,
     "gradient": -1.1,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.449,
     "elevation": 33,
     "gradient": 0.0,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.449,
     "elevation": 33,
     "gradient": 0.0,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.474,
     "elevation": 32,
     "gradient": 0.4,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.484,
     "elevation": 32,
     "gradient": 0.6,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.527,
     "elevation": 33,
     "gradient": 1.0,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.643,
     "elevation": 35,
     "gradient": 1.1,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.665,
     "elevation": 36,
     "gradient": 1.1,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.691,
     "elevation": 38,
     "gradient": 1.0,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.717,
     "elevation": 39,
     "gradient": 1.3,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.723,
     "elevation": 40,
     "gradient": 1.4,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.741,
     "elevation": 41,
     "gradient": 1.5,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.744,
     "elevation": 41,
     "gradient": 1.5,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.755,
     "elevation": 42,
     "gradient": 1.5,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.759,
     "elevation": 42,
     "gradient": 1.5,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.79,
     "elevation": 42,
     "gradient": 2.0,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.813,
     "elevation": 41,
     "gradient": 2.2,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.83,
     "elevation": 41,
     "gradient": 2.3,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.838,
     "elevation": 41,
     "gradient": 2.3,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.847,
     "elevation": 40,
     "gradient": 2.3,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.855,
     "elevation": 40,
     "gradient": 2.4,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.871,
     "elevation": 40,
     "gradient": 3.1,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.901,
     "elevation": 39,
     "gradient": 3.3,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.911,
     "elevation": 39,
     "gradient": 3.3,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.919,
     "elevation": 39,
     "gradient": 3.3,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.933,
     "elevation": 38,
     "gradient": 3.1,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 140.947,
     "elevation": 38,
     "gradient": 3.0,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.003,
     "elevation": 40,
     "gradient": 2.0,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.024,
     "elevation": 41,
     "gradient": 1.9,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.033,
     "elevation": 42,
     "gradient": 1.8,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.045,
     "elevation": 44,
     "gradient": 1.7,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.105,
     "elevation": 46,
     "gradient": 1.5,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.109,
     "elevation": 48,
     "gradient": 1.4,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.119,
     "elevation": 50,
     "gradient": 1.3,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.126,
     "elevation": 51,
     "gradient": 1.2,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.151,
     "elevation": 52,
     "gradient": 1.4,
     "surface": "cobbles",
-    "sector": "Mariaborrestraat (2)"
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.174,
     "elevation": 53,
     "gradient": 1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.188,
     "elevation": 53,
     "gradient": 1.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.2,
     "elevation": 53,
     "gradient": 1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.222,
     "elevation": 53,
     "gradient": 1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.243,
     "elevation": 52,
     "gradient": 0.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.264,
     "elevation": 52,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.287,
     "elevation": 51,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.302,
     "elevation": 50,
     "gradient": -0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.33,
     "elevation": 49,
     "gradient": -1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.345,
     "elevation": 48,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.359,
     "elevation": 47,
     "gradient": -1.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.373,
     "elevation": 46,
     "gradient": -2.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.402,
     "elevation": 46,
     "gradient": -2.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.447,
     "elevation": 45,
     "gradient": -3.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.447,
     "elevation": 44,
     "gradient": -3.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.465,
     "elevation": 44,
     "gradient": -3.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.5,
     "elevation": 43,
     "gradient": -3.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.529,
     "elevation": 42,
     "gradient": -2.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.557,
     "elevation": 41,
     "gradient": -2.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.567,
     "elevation": 41,
     "gradient": -2.7,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.578,
     "elevation": 40,
     "gradient": -2.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.581,
     "elevation": 40,
     "gradient": -2.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.585,
     "elevation": 40,
     "gradient": -2.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.588,
     "elevation": 40,
     "gradient": -2.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.617,
     "elevation": 39,
     "gradient": -2.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.621,
     "elevation": 39,
     "gradient": -2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.623,
     "elevation": 39,
     "gradient": -2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.626,
     "elevation": 39,
     "gradient": -2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.629,
     "elevation": 39,
     "gradient": -2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.646,
     "elevation": 38,
     "gradient": -2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.658,
     "elevation": 38,
     "gradient": -2.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.666,
     "elevation": 38,
     "gradient": -1.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.674,
     "elevation": 38,
     "gradient": -1.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.684,
     "elevation": 38,
     "gradient": -1.9,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.708,
     "elevation": 37,
     "gradient": -1.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.787,
     "elevation": 37,
     "gradient": -1.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.8,
     "elevation": 36,
     "gradient": -1.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.903,
     "elevation": 36,
     "gradient": -1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.971,
     "elevation": 36,
     "gradient": -1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.978,
     "elevation": 36,
     "gradient": -1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.987,
     "elevation": 36,
     "gradient": -1.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 141.998,
     "elevation": 36,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 142.005,
     "elevation": 36,
     "gradient": -1.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 142.068,
     "elevation": 36,
     "gradient": -1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 142.072,
     "elevation": 35,
     "gradient": -1.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 142.08,
     "elevation": 35,
     "gradient": -0.8,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Mariaborrestraat (2nd pass)",
+    "stars": 1
   },
   {
     "km": 142.112,
@@ -33125,273 +33848,312 @@
     "elevation": 81,
     "gradient": 0.7,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 145.521,
     "elevation": 81,
     "gradient": 0.4,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 145.542,
     "elevation": 81,
     "gradient": 0.2,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 145.573,
     "elevation": 81,
     "gradient": 0.2,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 145.603,
     "elevation": 81,
     "gradient": 0.1,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 145.635,
     "elevation": 81,
     "gradient": 0.0,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 145.7,
     "elevation": 81,
     "gradient": -0.2,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 145.767,
     "elevation": 81,
     "gradient": -0.6,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 145.774,
     "elevation": 81,
     "gradient": -0.7,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 145.78,
     "elevation": 81,
     "gradient": -0.7,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 145.823,
     "elevation": 81,
     "gradient": -0.8,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 145.846,
     "elevation": 81,
     "gradient": -1.0,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 145.868,
     "elevation": 80,
     "gradient": -1.1,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 145.918,
     "elevation": 80,
     "gradient": -1.2,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 145.931,
     "elevation": 80,
     "gradient": -1.2,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 145.944,
     "elevation": 79,
     "gradient": -1.2,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 145.952,
     "elevation": 79,
     "gradient": -1.2,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 145.963,
     "elevation": 79,
     "gradient": -1.1,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 145.975,
     "elevation": 79,
     "gradient": -1.0,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 145.99,
     "elevation": 78,
     "gradient": -1.0,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 146.004,
     "elevation": 78,
     "gradient": -1.0,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 146.016,
     "elevation": 78,
     "gradient": -1.0,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 146.045,
     "elevation": 77,
     "gradient": -1.0,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 146.074,
     "elevation": 77,
     "gradient": -0.9,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 146.089,
     "elevation": 76,
     "gradient": -0.9,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 146.108,
     "elevation": 76,
     "gradient": -0.8,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 146.13,
     "elevation": 75,
     "gradient": -0.6,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 146.136,
     "elevation": 75,
     "gradient": -0.6,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 146.169,
     "elevation": 75,
     "gradient": -0.6,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 146.187,
     "elevation": 75,
     "gradient": -0.5,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 146.201,
     "elevation": 75,
     "gradient": -0.4,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 146.219,
     "elevation": 76,
     "gradient": -0.5,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 146.295,
     "elevation": 76,
     "gradient": -0.2,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 146.393,
     "elevation": 77,
     "gradient": -0.4,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 146.41,
     "elevation": 77,
     "gradient": -0.5,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 146.42,
     "elevation": 77,
     "gradient": -0.5,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 146.43,
     "elevation": 77,
     "gradient": -0.6,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 146.631,
     "elevation": 75,
     "gradient": -2.9,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 146.634,
     "elevation": 73,
     "gradient": -2.9,
     "surface": "cobbles",
-    "sector": "Eikenberg"
+    "sector": "Eikenberg (climb)",
+    "stars": 3
   },
   {
     "km": 146.794,
@@ -35551,517 +36313,571 @@
     "km": 154.542,
     "elevation": 19,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 154.542,
     "elevation": 19,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 154.546,
     "elevation": 19,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 154.601,
     "elevation": 20,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 154.628,
     "elevation": 20,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 154.656,
     "elevation": 20,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 154.683,
     "elevation": 20,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 154.77,
     "elevation": 21,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 154.841,
     "elevation": 21,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 154.877,
     "elevation": 21,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 154.913,
     "elevation": 21,
     "gradient": 0.6,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 154.981,
     "elevation": 21,
     "gradient": 0.5,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.015,
     "elevation": 21,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.033,
     "elevation": 22,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.051,
     "elevation": 22,
     "gradient": 0.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.066,
     "elevation": 22,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.142,
     "elevation": 22,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.164,
     "elevation": 23,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.175,
     "elevation": 23,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.192,
     "elevation": 23,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.214,
     "elevation": 23,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.255,
     "elevation": 23,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.294,
     "elevation": 23,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.315,
     "elevation": 22,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.332,
     "elevation": 22,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.338,
     "elevation": 22,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.344,
     "elevation": 22,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.351,
     "elevation": 21,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.395,
     "elevation": 21,
     "gradient": -0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.441,
     "elevation": 21,
     "gradient": -0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.51,
     "elevation": 21,
     "gradient": -0.1,
     "surface": "cobbles",
-    "sector": "Doorn"
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.527,
     "elevation": 21,
     "gradient": 0.0,
     "surface": "cobbles",
-    "sector": "Doorn"
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.542,
     "elevation": 21,
     "gradient": 0.0,
     "surface": "cobbles",
-    "sector": "Doorn"
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.557,
     "elevation": 21,
     "gradient": 0.3,
     "surface": "cobbles",
-    "sector": "Doorn"
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.572,
     "elevation": 21,
     "gradient": 0.4,
     "surface": "cobbles",
-    "sector": "Doorn"
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.585,
     "elevation": 21,
     "gradient": 0.4,
     "surface": "cobbles",
-    "sector": "Doorn"
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.6,
     "elevation": 21,
     "gradient": 0.6,
     "surface": "cobbles",
-    "sector": "Doorn"
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.615,
     "elevation": 21,
     "gradient": 0.6,
     "surface": "cobbles",
-    "sector": "Doorn"
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.618,
     "elevation": 21,
     "gradient": 0.6,
     "surface": "cobbles",
-    "sector": "Doorn"
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.702,
     "elevation": 21,
     "gradient": 0.7,
     "surface": "cobbles",
-    "sector": "Doorn"
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.745,
     "elevation": 22,
     "gradient": 0.8,
     "surface": "cobbles",
-    "sector": "Doorn"
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.771,
     "elevation": 23,
     "gradient": 1.0,
     "surface": "cobbles",
-    "sector": "Doorn"
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.789,
     "elevation": 23,
     "gradient": 1.0,
     "surface": "cobbles",
-    "sector": "Doorn"
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.809,
     "elevation": 24,
     "gradient": 1.2,
     "surface": "cobbles",
-    "sector": "Doorn"
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.881,
     "elevation": 24,
     "gradient": 1.2,
     "surface": "cobbles",
-    "sector": "Doorn"
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 155.994,
     "elevation": 25,
     "gradient": 0.6,
     "surface": "cobbles",
-    "sector": "Doorn"
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 156.016,
     "elevation": 26,
     "gradient": 0.4,
     "surface": "cobbles",
-    "sector": "Doorn"
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 156.039,
     "elevation": 26,
     "gradient": 0.4,
     "surface": "cobbles",
-    "sector": "Doorn"
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 156.061,
     "elevation": 27,
     "gradient": 0.2,
     "surface": "cobbles",
-    "sector": "Doorn"
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 156.083,
     "elevation": 27,
     "gradient": 0.1,
     "surface": "cobbles",
-    "sector": "Doorn"
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 156.106,
     "elevation": 27,
     "gradient": 0.0,
     "surface": "cobbles",
-    "sector": "Doorn"
+    "sector": "Doorn",
+    "stars": 3
   },
   {
     "km": 156.132,
     "elevation": 27,
     "gradient": 0.0,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.162,
     "elevation": 26,
     "gradient": -0.1,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.189,
     "elevation": 26,
     "gradient": -0.3,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.217,
     "elevation": 26,
     "gradient": -0.4,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.224,
     "elevation": 26,
     "gradient": -0.4,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.233,
     "elevation": 26,
     "gradient": -0.5,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.247,
     "elevation": 25,
     "gradient": -0.6,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.255,
     "elevation": 25,
     "gradient": -0.7,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.263,
     "elevation": 25,
     "gradient": -0.8,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.272,
     "elevation": 25,
     "gradient": -0.8,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.289,
     "elevation": 25,
     "gradient": -1.0,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.299,
     "elevation": 25,
     "gradient": -1.1,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.31,
     "elevation": 25,
     "gradient": -1.2,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.371,
     "elevation": 24,
     "gradient": -1.3,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.388,
     "elevation": 24,
     "gradient": -1.4,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.405,
     "elevation": 24,
     "gradient": -1.2,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.435,
     "elevation": 23,
     "gradient": -1.2,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.464,
     "elevation": 23,
     "gradient": -1.0,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.492,
     "elevation": 22,
     "gradient": -0.9,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.528,
     "elevation": 22,
     "gradient": -0.6,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.534,
     "elevation": 22,
     "gradient": -0.6,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.537,
     "elevation": 21,
     "gradient": -0.6,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.542,
     "elevation": 21,
     "gradient": -0.6,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.548,
     "elevation": 21,
     "gradient": -0.6,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.555,
     "elevation": 21,
     "gradient": -0.5,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.561,
     "elevation": 21,
     "gradient": -0.5,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.599,
     "elevation": 21,
     "gradient": 0.0,
-    "surface": "cobbles",
-    "sector": "Doorn"
+    "surface": "road"
   },
   {
     "km": 156.637,
@@ -36404,371 +37220,408 @@
     "elevation": 48,
     "gradient": 2.0,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 157.726,
     "elevation": 48,
     "gradient": 2.0,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 157.758,
     "elevation": 48,
     "gradient": 2.0,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 157.772,
     "elevation": 49,
     "gradient": 2.0,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 157.787,
     "elevation": 49,
     "gradient": 1.9,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 157.795,
     "elevation": 49,
     "gradient": 1.9,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 157.795,
     "elevation": 49,
     "gradient": 1.9,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 157.801,
     "elevation": 49,
     "gradient": 1.8,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 157.82,
     "elevation": 49,
     "gradient": 1.6,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 157.874,
     "elevation": 50,
     "gradient": 1.6,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 157.901,
     "elevation": 50,
     "gradient": 1.5,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 157.914,
     "elevation": 50,
     "gradient": 1.4,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 157.928,
     "elevation": 50,
     "gradient": 1.4,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 157.948,
     "elevation": 51,
     "gradient": 1.2,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 157.965,
     "elevation": 51,
     "gradient": 1.0,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 157.988,
     "elevation": 51,
     "gradient": 1.0,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 158.024,
     "elevation": 52,
     "gradient": 0.8,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 158.101,
     "elevation": 52,
     "gradient": 0.5,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 158.129,
     "elevation": 53,
     "gradient": 0.4,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 158.267,
     "elevation": 53,
     "gradient": 0.0,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 158.316,
     "elevation": 53,
     "gradient": 0.0,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 158.327,
     "elevation": 52,
     "gradient": 0.0,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 158.327,
     "elevation": 52,
     "gradient": 0.0,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 158.364,
     "elevation": 52,
     "gradient": -0.1,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 158.491,
     "elevation": 52,
     "gradient": 0.0,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 158.615,
     "elevation": 52,
     "gradient": 0.4,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 158.629,
     "elevation": 52,
     "gradient": 0.4,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 158.639,
     "elevation": 52,
     "gradient": 0.4,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 158.653,
     "elevation": 53,
     "gradient": 0.4,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 158.664,
     "elevation": 53,
     "gradient": 0.4,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 158.675,
     "elevation": 53,
     "gradient": 0.4,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 158.691,
     "elevation": 53,
     "gradient": 0.4,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 158.728,
     "elevation": 53,
     "gradient": 0.4,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 158.768,
     "elevation": 53,
     "gradient": 0.4,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 158.794,
     "elevation": 53,
     "gradient": 0.4,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 158.888,
     "elevation": 54,
     "gradient": 0.3,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 158.936,
     "elevation": 54,
     "gradient": 0.0,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 158.959,
     "elevation": 54,
     "gradient": 0.0,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 158.974,
     "elevation": 54,
     "gradient": 0.0,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 158.982,
     "elevation": 54,
     "gradient": 0.0,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 159.052,
     "elevation": 54,
     "gradient": -0.2,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 159.09,
     "elevation": 54,
     "gradient": -0.3,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 159.129,
     "elevation": 54,
     "gradient": -0.4,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 159.141,
     "elevation": 53,
     "gradient": -0.4,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 159.148,
     "elevation": 53,
     "gradient": -0.4,
     "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "sector": "Huisepontweg",
+    "stars": 3
   },
   {
     "km": 159.172,
     "elevation": 53,
     "gradient": -0.4,
-    "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "surface": "road"
   },
   {
     "km": 159.202,
     "elevation": 53,
     "gradient": -0.4,
-    "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "surface": "road"
   },
   {
     "km": 159.216,
     "elevation": 53,
     "gradient": -0.4,
-    "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "surface": "road"
   },
   {
     "km": 159.23,
     "elevation": 53,
     "gradient": -0.4,
-    "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "surface": "road"
   },
   {
     "km": 159.242,
     "elevation": 52,
     "gradient": -0.4,
-    "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "surface": "road"
   },
   {
     "km": 159.259,
     "elevation": 52,
     "gradient": -0.5,
-    "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "surface": "road"
   },
   {
     "km": 159.27,
     "elevation": 52,
     "gradient": -0.6,
-    "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "surface": "road"
   },
   {
     "km": 159.284,
     "elevation": 52,
     "gradient": -0.6,
-    "surface": "cobbles",
-    "sector": "Huisepontweg"
+    "surface": "road"
   },
   {
     "km": 159.301,
@@ -37494,141 +38347,121 @@
     "km": 162.801,
     "elevation": 54,
     "gradient": 1.4,
-    "surface": "cobbles",
-    "sector": "Nokereberg"
+    "surface": "road"
   },
   {
     "km": 162.83,
     "elevation": 54,
     "gradient": 0.7,
-    "surface": "cobbles",
-    "sector": "Nokereberg"
+    "surface": "road"
   },
   {
     "km": 162.83,
     "elevation": 54,
     "gradient": 0.7,
-    "surface": "cobbles",
-    "sector": "Nokereberg"
+    "surface": "road"
   },
   {
     "km": 162.872,
     "elevation": 55,
     "gradient": -0.1,
-    "surface": "cobbles",
-    "sector": "Nokereberg"
+    "surface": "road"
   },
   {
     "km": 162.883,
     "elevation": 55,
     "gradient": -0.3,
-    "surface": "cobbles",
-    "sector": "Nokereberg"
+    "surface": "road"
   },
   {
     "km": 162.895,
     "elevation": 55,
     "gradient": -0.5,
-    "surface": "cobbles",
-    "sector": "Nokereberg"
+    "surface": "road"
   },
   {
     "km": 162.93,
     "elevation": 56,
     "gradient": -1.1,
-    "surface": "cobbles",
-    "sector": "Nokereberg"
+    "surface": "road"
   },
   {
     "km": 162.941,
     "elevation": 56,
     "gradient": -1.3,
-    "surface": "cobbles",
-    "sector": "Nokereberg"
+    "surface": "road"
   },
   {
     "km": 162.988,
     "elevation": 55,
     "gradient": -2.0,
-    "surface": "cobbles",
-    "sector": "Nokereberg"
+    "surface": "road"
   },
   {
     "km": 163.0,
     "elevation": 54,
     "gradient": -2.1,
-    "surface": "cobbles",
-    "sector": "Nokereberg"
+    "surface": "road"
   },
   {
     "km": 163.011,
     "elevation": 53,
     "gradient": -2.3,
-    "surface": "cobbles",
-    "sector": "Nokereberg"
+    "surface": "road"
   },
   {
     "km": 163.033,
     "elevation": 52,
     "gradient": -2.5,
-    "surface": "cobbles",
-    "sector": "Nokereberg"
+    "surface": "road"
   },
   {
     "km": 163.043,
     "elevation": 51,
     "gradient": -2.6,
-    "surface": "cobbles",
-    "sector": "Nokereberg"
+    "surface": "road"
   },
   {
     "km": 163.051,
     "elevation": 50,
     "gradient": -2.8,
-    "surface": "cobbles",
-    "sector": "Nokereberg"
+    "surface": "road"
   },
   {
     "km": 163.058,
     "elevation": 49,
     "gradient": -2.9,
-    "surface": "cobbles",
-    "sector": "Nokereberg"
+    "surface": "road"
   },
   {
     "km": 163.066,
     "elevation": 48,
     "gradient": -3.0,
-    "surface": "cobbles",
-    "sector": "Nokereberg"
+    "surface": "road"
   },
   {
     "km": 163.081,
     "elevation": 48,
     "gradient": -3.0,
-    "surface": "cobbles",
-    "sector": "Nokereberg"
+    "surface": "road"
   },
   {
     "km": 163.097,
     "elevation": 47,
     "gradient": -3.1,
-    "surface": "cobbles",
-    "sector": "Nokereberg"
+    "surface": "road"
   },
   {
     "km": 163.122,
     "elevation": 46,
     "gradient": -3.2,
-    "surface": "cobbles",
-    "sector": "Nokereberg"
+    "surface": "road"
   },
   {
     "km": 163.162,
     "elevation": 44,
     "gradient": -3.2,
-    "surface": "cobbles",
-    "sector": "Nokereberg"
+    "surface": "road"
   },
   {
     "km": 163.203,
@@ -38061,399 +38894,488 @@
     "elevation": 17,
     "gradient": -1.1,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 165.563,
     "elevation": 16,
     "gradient": -0.7,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 165.595,
     "elevation": 16,
     "gradient": -0.5,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 165.615,
     "elevation": 16,
     "gradient": -0.4,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 165.632,
     "elevation": 16,
     "gradient": -0.1,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 165.682,
     "elevation": 16,
     "gradient": 0.1,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 165.739,
     "elevation": 17,
     "gradient": 0.2,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 165.794,
     "elevation": 18,
     "gradient": 0.3,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 165.853,
     "elevation": 19,
     "gradient": 0.0,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 165.87,
     "elevation": 19,
     "gradient": 0.0,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 165.88,
     "elevation": 19,
     "gradient": 0.0,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 165.886,
     "elevation": 20,
     "gradient": 0.0,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 165.899,
     "elevation": 20,
     "gradient": -0.1,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 165.917,
     "elevation": 19,
     "gradient": -0.2,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 165.924,
     "elevation": 19,
     "gradient": -0.2,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 165.933,
     "elevation": 19,
     "gradient": -0.2,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 165.952,
     "elevation": 19,
     "gradient": -0.3,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 165.986,
     "elevation": 19,
     "gradient": -0.4,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.018,
     "elevation": 18,
     "gradient": -0.5,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.047,
     "elevation": 18,
     "gradient": -0.6,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.066,
     "elevation": 17,
     "gradient": -0.7,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.066,
     "elevation": 17,
     "gradient": -0.7,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.075,
     "elevation": 17,
     "gradient": -0.7,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.096,
     "elevation": 16,
     "gradient": -0.8,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.119,
     "elevation": 16,
     "gradient": -0.6,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.141,
     "elevation": 16,
     "gradient": -0.8,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.164,
     "elevation": 15,
     "gradient": -0.6,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.252,
     "elevation": 15,
     "gradient": -0.3,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.263,
     "elevation": 15,
     "gradient": -0.2,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.272,
     "elevation": 15,
     "gradient": -0.2,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.278,
     "elevation": 15,
     "gradient": -0.2,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.282,
     "elevation": 15,
     "gradient": -0.2,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.293,
     "elevation": 15,
     "gradient": -0.2,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (1)"
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.31,
     "elevation": 15,
     "gradient": -0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.343,
     "elevation": 15,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.35,
     "elevation": 15,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.354,
     "elevation": 15,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.357,
     "elevation": 15,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.361,
     "elevation": 16,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.366,
     "elevation": 16,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.375,
     "elevation": 16,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.387,
     "elevation": 16,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.401,
     "elevation": 16,
     "gradient": 0.3,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.418,
     "elevation": 16,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.424,
     "elevation": 16,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.43,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.435,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.443,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.457,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.478,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.497,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.515,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.552,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.566,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.576,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.581,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.587,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.604,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.623,
     "elevation": 17,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.652,
     "elevation": 17,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.682,
     "elevation": 17,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (1st pass)",
+    "stars": 3
   },
   {
     "km": 166.749,
@@ -40986,400 +41908,480 @@
     "elevation": 16,
     "gradient": -0.5,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.323,
     "elevation": 16,
     "gradient": -0.4,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.34,
     "elevation": 16,
     "gradient": -0.1,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.39,
     "elevation": 16,
     "gradient": 0.1,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.446,
     "elevation": 17,
     "gradient": 0.0,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.502,
     "elevation": 18,
     "gradient": 0.1,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.56,
     "elevation": 19,
     "gradient": 0.0,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.578,
     "elevation": 19,
     "gradient": 0.0,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.587,
     "elevation": 19,
     "gradient": -0.1,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.593,
     "elevation": 20,
     "gradient": -0.1,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.607,
     "elevation": 19,
     "gradient": -0.2,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.624,
     "elevation": 19,
     "gradient": -0.2,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.632,
     "elevation": 19,
     "gradient": -0.2,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.641,
     "elevation": 19,
     "gradient": -0.2,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.66,
     "elevation": 19,
     "gradient": -0.3,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.693,
     "elevation": 18,
     "gradient": -0.4,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.726,
     "elevation": 18,
     "gradient": -0.5,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.755,
     "elevation": 17,
     "gradient": -0.6,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.783,
     "elevation": 17,
     "gradient": -0.7,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.785,
     "elevation": 16,
     "gradient": -0.7,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.785,
     "elevation": 16,
     "gradient": -0.7,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.804,
     "elevation": 16,
     "gradient": -0.8,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.827,
     "elevation": 16,
     "gradient": -0.6,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.849,
     "elevation": 15,
     "gradient": -0.7,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.872,
     "elevation": 15,
     "gradient": -0.6,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.96,
     "elevation": 15,
     "gradient": -0.2,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.971,
     "elevation": 15,
     "gradient": -0.2,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.98,
     "elevation": 15,
     "gradient": -0.2,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.986,
     "elevation": 15,
     "gradient": -0.1,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 178.99,
     "elevation": 15,
     "gradient": -0.1,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.001,
     "elevation": 15,
     "gradient": 0.0,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.018,
     "elevation": 15,
     "gradient": 0.0,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.051,
     "elevation": 15,
     "gradient": 0.2,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.058,
     "elevation": 15,
     "gradient": 0.2,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.062,
     "elevation": 15,
     "gradient": 0.2,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.065,
     "elevation": 15,
     "gradient": 0.2,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.069,
     "elevation": 16,
     "gradient": 0.2,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.074,
     "elevation": 16,
     "gradient": 0.2,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.083,
     "elevation": 16,
     "gradient": 0.3,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.095,
     "elevation": 16,
     "gradient": 0.4,
     "surface": "cobbles",
-    "sector": "Herlegemstraat (2)"
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.108,
     "elevation": 16,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.126,
     "elevation": 16,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.131,
     "elevation": 16,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.138,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.142,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.151,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.165,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.186,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.205,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.223,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.26,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.274,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.284,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.288,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.295,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.311,
     "elevation": 17,
     "gradient": 0.4,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.331,
     "elevation": 17,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.36,
     "elevation": 17,
     "gradient": 0.2,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.39,
     "elevation": 17,
     "gradient": 0.0,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.457,
     "elevation": 17,
     "gradient": -0.1,
-    "surface": "road"
+    "surface": "cobbles",
+    "sector": "Herlegemstraat (2nd pass)",
+    "stars": 3
   },
   {
     "km": 179.56,
