@@ -639,8 +639,8 @@
     "profileFile": "milan_san_remo.json"
   },
   {
-    "id": "tour_of_flanders",
-    "name": "Tour of Flanders",
+    "id": "ronde_van_vlaanderen",
+    "name": "Ronde van Vlaanderen",
     "tier": "WorldTour",
     "level": "WorldTour",
     "week": 14,
@@ -651,7 +651,7 @@
     "difficulty": 70,
     "prize": 15000,
     "points": 100,
-    "profileFile": "tour_of_flanders.json"
+    "profileFile": "ronde_van_vlaanderen.json"
   },
   {
     "id": "paris_roubaix",
